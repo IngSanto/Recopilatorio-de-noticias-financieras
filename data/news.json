@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T13:29:17.757588+00:00",
+  "generated_at": "2026-11-28T21:13:02.255872+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -20,7 +20,7 @@
       "lang": "es",
       "site_url": "https://es.investing.com/news/stock-market-news",
       "article_count": 10,
-      "ventana_horas": 6.9,
+      "ventana_horas": 8.0,
       "ok": true
     },
     {
@@ -64,7 +64,7 @@
       "lang": "en",
       "site_url": "https://www.marketwatch.com/",
       "article_count": 10,
-      "ventana_horas": 21.2,
+      "ventana_horas": 5.8,
       "ok": true
     }
   ],
@@ -76,26 +76,18 @@
       "sector": "Semiconductores",
       "news": [
         {
-          "title": "¿Perdiste el tren de Nvidia? Estas tech son las más rentables de ProPicks en 2026",
-          "link": "https://es.investing.com/news/stock-market-news/perdiste-el-tren-de-nvidia-estas-tech-son-las-mas-rentables-de-propicks-en-2026-3945643",
-          "summary": "",
-          "published": "2026-11-28T06:46:43+00:00",
-          "source_short": "Investing",
+          "title": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
+          "link": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
+          "summary": "Why did a futurist with Huang’s prescient vision build a company where all roads lead to him?",
+          "published": "2026-11-28T16:00:00+00:00",
+          "source_short": "MarketW",
           "source_scope": "Internacional"
         },
         {
           "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
           "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
           "summary": "Doing nothing and maintaining an even temperament is often the work of gods.",
-          "published": "2026-11-27T23:30:00+00:00",
-          "source_short": "MarketW",
-          "source_scope": "Internacional"
-        },
-        {
-          "title": "These stocks soared the most during a wild week highlighted by Huang’s return to Nvidia",
-          "link": "https://www.marketwatch.com/story/these-stocks-soared-the-most-during-a-wild-week-highlighted-by-huangs-return-to-nvidia-578b3f9a?mod=mw_rss_topstories",
-          "summary": "Nvidia’s stock soared this week, but was still down nearly 28% for November and 21% for 2026.",
-          "published": "2026-11-27T20:16:00+00:00",
+          "published": "2026-11-28T13:30:00+00:00",
           "source_short": "MarketW",
           "source_scope": "Internacional"
         },
@@ -153,6 +145,46 @@
           "summary": "The stakes have just gotten higher for businesses navigating the U.S. and China markets.",
           "published": "2026-11-17T08:52:45+00:00",
           "source_short": "CNBC",
+          "source_scope": "Internacional"
+        },
+        {
+          "title": "Bessent blames Lutnick’s Commerce as he slams Nvidia chip ‘leakage’ to China",
+          "link": "https://www.cnbc.com/2026/11/13/us-inflation-outlook-federal-reserve-rate-hike.html",
+          "summary": "Jensen Huang resigned as Nvidia CEO days after admitting to an affair following scrutiny of his relationship with a woman reportedly deemed a Chinese spy.",
+          "published": "2026-11-13T17:06:57+00:00",
+          "source_short": "CNBC",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "VOW3",
+      "name": "Volkswagen",
+      "exchange": "XETRA",
+      "sector": "Automotriz",
+      "news": [
+        {
+          "title": "Volkswagen AG lucha contra demanda fiscal de 1.200 millones de dólares en India",
+          "link": "https://es.investing.com/news/stock-market-news/volkswagen-ag-lucha-contra-demanda-fiscal-de-1200-millones-de-dolares-en-india-93CH-3945705",
+          "summary": "",
+          "published": "2026-11-28T19:18:26+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "BMW",
+      "name": "BMW",
+      "exchange": "XETRA",
+      "sector": "Automotriz",
+      "news": [
+        {
+          "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
+          "link": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
+          "summary": "“Given my age, I never make a major new purchase without thinking about the future.”",
+          "published": "2026-11-28T15:00:00+00:00",
+          "source_short": "MarketW",
           "source_scope": "Internacional"
         }
       ]
@@ -242,22 +274,6 @@
           "published": "2026-10-15T23:06:23+00:00",
           "source_short": "BB Línea",
           "source_scope": "México"
-        }
-      ]
-    },
-    {
-      "ticker": "BMW",
-      "name": "BMW",
-      "exchange": "XETRA",
-      "sector": "Automotriz",
-      "news": [
-        {
-          "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
-          "link": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
-          "summary": "“Given my age, I never make a major new purchase without thinking about the future.”",
-          "published": "2026-11-28T00:00:00+00:00",
-          "source_short": "MarketW",
-          "source_scope": "Internacional"
         }
       ]
     },
@@ -696,11 +712,101 @@
   ],
   "sin_accion": [
     {
-      "title": "¿Dónde se sitúa la caída de la semana pasada en la historia?",
-      "link": "https://es.investing.com/news/stock-market-news/donde-se-situa-la-caida-de-la-semana-pasada-en-la-historia-3945680",
+      "title": "Terremoto de magnitud 5,0 sacude Los Ángeles sin daños graves",
+      "link": "https://es.investing.com/news/stock-market-news/terremoto-de-magnitud-50-sacude-los-angeles-sin-danos-graves-93CH-3945707",
       "summary": "",
-      "published": "2026-11-28T13:13:15+00:00",
+      "published": "2026-11-28T19:55:48+00:00",
       "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Tailandia aspira a un acuerdo comercial con la UE antes de 2027",
+      "link": "https://es.investing.com/news/stock-market-news/tailandia-aspira-a-un-acuerdo-comercial-con-la-ue-antes-de-2027-93CH-3945706",
+      "summary": "",
+      "published": "2026-11-28T19:41:18+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "SAAB AB ser. B gana un pedido de radar de 450 millones de euros de Ucrania",
+      "link": "https://es.investing.com/news/stock-market-news/saab-ab-ser-b-gana-un-pedido-de-radar-de-450-millones-de-euros-de-ucrania-93CH-3945704",
+      "summary": "",
+      "published": "2026-11-28T18:53:37+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Indonesia estudia su primera subida de combustible subsidiado en cinco años",
+      "link": "https://es.investing.com/news/stock-market-news/indonesia-estudia-su-primera-subida-de-combustible-subsidiado-en-cinco-anos-93CH-3945700",
+      "summary": "",
+      "published": "2026-11-28T18:20:42+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
+      "link": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
+      "summary": "“We have $2.9 million in retirement accounts. That includes some money that we inherited about 10 years ago.”",
+      "published": "2026-11-28T18:15:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
+      "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
+      "summary": "“Retirement is a financial status, not an age.”",
+      "published": "2026-11-28T18:03:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Chery Automobile de China incursiona en robots policiales y de enfermería",
+      "link": "https://es.investing.com/news/stock-market-news/chery-automobile-de-china-incursiona-en-robots-policiales-y-de-enfermeria-3945693",
+      "summary": "",
+      "published": "2026-11-28T15:53:26+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
+      "link": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
+      "summary": "“My wife stopped working outside the home in 1970.”",
+      "published": "2026-11-28T15:30:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "5 acciones de semiconductores con pocas señales de volverse alcistas a corto plazo",
+      "link": "https://es.investing.com/news/stock-market-news/5-acciones-de-semiconductores-con-pocas-senales-de-volverse-alcistas-a-corto-plazo-3945688",
+      "summary": "",
+      "published": "2026-11-28T15:14:09+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "What’s the most tax-efficient way to donate to charity?",
+      "link": "https://www.marketwatch.com/story/whats-the-most-tax-efficient-way-to-donate-to-charity-3f5864bb?mod=mw_rss_topstories",
+      "summary": "How to make your donations beneficial for both you and the recipient",
+      "published": "2026-11-28T14:27:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
+      "link": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
+      "summary": "“He explained that he wasn’t trying to hide the payment, but his former wife lost her job in a medical billing company.”",
+      "published": "2026-11-28T14:01:00+00:00",
+      "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -710,60 +816,6 @@
       "summary": "Some countercultural advice this Black Friday: stop buying stuff, plus other rules for downsizing.",
       "published": "2026-11-28T13:00:00+00:00",
       "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "These tech stocks may let you play defense without giving up on AI",
-      "link": "https://www.marketwatch.com/story/these-tech-stocks-may-let-you-play-defense-without-giving-up-on-ai-523ce26d?mod=mw_rss_topstories",
-      "summary": "Amphenol, CDW, Sensata Technologies and TE Connectivity stood out when an Evercore analyst did a stress test of the hardware-related stocks he covers.",
-      "published": "2026-11-28T12:30:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "+157%: Las acciones elegidas por nuestra IA para diciembre llegarán pronto, ahora con 60% de descuento",
-      "link": "https://es.investing.com/news/stock-market-news/157-las-acciones-elegidas-por-nuestra-ia-para-diciembre-llegaran-muy-pronto-ahora-con-un-60-de-descuento-3945676",
-      "summary": "",
-      "published": "2026-11-28T11:53:08+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "¡ÚLTIMA OPORTUNIDAD! Cyber Monday: el precio más bajo del año en InvestingPro",
-      "link": "https://es.investing.com/news/stock-market-news/ultima-oportunidad-cyber-monday-el-precio-mas-bajo-del-ano-en-investingpro-3945662",
-      "summary": "",
-      "published": "2026-11-28T09:32:53+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Por qué te interesa Pro+: 88 estrategias y 1.200 métricas al menor precio del año",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-te-interesa-pro-88-estrategias-y-1200-metricas-al-menor-precio-del-ano-3945657",
-      "summary": "",
-      "published": "2026-11-28T08:53:16+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "CYBER MONDAY EN DIRECTO: Todo esto con InvestingPro por menos de 6,50 euros al mes",
-      "link": "https://es.investing.com/news/stock-market-news/cyber-monday-en-directo-todo-lo-que-puedes-obtener-con-investingpro-por-menos-de-750-dolares-al-mes-3945656",
-      "summary": "",
-      "published": "2026-11-28T08:48:08+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Ibex 35 y el 29-N: ganadores y perdedores en bolsa según el resultado",
-      "link": "https://es.investing.com/news/stock-market-news/ibex-35-y-el-29n-ganadores-y-perdedores-segun-quien-gane-3945649",
-      "summary": "",
-      "published": "2026-11-28T07:31:07+00:00",
-      "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -782,42 +834,6 @@
       "summary": "U.S. consumers face higher food, travel and gift costs in 2026 as inflation and Iran-war energy shocks pressure holiday budgets.",
       "published": "2026-11-27T21:45:41+00:00",
       "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Coming next year: Medicare Advantage plans without drug coverage for almost 640,000 people and fewer choices for the rest",
-      "link": "https://www.marketwatch.com/story/coming-next-year-medicare-advantage-plans-without-drug-coverage-for-almost-640-000-people-and-fewer-choices-for-the-rest-25242d69?mod=mw_rss_topstories",
-      "summary": "Medicare Advantage is starting to lose its all-in-one benefit.",
-      "published": "2026-11-27T19:55:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "The warnings behind this week’s stock-market rally",
-      "link": "https://www.marketwatch.com/story/the-warnings-behind-this-weeks-stock-market-rally-86e5319c?mod=mw_rss_topstories",
-      "summary": "Also in Weekend Reads: Important tips for Medicare enrollment, how to spot online shopping scams and marital advice from The Moneyist.",
-      "published": "2026-11-27T18:40:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "12 days of sardines and Croc charms: Are Advent calendars getting out of control?",
-      "link": "https://www.marketwatch.com/story/12-days-of-sardines-and-croc-charms-are-advent-calendars-getting-out-of-control-81f24548?mod=mw_rss_topstories",
-      "summary": "Luxury Advent calendars in particular — which can run hundreds of dollars — have seen a spike in sales. Here’s why.",
-      "published": "2026-11-27T17:04:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
-      "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
-      "summary": "“Retirement is a financial status, not an age.”",
-      "published": "2026-11-27T16:00:00+00:00",
-      "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -1022,7 +1038,7 @@
   ],
   "totales": {
     "articulos": 180,
-    "acciones_con_noticias": 24,
+    "acciones_con_noticias": 25,
     "sin_accion": 36
   }
 }
