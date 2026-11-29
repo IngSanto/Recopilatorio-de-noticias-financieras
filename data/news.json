@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T02:26:19.314040+00:00",
+  "generated_at": "2026-11-29T13:42:08.985483+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -20,7 +20,7 @@
       "lang": "es",
       "site_url": "https://es.investing.com/news/stock-market-news",
       "article_count": 10,
-      "ventana_horas": 7.8,
+      "ventana_horas": 14.8,
       "ok": true
     },
     {
@@ -64,11 +64,75 @@
       "lang": "en",
       "site_url": "https://www.marketwatch.com/",
       "article_count": 10,
-      "ventana_horas": 9.0,
+      "ventana_horas": 22.6,
       "ok": true
     }
   ],
   "tickers": [
+    {
+      "ticker": "CRM",
+      "name": "Salesforce",
+      "exchange": "NYSE",
+      "sector": "Tecnología",
+      "news": [
+        {
+          "title": "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
+          "link": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories",
+          "summary": "A good quarter from Adobe and Salesforce could show investors that the tech sector is about more than just artificial intelligence, analyst says.",
+          "published": "2026-11-29T12:26:00+00:00",
+          "source_short": "MarketW",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "ADBE",
+      "name": "Adobe",
+      "exchange": "NASDAQ",
+      "sector": "Tecnología",
+      "news": [
+        {
+          "title": "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
+          "link": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories",
+          "summary": "A good quarter from Adobe and Salesforce could show investors that the tech sector is about more than just artificial intelligence, analyst says.",
+          "published": "2026-11-29T12:26:00+00:00",
+          "source_short": "MarketW",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon",
+      "exchange": "NASDAQ",
+      "sector": "Retail / Nube",
+      "news": [
+        {
+          "title": "Los suscriptores de Netflix y Amazon en Reino Unido podrían pagar la licencia de la BBC",
+          "link": "https://es.investing.com/news/stock-market-news/espectadores-de-netflix-y-amazon-en-reino-unido-podrian-pagar-la-licencia-de-la-bbc-3945755",
+          "summary": "",
+          "published": "2026-11-29T10:27:13+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "NFLX",
+      "name": "Netflix",
+      "exchange": "NASDAQ",
+      "sector": "Medios",
+      "news": [
+        {
+          "title": "Los suscriptores de Netflix y Amazon en Reino Unido podrían pagar la licencia de la BBC",
+          "link": "https://es.investing.com/news/stock-market-news/espectadores-de-netflix-y-amazon-en-reino-unido-podrian-pagar-la-licencia-de-la-bbc-3945755",
+          "summary": "",
+          "published": "2026-11-29T10:27:13+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
     {
       "ticker": "NVDA",
       "name": "Nvidia",
@@ -80,14 +144,6 @@
           "link": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
           "summary": "Why did a futurist with Huang’s prescient vision build a company where all roads lead to him?",
           "published": "2026-11-28T16:00:00+00:00",
-          "source_short": "MarketW",
-          "source_scope": "Internacional"
-        },
-        {
-          "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
-          "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
-          "summary": "Doing nothing and maintaining an even temperament is often the work of gods.",
-          "published": "2026-11-28T13:30:00+00:00",
           "source_short": "MarketW",
           "source_scope": "Internacional"
         },
@@ -153,22 +209,6 @@
           "summary": "Jensen Huang resigned as Nvidia CEO days after admitting to an affair following scrutiny of his relationship with a woman reportedly deemed a Chinese spy.",
           "published": "2026-11-13T17:06:57+00:00",
           "source_short": "CNBC",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "VOW3",
-      "name": "Volkswagen",
-      "exchange": "XETRA",
-      "sector": "Automotriz",
-      "news": [
-        {
-          "title": "Volkswagen AG lucha contra demanda fiscal de 1.200 millones de dólares en India",
-          "link": "https://es.investing.com/news/stock-market-news/volkswagen-ag-lucha-contra-demanda-fiscal-de-1200-millones-de-dolares-en-india-93CH-3945705",
-          "summary": "",
-          "published": "2026-11-28T19:18:26+00:00",
-          "source_short": "Investing",
           "source_scope": "Internacional"
         }
       ]
@@ -712,6 +752,78 @@
   ],
   "sin_accion": [
     {
+      "title": "My friends play ‘credit-card roulette’ to see who pays for dinner — but one ‘winner’ still Venmoed me afterward. Should I say something?",
+      "link": "https://www.marketwatch.com/story/my-friends-play-credit-card-roulette-to-see-who-pays-for-dinner-but-one-winner-still-venmoed-me-afterward-should-i-say-something-0a657eee?mod=mw_rss_topstories",
+      "summary": "‘I was stunned! I’ve lost my fair share, and won my fair share, and truly believe it all evens out over time.’",
+      "published": "2026-11-29T13:34:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "How to spot online shopping scams like ‘bogus boutiques’ and AI-generated product images",
+      "link": "https://www.marketwatch.com/story/how-to-spot-bogus-boutiques-and-other-black-friday-shopping-scams-86cc182d?mod=mw_rss_topstories",
+      "summary": "AI tools have made it even easier for scammers to create fake storefronts and misleading product listings this holiday shopping season.",
+      "published": "2026-11-29T12:36:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "¿Cuál es el impacto en el PIB del acuerdo de reajuste entre Reino Unido y la UE?",
+      "link": "https://es.investing.com/news/stock-market-news/cual-es-el-impacto-en-el-pib-del-acuerdo-de-reajuste-entre-reino-unido-y-la-ue-3945750",
+      "summary": "",
+      "published": "2026-11-29T08:30:09+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Corea del Sur podría duplicar su fondo de rescate bursátil hasta 15.000 millones de dólares",
+      "link": "https://es.investing.com/news/stock-market-news/corea-del-sur-podria-duplicar-su-fondo-de-rescate-bursatil-hasta-15000-millones-de-dolares-3945748",
+      "summary": "",
+      "published": "2026-11-29T07:31:36+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "El gasto online del Black Friday en EE.UU. sube un 11% hasta los 13.100 millones de dólares",
+      "link": "https://es.investing.com/news/stock-market-news/el-gasto-online-del-black-friday-en-eeuu-sube-un-11-hasta-los-13100-millones-de-dolares-3945744",
+      "summary": "",
+      "published": "2026-11-29T05:54:56+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "El reloj corre: el Cyber Monday es tu ÚLTIMA oportunidad de obtener un 60% de descuento en InvestingPro",
+      "link": "https://es.investing.com/news/stock-market-news/el-reloj-corre-el-cyber-monday-es-tu-ultima-oportunidad-de-obtener-un-60-de-descuento-en-investingpro-3945741",
+      "summary": "",
+      "published": "2026-11-29T04:56:10+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "ÚLTIMA OPORTUNIDAD: Consigue el precio más bajo de InvestingPro en 2026 antes de que termine el Cyber Monday",
+      "link": "https://es.investing.com/news/stock-market-news/solo-hasta-manana-accede-a-las-mejores-gangas-tecnologicas-de-wall-street-por-menos-de-750-dolares-al-mes-3945740",
+      "summary": "",
+      "published": "2026-11-29T04:47:06+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Las acciones de Corea del Sur afrontan un 2027 incierto",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-corea-del-sur-afrontan-un-2027-incierto-3945736",
+      "summary": "",
+      "published": "2026-11-29T03:48:21+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
       "title": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
       "link": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
       "summary": "“Our financial and healthcare situation has become increasingly concerning.”",
@@ -730,51 +842,6 @@
       "tickers": []
     },
     {
-      "title": "El partido gobernante de Taiwán avanza en elecciones locales observadas por China",
-      "link": "https://es.investing.com/news/stock-market-news/el-partido-gobernante-de-taiwan-avanza-en-elecciones-locales-observadas-por-china-93CH-3945713",
-      "summary": "",
-      "published": "2026-11-28T21:02:37+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Terremoto de magnitud 5,0 sacude Los Ángeles sin daños graves",
-      "link": "https://es.investing.com/news/stock-market-news/terremoto-de-magnitud-50-sacude-los-angeles-sin-danos-graves-93CH-3945707",
-      "summary": "",
-      "published": "2026-11-28T19:55:48+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Tailandia aspira a un acuerdo comercial con la UE antes de 2027",
-      "link": "https://es.investing.com/news/stock-market-news/tailandia-aspira-a-un-acuerdo-comercial-con-la-ue-antes-de-2027-93CH-3945706",
-      "summary": "",
-      "published": "2026-11-28T19:41:18+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "SAAB AB ser. B gana un pedido de radar de 450 millones de euros de Ucrania",
-      "link": "https://es.investing.com/news/stock-market-news/saab-ab-ser-b-gana-un-pedido-de-radar-de-450-millones-de-euros-de-ucrania-93CH-3945704",
-      "summary": "",
-      "published": "2026-11-28T18:53:37+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Indonesia estudia su primera subida de combustible subsidiado en cinco años",
-      "link": "https://es.investing.com/news/stock-market-news/indonesia-estudia-su-primera-subida-de-combustible-subsidiado-en-cinco-anos-93CH-3945700",
-      "summary": "",
-      "published": "2026-11-28T18:20:42+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
       "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
       "link": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
       "summary": "“We have $2.9 million in retirement accounts. That includes some money that we inherited about 10 years ago.”",
@@ -788,33 +855,6 @@
       "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
       "summary": "“Retirement is a financial status, not an age.”",
       "published": "2026-11-28T18:03:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Chery Automobile de China incursiona en robots policiales y de enfermería",
-      "link": "https://es.investing.com/news/stock-market-news/chery-automobile-de-china-incursiona-en-robots-policiales-y-de-enfermeria-3945693",
-      "summary": "",
-      "published": "2026-11-28T15:53:26+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
-      "link": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
-      "summary": "“My wife stopped working outside the home in 1970.”",
-      "published": "2026-11-28T15:30:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "What’s the most tax-efficient way to donate to charity?",
-      "link": "https://www.marketwatch.com/story/whats-the-most-tax-efficient-way-to-donate-to-charity-3f5864bb?mod=mw_rss_topstories",
-      "summary": "How to make your donations beneficial for both you and the recipient",
-      "published": "2026-11-28T14:27:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
@@ -1038,7 +1078,7 @@
   ],
   "totales": {
     "articulos": 180,
-    "acciones_con_noticias": 25,
+    "acciones_con_noticias": 28,
     "sin_accion": 36
   }
 }
