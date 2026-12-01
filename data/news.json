@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T10:04:43.205982+00:00",
+  "generated_at": "2026-12-01T23:00:06.072130+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -9,7 +9,7 @@
       "lang": "es",
       "site_url": "https://www.bloomberglinea.com/latinoamerica/mexico/",
       "article_count": 100,
-      "ventana_horas": 7498.1,
+      "ventana_horas": 7508.9,
       "ok": true
     },
     {
@@ -20,7 +20,7 @@
       "lang": "es",
       "site_url": "https://es.investing.com/news/stock-market-news",
       "article_count": 10,
-      "ventana_horas": 0.7,
+      "ventana_horas": 0.8,
       "ok": true
     },
     {
@@ -31,7 +31,7 @@
       "lang": "en",
       "site_url": "https://www.cnbc.com/markets/",
       "article_count": 30,
-      "ventana_horas": 488.6,
+      "ventana_horas": 467.9,
       "ok": true
     },
     {
@@ -42,7 +42,7 @@
       "lang": "en",
       "site_url": "https://www.cnbc.com/finance/",
       "article_count": 30,
-      "ventana_horas": 339.9,
+      "ventana_horas": 344.3,
       "ok": true
     },
     {
@@ -64,105 +64,41 @@
       "lang": "en",
       "site_url": "https://www.marketwatch.com/",
       "article_count": 10,
-      "ventana_horas": 1.1,
+      "ventana_horas": 1.6,
       "ok": true
     }
   ],
   "tickers": [
-    {
-      "ticker": "AMZN",
-      "name": "Amazon",
-      "exchange": "NASDAQ",
-      "sector": "Retail / Nube",
-      "news": [
-        {
-          "title": "Amazon nombra a la argentina Rocio Jalil como nueva directora en México",
-          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/amazon-nombra-a-la-argentina-rocio-jalil-como-nueva-directora-en-mexico/",
-          "summary": "El gigante del comercio electrónico dijo que su actual country manager en México, Pedro Huerta, asumirá un nuevo rol en EE.UU.",
-          "published": "2026-12-01T01:05:26+00:00",
-          "source_short": "BB Línea",
-          "source_scope": "México"
-        }
-      ]
-    },
-    {
-      "ticker": "MRK",
-      "name": "Merck",
-      "exchange": "NYSE",
-      "sector": "Salud",
-      "news": [
-        {
-          "title": "This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda",
-          "link": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
-          "summary": "Summit Therapeutics said its experimental drug did better than Keytruda at helping patients live longer without their cancer advancing.",
-          "published": "2026-11-30T22:08:00+00:00",
-          "source_short": "MarketW",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "JPM",
-      "name": "JPMorgan Chase",
-      "exchange": "NYSE",
-      "sector": "Banca",
-      "news": [
-        {
-          "title": "Danesa CIP invertirá US$1.500 millones en dos proyectos de energía solar propuestos por el Gobierno de México",
-          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/danesa-cip-invertira-us1500-millones-en-dos-proyectos-de-energia-solar-propuestos-por-el-gobierno-de-mexico/",
-          "summary": "BNP Paribas, JPMorgan Chase Bank, Natixis CIB, Santander y Scotiabank aportaron financiamiento por US$990 millones para uno de los proyectos solares de CIP.",
-          "published": "2026-11-30T13:08:06+00:00",
-          "source_short": "BB Línea",
-          "source_scope": "México"
-        },
-        {
-          "title": "JPMorgan is working on AI agent transactions that don’t involve humans",
-          "link": "https://www.cnbc.com/2026/11/18/jpmorgan-hyundai-card-ai-agents-payments.html",
-          "summary": "JPMorgan and Hyundai Card are looking to expand the use of AI agents in financial transactions.",
-          "published": "2026-11-23T06:06:55+00:00",
-          "source_short": "CNBC",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "MU",
-      "name": "Micron",
-      "exchange": "NASDAQ",
-      "sector": "Semiconductores",
-      "news": [
-        {
-          "title": "Micron’s stock took a beating in November. Here’s how December could change its fortunes.",
-          "link": "https://www.marketwatch.com/story/microns-stock-took-a-beating-in-november-heres-how-december-could-change-its-fortunes-5404da8e?mod=mw_rss_topstories",
-          "summary": "Micron is gearing up for earnings and the launch of a sizable buyback program.",
-          "published": "2026-11-30T21:36:00+00:00",
-          "source_short": "MarketW",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "BNS",
-      "name": "Scotiabank",
-      "exchange": "NYSE",
-      "sector": "Banca",
-      "news": [
-        {
-          "title": "Danesa CIP invertirá US$1.500 millones en dos proyectos de energía solar propuestos por el Gobierno de México",
-          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/danesa-cip-invertira-us1500-millones-en-dos-proyectos-de-energia-solar-propuestos-por-el-gobierno-de-mexico/",
-          "summary": "BNP Paribas, JPMorgan Chase Bank, Natixis CIB, Santander y Scotiabank aportaron financiamiento por US$990 millones para uno de los proyectos solares de CIP.",
-          "published": "2026-11-30T13:08:06+00:00",
-          "source_short": "BB Línea",
-          "source_scope": "México"
-        }
-      ]
-    },
     {
       "ticker": "NVDA",
       "name": "Nvidia",
       "exchange": "NASDAQ",
       "sector": "Semiconductores",
       "news": [
+        {
+          "title": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China",
+          "link": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories",
+          "summary": "In a closed-door House interview, Nvidia CEO Jensen Huang also says the government didn’t warn him about a suspected Chinese spy.",
+          "published": "2026-12-01T22:03:00+00:00",
+          "source_short": "MarketW",
+          "source_scope": "Internacional"
+        },
+        {
+          "title": "Shares of neocloud companies are soaring amid promising news in the AI infrastructure space",
+          "link": "https://www.marketwatch.com/story/shares-of-neocloud-companies-are-soaring-amid-promising-news-in-the-ai-infrastructure-space-8d875e21?mod=mw_rss_topstories",
+          "summary": "Reassuring comments from Nvidia CEO Jensen Huang and deal announcements in the sector helped push stocks like Coreweave and Nebius Group higher.",
+          "published": "2026-12-01T21:58:00+00:00",
+          "source_short": "MarketW",
+          "source_scope": "Internacional"
+        },
+        {
+          "title": "Cerebras’s stock posts big gains following Nvidia partnership",
+          "link": "https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121?mod=mw_rss_topstories",
+          "summary": "Shares of the chip maker remain well below their IPO price.",
+          "published": "2026-12-01T21:44:00+00:00",
+          "source_short": "MarketW",
+          "source_scope": "Internacional"
+        },
         {
           "title": "Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals",
           "link": "https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html",
@@ -204,14 +140,6 @@
           "source_scope": "Internacional"
         },
         {
-          "title": "Peterson: Nvidia’s leadership crisis tests the chipmaker’s role as the ‘central bank of AI’",
-          "link": "https://www.cnbc.com/2026/11/11/nvidia-jensen-huang-ai-financial-system-risk.html",
-          "summary": "The tech giant's web of ties to other companies is raising the possibility that it could do far-reaching economic and financial damage.",
-          "published": "2026-11-19T20:21:10+00:00",
-          "source_short": "CNBC",
-          "source_scope": "Internacional"
-        },
-        {
           "title": "U.S. companies from Nvidia to Apple face a growing China dilemma",
           "link": "https://www.cnbc.com/2026/11/17/us-tech-firms-china-ties-political-pressure.html",
           "summary": "The stakes have just gotten higher for businesses navigating the U.S. and China markets.",
@@ -226,6 +154,70 @@
           "published": "2026-11-13T17:06:57+00:00",
           "source_short": "CNBC",
           "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon",
+      "exchange": "NASDAQ",
+      "sector": "Retail / Nube",
+      "news": [
+        {
+          "title": "Amazon turns to a dot-com-era financing move to fund its AI push",
+          "link": "https://www.marketwatch.com/story/amazon-turns-to-a-dot-com-era-financing-move-to-fund-its-ai-push-7597dc02?mod=mw_rss_topstories",
+          "summary": "Amazon plans to raise as much as $15 billion through the issuance of convertible notes.",
+          "published": "2026-12-01T21:20:00+00:00",
+          "source_short": "MarketW",
+          "source_scope": "Internacional"
+        },
+        {
+          "title": "Amazon nombra a la argentina Rocio Jalil como nueva directora en México",
+          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/amazon-nombra-a-la-argentina-rocio-jalil-como-nueva-directora-en-mexico/",
+          "summary": "El gigante del comercio electrónico dijo que su actual country manager en México, Pedro Huerta, asumirá un nuevo rol en EE.UU.",
+          "published": "2026-12-01T01:05:26+00:00",
+          "source_short": "BB Línea",
+          "source_scope": "México"
+        }
+      ]
+    },
+    {
+      "ticker": "JPM",
+      "name": "JPMorgan Chase",
+      "exchange": "NYSE",
+      "sector": "Banca",
+      "news": [
+        {
+          "title": "Danesa CIP invertirá US$1.500 millones en dos proyectos de energía solar propuestos por el Gobierno de México",
+          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/danesa-cip-invertira-us1500-millones-en-dos-proyectos-de-energia-solar-propuestos-por-el-gobierno-de-mexico/",
+          "summary": "BNP Paribas, JPMorgan Chase Bank, Natixis CIB, Santander y Scotiabank aportaron financiamiento por US$990 millones para uno de los proyectos solares de CIP.",
+          "published": "2026-11-30T13:08:06+00:00",
+          "source_short": "BB Línea",
+          "source_scope": "México"
+        },
+        {
+          "title": "JPMorgan is working on AI agent transactions that don’t involve humans",
+          "link": "https://www.cnbc.com/2026/11/18/jpmorgan-hyundai-card-ai-agents-payments.html",
+          "summary": "JPMorgan and Hyundai Card are looking to expand the use of AI agents in financial transactions.",
+          "published": "2026-11-23T06:06:55+00:00",
+          "source_short": "CNBC",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "BNS",
+      "name": "Scotiabank",
+      "exchange": "NYSE",
+      "sector": "Banca",
+      "news": [
+        {
+          "title": "Danesa CIP invertirá US$1.500 millones en dos proyectos de energía solar propuestos por el Gobierno de México",
+          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/danesa-cip-invertira-us1500-millones-en-dos-proyectos-de-energia-solar-propuestos-por-el-gobierno-de-mexico/",
+          "summary": "BNP Paribas, JPMorgan Chase Bank, Natixis CIB, Santander y Scotiabank aportaron financiamiento por US$990 millones para uno de los proyectos solares de CIP.",
+          "published": "2026-11-30T13:08:06+00:00",
+          "source_short": "BB Línea",
+          "source_scope": "México"
         }
       ]
     },
@@ -534,38 +526,6 @@
       ]
     },
     {
-      "ticker": "BAC",
-      "name": "Bank of America",
-      "exchange": "NYSE",
-      "sector": "Banca",
-      "news": [
-        {
-          "title": "Berkshire Hathaway raised its stake in Delta in the third quarter. It also trimmed a key bank holding",
-          "link": "https://www.cnbc.com/2026/11/16/berkshire-hathaway-raised-its-stake-in-delta-air-in-the-third-quarter.html",
-          "summary": "Berkshire Hathaway added to several stock positions in the third quarter while trimming others, including Bank of America.",
-          "published": "2026-11-16T23:01:19+00:00",
-          "source_short": "CNBC",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "BRK.B",
-      "name": "Berkshire Hathaway",
-      "exchange": "NYSE",
-      "sector": "Finanzas",
-      "news": [
-        {
-          "title": "Berkshire Hathaway raised its stake in Delta in the third quarter. It also trimmed a key bank holding",
-          "link": "https://www.cnbc.com/2026/11/16/berkshire-hathaway-raised-its-stake-in-delta-air-in-the-third-quarter.html",
-          "summary": "Berkshire Hathaway added to several stock positions in the third quarter while trimming others, including Bank of America.",
-          "published": "2026-11-16T23:01:19+00:00",
-          "source_short": "CNBC",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
       "ticker": "VOLARA.MX",
       "name": "Volaris",
       "exchange": "BMV",
@@ -728,56 +688,164 @@
   ],
   "sin_accion": [
     {
-      "title": "¿Por qué sube hoy la acción de Pharming?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-pharming-93CH-3947700",
+      "title": "All I want for Christmas is cash. How can I ask for money without sounding greedy?",
+      "link": "https://www.marketwatch.com/story/all-i-want-for-christmas-is-cash-how-can-i-ask-for-money-without-sounding-greedy-95b0ec8e?mod=mw_rss_topstories",
+      "summary": "‘No one knows what I want more than me, and what I want depends on so many variables.’",
+      "published": "2026-12-01T22:55:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Las acciones de Rocket Companies suben ante su inclusión en el S&P 500",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-rocket-companies-suben-ante-su-inclusion-en-el-sp-500-3949143",
       "summary": "",
-      "published": "2026-12-01T09:51:37+00:00",
+      "published": "2026-12-01T22:36:34+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Las acciones de Forvia suben tras vender su división de Interiores a Apollo",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-forvia-suben-tras-vender-su-division-de-interiores-a-apollo-93CH-3947695",
+      "title": "Midland States Bancorp sube un 2% tras aprobar recompra de acciones por 45 millones de dólares",
+      "link": "https://es.investing.com/news/stock-market-news/midland-states-bancorp-sube-un-2-tras-aprobar-recompra-de-acciones-por-45-millones-de-dolares-3949129",
       "summary": "",
-      "published": "2026-12-01T09:36:51+00:00",
+      "published": "2026-12-01T22:25:13+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "¿Por qué las acciones de Bloom Energy se disparan hoy?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-bloom-energy-se-disparan-hoy-93CH-3947694",
+      "title": "Las acciones de Collegium Pharmaceutical caen por plan de notas convertibles por 200 millones de dólares",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-collegium-pharmaceutical-caen-por-plan-de-notas-convertibles-por-200-millones-de-dolares-3949124",
       "summary": "",
-      "published": "2026-12-01T09:36:34+00:00",
+      "published": "2026-12-01T22:22:33+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Acciones de Pharming suben por datos positivos de leniolisib en fase II",
-      "link": "https://es.investing.com/news/stock-market-news/acciones-de-pharming-suben-por-datos-positivos-de-leniolisib-en-fase-ii-93CH-3947693",
+      "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
+      "link": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories",
+      "summary": "Oil and Treasury yields are rising together again. That could be good news for the economy.",
+      "published": "2026-12-01T22:22:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Las acciones de Guerrilla RF caen tras anunciar una oferta de 2,5 millones de acciones",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-guerrilla-rf-caen-tras-anunciar-una-oferta-de-25-millones-de-acciones-3949116",
       "summary": "",
-      "published": "2026-12-01T09:31:36+00:00",
+      "published": "2026-12-01T22:18:26+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "¿Por qué sube hoy la acción de Xeros Technology?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-xeros-technology-93CH-3947692",
+      "title": "Las acciones de LTC Properties suben tras el prepago de 180 millones de dólares de Prestige",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-ltc-properties-suben-tras-el-prepago-de-180-millones-de-dolares-de-prestige-3949113",
       "summary": "",
-      "published": "2026-12-01T09:30:48+00:00",
+      "published": "2026-12-01T22:15:56+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "¿Por qué se desploma hoy la acción de Rubrik?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploma-hoy-la-accion-de-rubrik-93CH-3947690",
+      "title": "Las acciones de EastGroup Properties caen tras nombrar nuevo director ejecutivo",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-eastgroup-properties-caen-tras-nombrar-nuevo-director-ejecutivo-3949105",
       "summary": "",
-      "published": "2026-12-01T09:28:38+00:00",
+      "published": "2026-12-01T22:12:03+00:00",
       "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Marvell’s stock falls as pending Lumentum deal clouds over upbeat earnings",
+      "link": "https://www.marketwatch.com/story/marvells-stock-falls-as-pending-lumentum-deal-clouds-over-upbeat-earnings-88fb1948?mod=mw_rss_topstories",
+      "summary": "Marvell’s stock falls as pending Lumentum deal clouds over upbeat earnings.",
+      "published": "2026-12-01T21:47:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "My wealthy brother and I split a $6,000 bill 50/50 for our parents’ Christmas flights and hotel. Is that fair?",
+      "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
+      "summary": "“My costs last year came to $3,000, and they went straight onto my credit card.”",
+      "published": "2026-12-01T21:30:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Bloom Energy’s stock is surging as investors cheer a possible SpaceX deal",
+      "link": "https://www.marketwatch.com/story/bloom-energys-stock-is-surging-as-investors-cheer-a-possible-spacex-deal-4c777ca1?mod=mw_rss_topstories",
+      "summary": "A potential team-up may amount to around $15 billion in sales for Bloom, analysts say.",
+      "published": "2026-12-01T21:27:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Anthropic’s stock keeps rising — and this analyst says it’s time to ‘own the leader’",
+      "link": "https://www.marketwatch.com/story/anthropics-stock-keeps-rising-and-this-analyst-says-its-time-to-own-the-leader-7e2c2312?mod=mw_rss_topstories",
+      "summary": "There is increasing optimism on Wall Street about the prospects of the AI lab.",
+      "published": "2026-12-01T21:18:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
+      "link": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
+      "summary": "U.S. GDP growth will be reduced by about 0.2 percentage points this year as fewer immigrants come to the country and more people leave, according to the team.",
+      "published": "2026-12-01T19:57:38+00:00",
+      "source_short": "CNBC",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Gen Z is more likely to bet on sports than invest, poll finds",
+      "link": "https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html",
+      "summary": "A Harris Poll commissioned by Dub found that 44% of Gen Z respondents had placed a sports bet in the past year, while just 29% invested.",
+      "published": "2026-12-01T17:09:44+00:00",
+      "source_short": "CNBC",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Job openings rose in October to highest level in more than two years",
+      "link": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
+      "summary": "Available positions rose to 7.74 million, up by 214,000 from September to reach their highest since May 2024.",
+      "published": "2026-12-01T17:01:17+00:00",
+      "source_short": "CNBC",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "China restricts exports of humanoid robots — and underlying tech",
+      "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+      "summary": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
+      "published": "2026-12-01T15:37:08+00:00",
+      "source_short": "CNBC",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Costa Rica, México y Colombia, entre los países de la OCDE con inflación energética más baja",
+      "link": "https://www.bloomberglinea.com/latinoamerica/mexico/costa-rica-mexico-y-colombia-entre-los-paises-de-la-ocde-con-inflacion-energetica-mas-baja/",
+      "summary": "Los precios de la energía fueron el principal factor de la aceleración inflacionaria entre los países miembro de la OCDE.",
+      "published": "2026-12-01T11:56:53+00:00",
+      "source_short": "BB Línea",
+      "source_scope": "México",
+      "tickers": []
+    },
+    {
+      "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
+      "link": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
+      "summary": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
+      "published": "2026-12-01T11:23:18+00:00",
+      "source_short": "CNBC",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -800,75 +868,12 @@
       "tickers": []
     },
     {
-      "title": "China restricts exports of humanoid robots — and underlying tech",
-      "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
-      "summary": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
-      "published": "2026-12-01T02:56:04+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
       "title": "Ingresos de México se contraen a octubre golpeados por caída en petróleo e ISR",
       "link": "https://www.bloomberglinea.com/latinoamerica/mexico/ingresos-de-mexico-se-contraen-a-octubre-golpeados-por-caida-en-petroleo-e-isr/",
       "summary": "Los ingresos presupuestarios ascendieron a MXN$6,9 billones entre enero y octubre, monto que representó una contracción de -1,7% real anual respecto de igual periodo del 2025.",
       "published": "2026-12-01T01:04:40+00:00",
       "source_short": "BB Línea",
       "source_scope": "México",
-      "tickers": []
-    },
-    {
-      "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
-      "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
-      "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
-      "published": "2026-11-30T22:30:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
-      "link": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories",
-      "summary": "December is typically a good month for stocks, but the S&P 500 has declined that last two Decembers — it has never fallen for the month in three straight years.",
-      "published": "2026-11-30T22:29:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
-      "link": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
-      "summary": "“He explained that he wasn’t trying to hide the payment, but his former wife lost her job in a medical billing company.”",
-      "published": "2026-11-30T22:00:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "These were the worst-performing stocks during a November marked by market mood swings",
-      "link": "https://www.marketwatch.com/story/these-were-the-worst-performing-stocks-during-a-november-marked-by-market-mood-swings-31df505f?mod=mw_rss_topstories",
-      "summary": "The month also had its share of winners among the S&P 500, led by AppLovin’s 79% gain.",
-      "published": "2026-11-30T21:56:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Has AI cracked digital encryption? Cybersecurity stocks are soaring, but the situation isn’t so clear.",
-      "link": "https://www.marketwatch.com/story/has-ai-cracked-digital-encryption-cybersecurity-stocks-are-soaring-but-the-situation-isnt-so-clear-c38c4743?mod=mw_rss_topstories",
-      "summary": "Rumors of a massive AI encryption breakthrough may be premature, analysts say, but there are other big drivers of Monday’s cybersecurity rally.",
-      "published": "2026-11-30T21:50:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "The S&P 500’s 200-day moving average used to predict bear markets. Not anymore — here’s what broke it.",
-      "link": "https://www.marketwatch.com/story/the-s-p-500s-200-day-moving-average-used-to-predict-bear-markets-not-anymore-heres-what-broke-it-6a89be34?mod=mw_rss_topstories",
-      "summary": "There are many good reasons to worry that the bull market has come to an end. But the S&P 500 trading below its 200-day moving average is not one of them.",
-      "published": "2026-11-30T21:48:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
       "tickers": []
     },
     {
@@ -885,33 +890,6 @@
       "link": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
       "summary": "A strong economic growth print would give India's central bank more room to tighten the monetary policy to curb rising inflation.",
       "published": "2026-11-30T11:06:32+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
-      "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
-      "summary": "Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation.",
-      "published": "2026-11-30T06:43:14+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
-      "link": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
-      "summary": "The Kingdom is moving from \"spending and delivery at any cost\" to \"spending and delivery at the right cost,\" Economic Minister Faisal Alibrahim told CNBC.",
-      "published": "2026-11-28T06:00:01+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Even the price of toys is on the rise. How Americans are scaling back holiday plans",
-      "link": "https://www.cnbc.com/2026/11/25/holiday-inflation-thanksgiving-travel-food-gifts.html",
-      "summary": "U.S. consumers face higher food, travel and gift costs in 2026 as inflation and Iran-war energy shocks pressure holiday budgets.",
-      "published": "2026-11-27T21:45:41+00:00",
       "source_short": "CNBC",
       "source_scope": "Internacional",
       "tickers": []
@@ -957,15 +935,6 @@
       "link": "https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html",
       "summary": "Xpeng Co-President Brian Gu shared his humanoid robot predictions with CNBC in an interview Thursday.",
       "published": "2026-11-26T07:30:11+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Beware higher correlation but nab high U.S. credit yields, fund managers say",
-      "link": "https://www.cnbc.com/2026/11/26/mispricing-risk-fund-managers-ai-volatility.html",
-      "summary": "The AI boom could trigger a recession, but data centers remain an attractive investment opportunity, a hedge fund manager said.",
-      "published": "2026-11-26T05:36:01+00:00",
       "source_short": "CNBC",
       "source_scope": "Internacional",
       "tickers": []
@@ -1041,20 +1010,11 @@
       "source_short": "BB Línea",
       "source_scope": "México",
       "tickers": []
-    },
-    {
-      "title": "Minuta de Banxico exhibe choques por posición frente a la Fed y dólar se dispara a MXN$19",
-      "link": "https://www.bloomberglinea.com/latinoamerica/mexico/minuta-de-banxico-exhibe-choques-por-posicion-frente-a-la-fed-y-dolar-se-dispara-a-mxn19/",
-      "summary": "Los subgobernadores disidentes Galia Borja y Jonathan Heath advierten retraso en convergencia de la inflación.",
-      "published": "2026-11-19T17:31:10+00:00",
-      "source_short": "BB Línea",
-      "source_scope": "México",
-      "tickers": []
     }
   ],
   "totales": {
     "articulos": 180,
-    "acciones_con_noticias": 27,
+    "acciones_con_noticias": 23,
     "sin_accion": 36
   }
 }
