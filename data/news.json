@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T04:05:34.938864+00:00",
+  "generated_at": "2026-12-01T10:04:43.205982+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -20,7 +20,7 @@
       "lang": "es",
       "site_url": "https://es.investing.com/news/stock-market-news",
       "article_count": 10,
-      "ventana_horas": 1.5,
+      "ventana_horas": 0.7,
       "ok": true
     },
     {
@@ -31,7 +31,7 @@
       "lang": "en",
       "site_url": "https://www.cnbc.com/markets/",
       "article_count": 30,
-      "ventana_horas": 494.8,
+      "ventana_horas": 488.6,
       "ok": true
     },
     {
@@ -102,22 +102,6 @@
       ]
     },
     {
-      "ticker": "MU",
-      "name": "Micron",
-      "exchange": "NASDAQ",
-      "sector": "Semiconductores",
-      "news": [
-        {
-          "title": "Micron’s stock took a beating in November. Here’s how December could change its fortunes.",
-          "link": "https://www.marketwatch.com/story/microns-stock-took-a-beating-in-november-heres-how-december-could-change-its-fortunes-5404da8e?mod=mw_rss_topstories",
-          "summary": "Micron is gearing up for earnings and the launch of a sizable buyback program.",
-          "published": "2026-11-30T21:36:00+00:00",
-          "source_short": "MarketW",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
       "ticker": "JPM",
       "name": "JPMorgan Chase",
       "exchange": "NYSE",
@@ -137,6 +121,22 @@
           "summary": "JPMorgan and Hyundai Card are looking to expand the use of AI agents in financial transactions.",
           "published": "2026-11-23T06:06:55+00:00",
           "source_short": "CNBC",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "MU",
+      "name": "Micron",
+      "exchange": "NASDAQ",
+      "sector": "Semiconductores",
+      "news": [
+        {
+          "title": "Micron’s stock took a beating in November. Here’s how December could change its fortunes.",
+          "link": "https://www.marketwatch.com/story/microns-stock-took-a-beating-in-november-heres-how-december-could-change-its-fortunes-5404da8e?mod=mw_rss_topstories",
+          "summary": "Micron is gearing up for earnings and the launch of a sizable buyback program.",
+          "published": "2026-11-30T21:36:00+00:00",
+          "source_short": "MarketW",
           "source_scope": "Internacional"
         }
       ]
@@ -728,64 +728,64 @@
   ],
   "sin_accion": [
     {
-      "title": "DeepSeek busca contratar para agentes de IA de oficina y diseño de chips",
-      "link": "https://es.investing.com/news/stock-market-news/deepseek-busca-contratar-para-agentes-de-ia-de-oficina-y-diseno-de-chips-93CH-3947397",
+      "title": "¿Por qué sube hoy la acción de Pharming?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-pharming-93CH-3947700",
       "summary": "",
-      "published": "2026-12-01T03:52:45+00:00",
+      "published": "2026-12-01T09:51:37+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "¿Por qué cae hoy la acción de Ubtech Robotics?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-ubtech-robotics-93CH-3947389",
+      "title": "Las acciones de Forvia suben tras vender su división de Interiores a Apollo",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-forvia-suben-tras-vender-su-division-de-interiores-a-apollo-93CH-3947695",
       "summary": "",
-      "published": "2026-12-01T03:33:03+00:00",
+      "published": "2026-12-01T09:36:51+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "¿Por qué cae hoy la acción del Aeropuerto de Auckland?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-del-aeropuerto-de-auckland-93CH-3947390",
+      "title": "¿Por qué las acciones de Bloom Energy se disparan hoy?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-bloom-energy-se-disparan-hoy-93CH-3947694",
       "summary": "",
-      "published": "2026-12-01T03:33:03+00:00",
+      "published": "2026-12-01T09:36:34+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "¿Por qué cae hoy la acción de Unitree Robotics?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-unitree-robotics-93CH-3947388",
+      "title": "Acciones de Pharming suben por datos positivos de leniolisib en fase II",
+      "link": "https://es.investing.com/news/stock-market-news/acciones-de-pharming-suben-por-datos-positivos-de-leniolisib-en-fase-ii-93CH-3947693",
       "summary": "",
-      "published": "2026-12-01T03:32:52+00:00",
+      "published": "2026-12-01T09:31:36+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Las bolsas asiáticas suben impulsadas por los chips; China rezagada",
-      "link": "https://es.investing.com/news/stock-market-news/las-bolsas-asiaticas-suben-impulsadas-por-los-chips-china-rezagada-3947381",
+      "title": "¿Por qué sube hoy la acción de Xeros Technology?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-xeros-technology-93CH-3947692",
       "summary": "",
-      "published": "2026-12-01T03:20:44+00:00",
+      "published": "2026-12-01T09:30:48+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Termina hoy: 5 herramientas de InvestingPro para Wall Street, con hasta un 60% de descuento",
-      "link": "https://es.investing.com/news/stock-market-news/termina-hoy-5-herramientas-de-investingpro-para-wall-street-con-hasta-un-60-de-descuento-3947382",
+      "title": "¿Por qué se desploma hoy la acción de Rubrik?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploma-hoy-la-accion-de-rubrik-93CH-3947690",
       "summary": "",
-      "published": "2026-12-01T03:16:31+00:00",
+      "published": "2026-12-01T09:28:38+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "China restricts exports of humanoid robots — and underlying tech",
-      "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
-      "summary": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
-      "published": "2026-12-01T02:56:04+00:00",
+      "title": "South Korea exports more than double in November as chip shipments surge 265%",
+      "link": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
+      "summary": "South Korea’s exports more than doubled year on year in November, driven by a 265% surge in semiconductor shipments.",
+      "published": "2026-12-01T08:27:32+00:00",
       "source_short": "CNBC",
       "source_scope": "Internacional",
       "tickers": []
@@ -794,7 +794,16 @@
       "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
       "link": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
       "summary": "China has begun enforcing tougher outbound investment rules, giving Beijing broader oversight of the capital, technology and talent leaving the country.",
-      "published": "2026-12-01T01:12:25+00:00",
+      "published": "2026-12-01T05:07:54+00:00",
+      "source_short": "CNBC",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "China restricts exports of humanoid robots — and underlying tech",
+      "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+      "summary": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
+      "published": "2026-12-01T02:56:04+00:00",
       "source_short": "CNBC",
       "source_scope": "Internacional",
       "tickers": []
@@ -912,15 +921,6 @@
       "link": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
       "summary": "The November sell-off has so far pushed the S&P 500 into a correction. History shows that a correction doesn't always lead to a bear market, or a recession.",
       "published": "2026-11-27T13:21:56+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "‘Ready for any storm’: UAE minister optimistic on economy as IMF lifts forecast",
-      "link": "https://www.cnbc.com/2026/11/25/uae-iran-war-economy-oil.html",
-      "summary": "The UAE is optimistic about achieving 7%-8% economic growth next year, banking on a \"different\" economic model.",
-      "published": "2026-11-27T08:47:36+00:00",
       "source_short": "CNBC",
       "source_scope": "Internacional",
       "tickers": []
