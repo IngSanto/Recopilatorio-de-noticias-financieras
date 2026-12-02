@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T11:56:40.218768+00:00",
+  "generated_at": "2026-12-02T16:55:46.297871+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -20,7 +20,7 @@
       "lang": "es",
       "site_url": "https://es.investing.com/news/stock-market-news",
       "article_count": 10,
-      "ventana_horas": 0.7,
+      "ventana_horas": 1.1,
       "ok": true
     },
     {
@@ -31,7 +31,7 @@
       "lang": "en",
       "site_url": "https://www.cnbc.com/markets/",
       "article_count": 30,
-      "ventana_horas": 449.6,
+      "ventana_horas": 450.1,
       "ok": true
     },
     {
@@ -42,7 +42,7 @@
       "lang": "en",
       "site_url": "https://www.cnbc.com/finance/",
       "article_count": 30,
-      "ventana_horas": 336.2,
+      "ventana_horas": 343.3,
       "ok": true
     },
     {
@@ -64,7 +64,7 @@
       "lang": "en",
       "site_url": "https://www.marketwatch.com/",
       "article_count": 10,
-      "ventana_horas": 10.8,
+      "ventana_horas": 3.3,
       "ok": true
     }
   ],
@@ -76,11 +76,27 @@
       "sector": "Semiconductores",
       "news": [
         {
-          "title": "Las acciones de Nvidia caen antes de apertura tras acusaciones a Huang",
-          "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-nvidia-caen-antes-de-apertura-tras-acusaciones-a-huang-3949887",
+          "title": "Republican and Democratic lawmakers are frustrated with Jensen Huang’s evasiveness. Now they’re grilling Nvidia’s top lawyer.",
+          "link": "https://www.marketwatch.com/story/republican-and-democratic-lawmakers-are-frustrated-with-jensen-huangs-evasiveness-now-theyre-grilling-nvidias-top-lawyer-aadf9a46?mod=mw_rss_topstories",
+          "summary": "In his testimony, the Nvidia CEO often said, “I don’t know, I do not recall,” according to one House committee chair.",
+          "published": "2026-12-02T16:46:00+00:00",
+          "source_short": "MarketW",
+          "source_scope": "Internacional"
+        },
+        {
+          "title": "S&P 500, Dow Jones, IPC: Nvidia en la mira de Wall Street; Buffett muere y BRK cae",
+          "link": "https://es.investing.com/news/stock-market-news/sp-500-dow-jones-ipc-nvidia-en-la-mira-de-wall-street-buffett-muere-y-brk-cae-3950637",
           "summary": "",
-          "published": "2026-12-02T11:31:22+00:00",
+          "published": "2026-12-02T15:52:11+00:00",
           "source_short": "Investing",
+          "source_scope": "Internacional"
+        },
+        {
+          "title": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
+          "link": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
+          "summary": "Jensen Huang's return as Nvidia CEO demonstrates that the U.S.-China artificial intelligence race is not just about semiconductors, but tech talent too.",
+          "published": "2026-12-02T13:21:54+00:00",
+          "source_short": "CNBC",
           "source_scope": "Internacional"
         },
         {
@@ -96,14 +112,6 @@
           "link": "https://www.cnbc.com/2026/11/26/nvidias-volatile-swings-expose-risks-of-single-stock-etfs.html",
           "summary": "ETF Action founding partner Mike Akins and GraniteShares CEO Will Rhind react to Nvidia's sharp losses and latest comeback.",
           "published": "2026-11-26T16:00:01+00:00",
-          "source_short": "CNBC",
-          "source_scope": "Internacional"
-        },
-        {
-          "title": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
-          "link": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
-          "summary": "Jensen Huang's return as Nvidia CEO demonstrates that the U.S.-China artificial intelligence race is not just about semiconductors, but tech talent too.",
-          "published": "2026-11-25T14:29:00+00:00",
           "source_short": "CNBC",
           "source_scope": "Internacional"
         },
@@ -126,19 +134,27 @@
       ]
     },
     {
+      "ticker": "BRK.B",
+      "name": "Berkshire Hathaway",
+      "exchange": "NYSE",
+      "sector": "Finanzas",
+      "news": [
+        {
+          "title": "Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died",
+          "link": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
+          "summary": "Buffett once said he thought the stock would gain ground upon his death because investors would start speculating about a breakup of the conglomerate.",
+          "published": "2026-12-02T16:31:00+00:00",
+          "source_short": "MarketW",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
       "ticker": "JPM",
       "name": "JPMorgan Chase",
       "exchange": "NYSE",
       "sector": "Banca",
       "news": [
-        {
-          "title": "JPMorgan rebaja la calificación de MTU Aero Engines y sus acciones caen",
-          "link": "https://es.investing.com/news/stock-market-news/jpmorgan-rebaja-la-calificacion-de-mtu-aero-engines-y-sus-acciones-caen-93CH-3949766",
-          "summary": "",
-          "published": "2026-12-02T10:58:00+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        },
         {
           "title": "Danesa CIP invertirá US$1.500 millones en dos proyectos de energía solar propuestos por el Gobierno de México",
           "link": "https://www.bloomberglinea.com/latinoamerica/mexico/danesa-cip-invertira-us1500-millones-en-dos-proyectos-de-energia-solar-propuestos-por-el-gobierno-de-mexico/",
@@ -153,54 +169,6 @@
           "summary": "JPMorgan and Hyundai Card are looking to expand the use of AI agents in financial transactions.",
           "published": "2026-11-23T06:06:55+00:00",
           "source_short": "CNBC",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "HSBC",
-      "name": "HSBC",
-      "exchange": "NYSE",
-      "sector": "Banca",
-      "news": [
-        {
-          "title": "Is the AI trade broken? These strategists say booming cloud forecasts and 50% higher GPU prices prove otherwise.",
-          "link": "https://www.marketwatch.com/story/is-the-ai-trade-broken-these-strategists-say-booming-cloud-forecasts-and-50-higher-gpu-prices-prove-otherwise-31b645f6?mod=mw_rss_topstories",
-          "summary": "Strategists at the British bank HSBC argued that valuations have hit 2022 lows while cloud revenues are set to soar.",
-          "published": "2026-12-02T11:31:00+00:00",
-          "source_short": "MarketW",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "ORCL",
-      "name": "Oracle",
-      "exchange": "NYSE",
-      "sector": "Tecnología",
-      "news": [
-        {
-          "title": "Warren Buffett, the world’s best-known investor and former chairman of Berkshire Hathaway, dies at 96",
-          "link": "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9?mod=mw_rss_topstories",
-          "summary": "Known as the “Oracle of Omaha” for his closely followed pronouncements on markets and investing as well as his folksy demeanor and practical lifestyle tips, Buffett is seen as perhaps the most successful investor of the past six decades or more.",
-          "published": "2026-12-02T01:07:00+00:00",
-          "source_short": "MarketW",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "BRK.B",
-      "name": "Berkshire Hathaway",
-      "exchange": "NYSE",
-      "sector": "Finanzas",
-      "news": [
-        {
-          "title": "Warren Buffett, the world’s best-known investor and former chairman of Berkshire Hathaway, dies at 96",
-          "link": "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9?mod=mw_rss_topstories",
-          "summary": "Known as the “Oracle of Omaha” for his closely followed pronouncements on markets and investing as well as his folksy demeanor and practical lifestyle tips, Buffett is seen as perhaps the most successful investor of the past six decades or more.",
-          "published": "2026-12-02T01:07:00+00:00",
-          "source_short": "MarketW",
           "source_scope": "Internacional"
         }
       ]
@@ -696,92 +664,92 @@
   ],
   "sin_accion": [
     {
-      "title": "México discute aumento del salario mínimo 2027 con pronósticos de empleo a la baja",
-      "link": "https://www.bloomberglinea.com/latinoamerica/mexico/mexico-discute-aumento-del-salario-minimo-2027-con-pronosticos-de-empleo-a-la-baja/",
-      "summary": "Banxico actualizó su pronóstico de creación de empleos para cierre de año y en su nuevo estimado ve menos generación de puestos de trabajo formales.",
-      "published": "2026-12-02T11:52:45+00:00",
-      "source_short": "BB Línea",
-      "source_scope": "México",
+      "title": "¿Por qué sube hoy la acción de Microvision?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-microvision-93CH-3950681",
+      "summary": "",
+      "published": "2026-12-02T16:32:47+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Why Warren Buffett’s death is a pivotal moment for a stock market caught between ‘gambling’ and artificial intelligence",
-      "link": "https://www.marketwatch.com/story/why-warren-buffetts-death-is-a-pivotal-moment-for-a-stock-market-caught-between-gambling-and-artificial-intelligence-44b597af?mod=mw_rss_topstories",
-      "summary": "Major investors pay tribute to the late Warren Buffett, who has died just as markets are grappling with uncertainty around one of the biggest investment themes in decades.",
-      "published": "2026-12-02T11:45:00+00:00",
+      "title": "¿Por qué las acciones de Big Sky Industrial se disparan hoy?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-big-sky-industrial-se-disparan-hoy-93CH-3950680",
+      "summary": "",
+      "published": "2026-12-02T16:32:41+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "SEBI advierte a inversores sobre valores extranjeros tras una brecha de datos",
+      "link": "https://es.investing.com/news/stock-market-news/sebi-advierte-a-inversores-sobre-valores-extranjeros-tras-una-brecha-de-datos-93CH-3950666",
+      "summary": "",
+      "published": "2026-12-02T16:21:00+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Keystone RV de Thor cerrará sus plantas en Oregón y eliminará 353 empleos",
+      "link": "https://es.investing.com/news/stock-market-news/keystone-rv-de-thor-cerrara-plantas-en-oregon-y-eliminara-353-empleos-3950667",
+      "summary": "",
+      "published": "2026-12-02T16:20:46+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+      "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+      "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
+      "published": "2026-12-02T16:15:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Acciones de Vestas suben 4% tras mejora de BofA por pedidos eólicos en EE.UU.",
-      "link": "https://es.investing.com/news/stock-market-news/acciones-de-vestas-suben-4-tras-mejora-de-bofa-por-pedidos-eolicos-en-eeuu-3949861",
+      "title": "Vistra y Diamondback se asocian con KKR en un centro de datos en Texas por 2.300 millones de dólares",
+      "link": "https://es.investing.com/news/stock-market-news/vistra-y-diamondback-se-asocian-con-kkr-en-un-centro-de-datos-en-texas-por-2300-millones-de-dolares-3950650",
       "summary": "",
-      "published": "2026-12-02T11:22:22+00:00",
+      "published": "2026-12-02T16:02:35+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
-      "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
-      "summary": "“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”",
-      "published": "2026-12-02T11:15:00+00:00",
+      "title": "High mortgage rates are hurting sales of engagement rings, major jeweler says",
+      "link": "https://www.marketwatch.com/story/high-mortgage-rates-are-hurting-sales-of-engagement-rings-major-jeweler-says-fa2a93ee?mod=mw_rss_topstories",
+      "summary": "“Buying a home is a key event for many couples as they consider engagement,” Signet’s CEO says.",
+      "published": "2026-12-02T16:00:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Sticky inflation, an El Niño food shock and a yield-curve inversion: What could catch investors by surprise in 2027",
-      "link": "https://www.marketwatch.com/story/sticky-inflation-an-el-nino-food-shock-and-a-yield-curve-inversion-what-could-catch-investors-by-surprise-in-2027-09f0e3a7?mod=mw_rss_topstories",
-      "summary": "One research firm says markets are complacent about the extent of monetary tightening, inflation and the potential for a growth shock in 2027.",
-      "published": "2026-12-02T11:05:00+00:00",
+      "title": "¿Por qué cae hoy la acción del Bank of Nova Scotia?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-del-bank-of-nova-scotia-93CH-3950644",
+      "summary": "",
+      "published": "2026-12-02T15:56:11+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Is it rude to ask people to give me cash — and only cash — this Christmas?",
+      "link": "https://www.marketwatch.com/story/all-i-want-for-christmas-is-cash-how-can-i-ask-for-money-without-sounding-greedy-95b0ec8e?mod=mw_rss_topstories",
+      "summary": "‘No one knows what I want more than me, and what I want depends on so many variables.’",
+      "published": "2026-12-02T15:30:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "¿Por qué se dispara hoy la acción de Box?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-box-93CH-3949806",
-      "summary": "",
-      "published": "2026-12-02T11:04:07+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de Novartis?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-novartis-93CH-3949787",
-      "summary": "",
-      "published": "2026-12-02T11:01:58+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Kepler rebaja la renta variable de EE.UU. por la incertidumbre tecnológica y mejora Europa",
-      "link": "https://es.investing.com/news/stock-market-news/kepler-rebaja-la-renta-variable-de-eeuu-por-la-incertidumbre-tecnologica-y-mejora-europa-3949808",
-      "summary": "",
-      "published": "2026-12-02T11:00:22+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "¿Por qué se dispara hoy la acción de Ooma?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-ooma-93CH-3949760",
-      "summary": "",
-      "published": "2026-12-02T10:57:19+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de Credo Technology?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-credo-technology-93CH-3949749",
-      "summary": "",
-      "published": "2026-12-02T10:51:52+00:00",
-      "source_short": "Investing",
+      "title": "Private companies added 76,000 jobs in November, close to expectations",
+      "link": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+      "summary": "The ADP report serves as a precursor for the nonfarm payrolls count that the Bureau of Labor Statistics will release Friday.",
+      "published": "2026-12-02T15:25:52+00:00",
+      "source_short": "CNBC",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -789,27 +757,54 @@
       "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
       "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
       "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
-      "published": "2026-12-02T10:15:00+00:00",
+      "published": "2026-12-02T15:15:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Remembering Warren Buffett, from the bets that made him famous to his investment plan for his wife",
-      "link": "https://www.marketwatch.com/story/remembering-warren-buffett-from-the-bets-that-made-him-famous-to-his-investment-plan-for-his-wife-795486b4?mod=mw_rss_topstories",
-      "summary": "The investment world is remembering the late, great Warren Buffett.",
-      "published": "2026-12-02T10:06:00+00:00",
+      "title": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life",
+      "link": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
+      "summary": "The new names are honest. The trust fund is not: the “standard” benefit is scheduled to pay 78% in late 2032.",
+      "published": "2026-12-02T14:43:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "What luxury real estate buyers want most, according to The Agency founder Mauricio Umansky",
-      "link": "https://www.marketwatch.com/story/what-luxury-real-estate-buyers-want-most-according-to-the-agency-founder-mauricio-umansky-bfbc45cf?mod=mw_rss_topstories",
-      "summary": "Luxury real estate broker Mauricio Umansky has a read on what makes a multimillion-dollar home irresistible.",
-      "published": "2026-12-02T09:58:00+00:00",
+      "title": "‘The casino has gotten very attractive to people’: Warren Buffett has died at a pivotal moment for the stock market",
+      "link": "https://www.marketwatch.com/story/why-warren-buffetts-death-is-a-pivotal-moment-for-a-stock-market-caught-between-gambling-and-artificial-intelligence-44b597af?mod=mw_rss_topstories",
+      "summary": "Major investors pay tribute to the late Warren Buffett, who has died just as markets are grappling with uncertainty around one of the biggest investment themes in decades.",
+      "published": "2026-12-02T13:40:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Robots could be doing household chores in just 1-2 years, Chinese EV firm says",
+      "link": "https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html",
+      "summary": "Xpeng Co-President Brian Gu shared his humanoid robot predictions with CNBC in an interview Thursday.",
+      "published": "2026-12-02T13:22:27+00:00",
+      "source_short": "CNBC",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "China restricts exports of humanoid robots — and underlying tech",
+      "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+      "summary": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
+      "published": "2026-12-02T13:11:42+00:00",
+      "source_short": "CNBC",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "México discute aumento del salario mínimo 2027 con pronósticos de empleo a la baja",
+      "link": "https://www.bloomberglinea.com/latinoamerica/mexico/mexico-discute-aumento-del-salario-minimo-2027-con-pronosticos-de-empleo-a-la-baja/",
+      "summary": "Banxico actualizó su pronóstico de creación de empleos para cierre de año y en su nuevo estimado ve menos generación de puestos de trabajo formales.",
+      "published": "2026-12-02T11:52:45+00:00",
+      "source_short": "BB Línea",
+      "source_scope": "México",
       "tickers": []
     },
     {
@@ -826,15 +821,6 @@
       "link": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
       "summary": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation.",
       "published": "2026-12-02T08:28:24+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "China restricts exports of humanoid robots — and underlying tech",
-      "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
-      "summary": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
-      "published": "2026-12-02T06:18:01+00:00",
       "source_short": "CNBC",
       "source_scope": "Internacional",
       "tickers": []
@@ -894,15 +880,6 @@
       "tickers": []
     },
     {
-      "title": "South Korea exports more than double in November as chip shipments surge 265%",
-      "link": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
-      "summary": "South Korea’s exports more than doubled year on year in November, driven by a 265% surge in semiconductor shipments.",
-      "published": "2026-12-01T08:27:32+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
       "title": "Ingresos de México se contraen a octubre golpeados por caída en petróleo e ISR",
       "link": "https://www.bloomberglinea.com/latinoamerica/mexico/ingresos-de-mexico-se-contraen-a-octubre-golpeados-por-caida-en-petroleo-e-isr/",
       "summary": "Los ingresos presupuestarios ascendieron a MXN$6,9 billones entre enero y octubre, monto que representó una contracción de -1,7% real anual respecto de igual periodo del 2025.",
@@ -945,15 +922,6 @@
       "published": "2026-11-26T23:49:52+00:00",
       "source_short": "BB Línea",
       "source_scope": "México",
-      "tickers": []
-    },
-    {
-      "title": "Semiconductor chips are the new oil. Here's why",
-      "link": "https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html",
-      "summary": "Semiconductor exports overtook oil and gas for the first time in 2026, as the AI boom fueled chip demand.",
-      "published": "2026-11-26T17:52:15+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
       "tickers": []
     },
     {
@@ -1022,7 +990,7 @@
   ],
   "totales": {
     "articulos": 180,
-    "acciones_con_noticias": 26,
+    "acciones_con_noticias": 24,
     "sin_accion": 36
   }
 }
