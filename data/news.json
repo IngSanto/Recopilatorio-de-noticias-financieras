@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T04:11:26.810357+00:00",
+  "generated_at": "2026-12-03T16:01:45.004599+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -9,7 +9,7 @@
       "lang": "es",
       "site_url": "https://www.bloomberglinea.com/latinoamerica/mexico/",
       "article_count": 100,
-      "ventana_horas": 8791.3,
+      "ventana_horas": 8807.5,
       "ok": true
     },
     {
@@ -20,7 +20,7 @@
       "lang": "es",
       "site_url": "https://es.investing.com/news/stock-market-news",
       "article_count": 10,
-      "ventana_horas": 4.0,
+      "ventana_horas": 0.3,
       "ok": true
     },
     {
@@ -42,7 +42,7 @@
       "lang": "en",
       "site_url": "https://www.cnbc.com/finance/",
       "article_count": 30,
-      "ventana_horas": 343.3,
+      "ventana_horas": 360.7,
       "ok": true
     },
     {
@@ -64,7 +64,7 @@
       "lang": "en",
       "site_url": "https://www.marketwatch.com/",
       "article_count": 10,
-      "ventana_horas": 7.2,
+      "ventana_horas": 2.0,
       "ok": true
     }
   ],
@@ -76,34 +76,10 @@
       "sector": "Semiconductores",
       "news": [
         {
-          "title": "El abogado de Nvidia testifica que Alice Huang pidió un empleo, según un congresista",
-          "link": "https://es.investing.com/news/stock-market-news/el-abogado-de-nvidia-testifica-que-alice-huang-pidio-un-empleo-segun-un-congresista-3951204",
-          "summary": "",
-          "published": "2026-12-03T02:33:15+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        },
-        {
-          "title": "Los futuros de las acciones de EE.UU. caen por Nvidia y tipos de interés",
-          "link": "https://es.investing.com/news/stock-market-news/los-futuros-de-las-acciones-de-eeuu-caen-por-nvidia-y-tipos-de-interes-3951171",
-          "summary": "",
-          "published": "2026-12-03T00:29:06+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        },
-        {
-          "title": "El secretario de Comercio Lutnick dice que \"no tiene nada que ocultar\" en el escándalo de Nvidia y China",
-          "link": "https://es.investing.com/news/stock-market-news/el-secretario-de-comercio-lutnick-dice-que-no-tiene-nada-que-ocultar-en-el-escandalo-de-nvidia-y-china-3951154",
-          "summary": "",
-          "published": "2026-12-02T23:49:12+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        },
-        {
-          "title": "What’s at stake as Nvidia CEO Jensen Huang faces public Senate grilling on Thursday",
-          "link": "https://www.marketwatch.com/story/whats-at-stake-as-nvidia-ceo-jensen-huang-faces-public-senate-grilling-on-thursday-fa83a16e?mod=mw_rss_topstories",
-          "summary": "Rules around access to advanced U.S. chips have been debated for years, and Huang’s testimony could drive momentum to implement more, experts say.",
-          "published": "2026-12-02T20:33:00+00:00",
+          "title": "They lined up at 3:45 a.m. for the Jensen Huang hearing. ‘We’re here to watch Jensen get raked over the coals.’",
+          "link": "https://www.marketwatch.com/story/they-lined-up-at-3-45-a-m-for-the-jensen-huang-hearing-were-here-to-watch-jensen-get-raked-over-the-coals-291e7211?mod=mw_rss_topstories",
+          "summary": "The Nvidia CEO’s public hearing on Thursday attracted high school and college students, stock-market investors, artificial-intelligence researchers and safety activists.",
+          "published": "2026-12-03T15:31:00+00:00",
           "source_short": "MarketW",
           "source_scope": "Internacional"
         },
@@ -150,64 +126,120 @@
       ]
     },
     {
-      "ticker": "ORCL",
-      "name": "Oracle",
-      "exchange": "NYSE",
-      "sector": "Tecnología",
-      "news": [
-        {
-          "title": "Thanks to Warren Buffett, three ‘magic beans’ set me up for financial independence",
-          "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-          "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
-          "published": "2026-12-03T03:16:00+00:00",
-          "source_short": "MarketW",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "CRM",
-      "name": "Salesforce",
-      "exchange": "NYSE",
-      "sector": "Tecnología",
-      "news": [
-        {
-          "title": "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth",
-          "link": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
-          "summary": "Salesforce beat earnings and revenue estimates but projected a fourth-quarter slowdown as acquisition tailwinds fade.",
-          "published": "2026-12-03T01:05:00+00:00",
-          "source_short": "MarketW",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "TSLA",
-      "name": "Tesla",
+      "ticker": "AMZN",
+      "name": "Amazon",
       "exchange": "NASDAQ",
-      "sector": "Automotriz",
+      "sector": "Retail / Nube",
       "news": [
         {
-          "title": "Tesla cancela su chip AI4.5 y estudia usar chips de robots en sus coches",
-          "link": "https://es.investing.com/news/stock-market-news/tesla-cancela-su-chip-ai45-y-estudia-usar-chips-de-robots-en-sus-coches-93CH-3951178",
+          "title": "¿Por qué caen hoy las acciones de Amazon?",
+          "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-amazon-93CH-3952496",
           "summary": "",
-          "published": "2026-12-03T00:53:21+00:00",
+          "published": "2026-12-03T15:23:19+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        },
+        {
+          "title": "Amazon nombra a la argentina Rocio Jalil como nueva directora en México",
+          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/amazon-nombra-a-la-argentina-rocio-jalil-como-nueva-directora-en-mexico/",
+          "summary": "El gigante del comercio electrónico dijo que su actual country manager en México, Pedro Huerta, asumirá un nuevo rol en EE.UU.",
+          "published": "2026-12-01T01:05:26+00:00",
+          "source_short": "BB Línea",
+          "source_scope": "México"
+        }
+      ]
+    },
+    {
+      "ticker": "COIN",
+      "name": "Coinbase",
+      "exchange": "NASDAQ",
+      "sector": "Cripto",
+      "news": [
+        {
+          "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
+          "link": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
+          "summary": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.",
+          "published": "2026-12-03T15:58:18+00:00",
+          "source_short": "CNBC",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft",
+      "exchange": "NASDAQ",
+      "sector": "Tecnología",
+      "news": [
+        {
+          "title": "¿Por qué cae hoy la acción de Microsoft?",
+          "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-microsoft-93CH-3952516",
+          "summary": "",
+          "published": "2026-12-03T15:32:25+00:00",
           "source_short": "Investing",
           "source_scope": "Internacional"
         }
       ]
     },
     {
-      "ticker": "BRK.B",
-      "name": "Berkshire Hathaway",
-      "exchange": "NYSE",
-      "sector": "Finanzas",
+      "ticker": "INTC",
+      "name": "Intel",
+      "exchange": "NASDAQ",
+      "sector": "Semiconductores",
       "news": [
         {
-          "title": "Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died",
-          "link": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
-          "summary": "Buffett once said he thought the stock would gain ground upon his death because investors would start speculating about a breakup of the conglomerate.",
-          "published": "2026-12-02T23:03:00+00:00",
+          "title": "¿Por qué sube hoy la acción de Intel?",
+          "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-intel-93CH-3952506",
+          "summary": "",
+          "published": "2026-12-03T15:27:52+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "ORCL",
+      "name": "Oracle",
+      "exchange": "NYSE",
+      "sector": "Tecnología",
+      "news": [
+        {
+          "title": "¿Por qué caen hoy las acciones de Oracle?",
+          "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-oracle-93CH-3952500",
+          "summary": "",
+          "published": "2026-12-03T15:24:28+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "MU",
+      "name": "Micron",
+      "exchange": "NASDAQ",
+      "sector": "Semiconductores",
+      "news": [
+        {
+          "title": "Micron’s stock is now a ‘buy’ — and more of Goldman Sachs’s new calls on the chip sector",
+          "link": "https://www.marketwatch.com/story/microns-stock-is-now-a-buy-and-more-of-goldman-sachss-new-calls-on-the-chip-sector-d31622b6?mod=mw_rss_topstories",
+          "summary": "A Goldman Sachs analyst believes that Micron’s stock has been unfairly beaten down, but he’s taking a more cautious view of Seagate shares.",
+          "published": "2026-12-03T14:07:00+00:00",
+          "source_short": "MarketW",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "GS",
+      "name": "Goldman Sachs",
+      "exchange": "NYSE",
+      "sector": "Banca",
+      "news": [
+        {
+          "title": "Micron’s stock is now a ‘buy’ — and more of Goldman Sachs’s new calls on the chip sector",
+          "link": "https://www.marketwatch.com/story/microns-stock-is-now-a-buy-and-more-of-goldman-sachss-new-calls-on-the-chip-sector-d31622b6?mod=mw_rss_topstories",
+          "summary": "A Goldman Sachs analyst believes that Micron’s stock has been unfairly beaten down, but he’s taking a more cautious view of Seagate shares.",
+          "published": "2026-12-03T14:07:00+00:00",
           "source_short": "MarketW",
           "source_scope": "Internacional"
         }
@@ -224,30 +256,6 @@
           "link": "https://www.bloomberglinea.com/latinoamerica/mexico/danesa-cip-invertira-us1500-millones-en-dos-proyectos-de-energia-solar-propuestos-por-el-gobierno-de-mexico/",
           "summary": "BNP Paribas, JPMorgan Chase Bank, Natixis CIB, Santander y Scotiabank aportaron financiamiento por US$990 millones para uno de los proyectos solares de CIP.",
           "published": "2026-11-30T13:08:06+00:00",
-          "source_short": "BB Línea",
-          "source_scope": "México"
-        },
-        {
-          "title": "JPMorgan is working on AI agent transactions that don’t involve humans",
-          "link": "https://www.cnbc.com/2026/11/18/jpmorgan-hyundai-card-ai-agents-payments.html",
-          "summary": "JPMorgan and Hyundai Card are looking to expand the use of AI agents in financial transactions.",
-          "published": "2026-11-23T06:06:55+00:00",
-          "source_short": "CNBC",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "AMZN",
-      "name": "Amazon",
-      "exchange": "NASDAQ",
-      "sector": "Retail / Nube",
-      "news": [
-        {
-          "title": "Amazon nombra a la argentina Rocio Jalil como nueva directora en México",
-          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/amazon-nombra-a-la-argentina-rocio-jalil-como-nueva-directora-en-mexico/",
-          "summary": "El gigante del comercio electrónico dijo que su actual country manager en México, Pedro Huerta, asumirá un nuevo rol en EE.UU.",
-          "published": "2026-12-01T01:05:26+00:00",
           "source_short": "BB Línea",
           "source_scope": "México"
         }
@@ -728,56 +736,137 @@
   ],
   "sin_accion": [
     {
-      "title": "¿Por qué cae hoy la acción de Food & Life Companies?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-food--life-companies-93CH-3951229",
-      "summary": "",
-      "published": "2026-12-03T03:48:33+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Acciones de TEPCO suben por plan de escisión de filiales no nucleares",
-      "link": "https://es.investing.com/news/stock-market-news/acciones-de-tepco-suben-por-plan-de-escision-de-filiales-no-nucleares-93CH-3951228",
-      "summary": "",
-      "published": "2026-12-03T03:48:22+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-      "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-      "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
-      "published": "2026-12-03T03:45:00+00:00",
+      "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+      "link": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
+      "summary": "“The paucity of her personal details makes it impossible to stand in judgment.”",
+      "published": "2026-12-03T15:45:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "+81%, +41%, +38%: Las acciones que nuestra IA mantuvo y añadió con la sanidad al frente",
-      "link": "https://es.investing.com/news/stock-market-news/81-41-38-las-acciones-que-nuestra-ia-mantuvo-y-anadio-con-la-sanidad-al-frente-3951224",
+      "title": "Bit Digital nombra director a un joven de 31 años sin experiencia ejecutiva",
+      "link": "https://es.investing.com/news/stock-market-news/bit-digital-nombra-director-a-un-joven-de-31-anos-sin-experiencia-ejecutiva-3952525",
       "summary": "",
-      "published": "2026-12-03T03:33:38+00:00",
+      "published": "2026-12-03T15:40:37+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-      "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
-      "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
-      "published": "2026-12-03T03:30:00+00:00",
+      "title": "Nscale retrasa su OPV ante un desafío de financiación de 30.000 millones",
+      "link": "https://es.investing.com/news/stock-market-news/nscale-retrasa-su-opv-ante-un-desafio-de-financiacion-de-30000-millones-3952520",
+      "summary": "",
+      "published": "2026-12-03T15:36:10+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Las acciones de Tetra Tech suben tras contrato de 1.400 millones con la NASA",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-tetra-tech-suben-tras-contrato-de-1400-millones-con-la-nasa-3952512",
+      "summary": "",
+      "published": "2026-12-03T15:30:50+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "¿Por qué las acciones de GE Vernova se disparan hoy?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-ge-vernova-se-disparan-hoy-93CH-3952508",
+      "summary": "",
+      "published": "2026-12-03T15:29:48+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "¿Por qué las acciones de Lattice Semiconductor se disparan hoy?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-lattice-semiconductor-se-disparan-hoy-93CH-3952502",
+      "summary": "",
+      "published": "2026-12-03T15:26:03+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Las acciones de Interlink Electronics se disparan un 38% tras adquisición de EMP por 20 millones de dólares",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-interlink-electronics-se-disparan-un-38-tras-adquisicion-de-emp-por-20-millones-de-dolares-3952503",
+      "summary": "",
+      "published": "2026-12-03T15:25:13+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Is it rude to ask people to give me cash — and only cash — this Christmas?",
+      "link": "https://www.marketwatch.com/story/all-i-want-for-christmas-is-cash-how-can-i-ask-for-money-without-sounding-greedy-95b0ec8e?mod=mw_rss_topstories",
+      "summary": "‘No one knows what I want more than me, and what I want depends on so many variables.’",
+      "published": "2026-12-03T15:25:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "BHP y Lundin Mining aprueban primera etapa del proyecto Vicuña por 8.700 millones de dólares",
-      "link": "https://es.investing.com/news/stock-market-news/bhp-y-lundin-mining-aprueban-primera-etapa-del-proyecto-vicuna-por-8700-millones-de-dolares-3951219",
-      "summary": "",
-      "published": "2026-12-03T03:25:41+00:00",
-      "source_short": "Investing",
+      "title": "Warren Buffett wanted the richest Americans to pay more in taxes. ‘He changed the conversation, but he didn’t change the tax code.’",
+      "link": "https://www.marketwatch.com/story/warren-buffett-wanted-the-richest-americans-to-pay-more-in-taxes-he-changed-the-conversation-but-he-didnt-change-the-tax-code-2315447e?mod=mw_rss_topstories",
+      "summary": "Buffett’s name is still attached to a proposal to increase taxes on millionaires. It hasn’t happened yet.",
+      "published": "2026-12-03T15:09:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Should I move up my wedding just to get on my fiancé’s health insurance, or will that make it less special?",
+      "link": "https://www.marketwatch.com/story/should-i-move-up-my-wedding-just-to-get-on-my-fiances-health-insurance-or-will-that-make-it-less-special-84b7412d?mod=mw_rss_topstories",
+      "summary": "We were planning to get married next fall, but I just got laid off and lost my health coverage. What are my options?",
+      "published": "2026-12-03T15:05:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Gold jumps 2% as bitcoin slides on latest encryption panic",
+      "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+      "summary": "Gold rallied Thursday as bitcoin slid once investors weighed fresh warnings regarding security risks surrounding encryption systems.",
+      "published": "2026-12-03T14:40:08+00:00",
+      "source_short": "CNBC",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
+      "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
+      "summary": "“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”",
+      "published": "2026-12-03T14:15:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "This is the most common move investors make when the stock markets swing",
+      "link": "https://www.marketwatch.com/story/this-is-the-most-common-move-investors-make-when-the-stock-markets-swing-86bcba00?mod=mw_rss_topstories",
+      "summary": "Investors have kept a close eye on their portfolios this year, with 24% monitoring their investments daily — double last year’s rate, a Fidelity survey finds.",
+      "published": "2026-12-03T14:01:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Salario mínimo en México castiga la experiencia laboral de profesionistas y técnicos",
+      "link": "https://www.bloomberglinea.com/latinoamerica/mexico/salario-minimo-en-mexico-castiga-la-experiencia-laboral-de-profesionistas-y-tecnicos/",
+      "summary": "El aumento acelerado del salario mínimo ha generado una compactación de tabuladores salariales y reducción de las diferencias entre remuneraciones.",
+      "published": "2026-12-03T13:45:38+00:00",
+      "source_short": "BB Línea",
+      "source_scope": "México",
+      "tickers": []
+    },
+    {
+      "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
+      "link": "https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html",
+      "summary": "Bitcoin's latest bear market may reflect a broader dynamic underway on Wall Street.",
+      "published": "2026-12-03T12:00:01+00:00",
+      "source_short": "CNBC",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -787,60 +876,6 @@
       "summary": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands.",
       "published": "2026-12-03T02:44:30+00:00",
       "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "CYBER MONDAY EXTENDIDO: Las ofertas de compras se acaban, pero las buenas inversiones pueden seguir creciendo",
-      "link": "https://es.investing.com/news/stock-market-news/el-cyber-monday-se-acaba-pero-las-buenas-inversiones-siguen-creciendo-3951196",
-      "summary": "",
-      "published": "2026-12-03T02:08:31+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
-      "link": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
-      "summary": "Snowflake accelerated product-revenue growth for a fourth straight quarter, though less profitable AI workloads weighed on earnings.",
-      "published": "2026-12-03T01:06:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "What Warren Buffett can teach families about estate planning",
-      "link": "https://www.marketwatch.com/story/what-warren-buffett-can-teach-families-about-estate-planning-c5c5fe17?mod=mw_rss_topstories",
-      "summary": "As people mourn the iconic investor, they should also heed his estate-planning wisdom.",
-      "published": "2026-12-03T00:24:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Es oficial: Nace la nueva empresa de Carlos Slim, INCA, tras escisión de Inbursa",
-      "link": "https://es.investing.com/news/stock-market-news/es-oficial-nace-la-nueva-empresa-de-carlos-slim-inca-tras-escision-de-inbursa-3951139",
-      "summary": "",
-      "published": "2026-12-02T23:48:09+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Warren Buffett wanted the richest Americans to pay more in taxes. ‘He changed the conversation, but he didn’t change the tax code.’",
-      "link": "https://www.marketwatch.com/story/warren-buffett-wanted-the-richest-americans-to-pay-more-in-taxes-he-changed-the-conversation-but-he-didnt-change-the-tax-code-2315447e?mod=mw_rss_topstories",
-      "summary": "Buffett’s name is still attached to a proposal to increase taxes on millionaires. It hasn’t happened yet.",
-      "published": "2026-12-02T22:21:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Sandisk’s stock may be ‘underestimated’ even after this year’s big rally",
-      "link": "https://www.marketwatch.com/story/sandisks-stock-may-be-underestimated-even-after-this-years-big-rally-484ccd01?mod=mw_rss_topstories",
-      "summary": "A Rosenblatt analyst says investors underappreciate the durability of Sandisk’s demand and earnings.",
-      "published": "2026-12-02T21:40:00+00:00",
-      "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -971,24 +1006,6 @@
       "tickers": []
     },
     {
-      "title": "Bill Ackman sees a ‘bull run’ to end 2026",
-      "link": "https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html",
-      "summary": "Here's why Pershing Square's Bill Ackman sees a strong finish to end the year",
-      "published": "2026-11-30T13:39:19+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
-      "link": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
-      "summary": "The November sell-off has so far pushed the S&P 500 into a correction. History shows that a correction doesn't always lead to a bear market, or a recession.",
-      "published": "2026-11-27T13:21:56+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
       "title": "México instala comisión para decidir salario mínimo de 2027: con estas propuestas inicia la discusión",
       "link": "https://www.bloomberglinea.com/latinoamerica/mexico/mexico-instala-comision-para-decidir-salario-minimo-de-2027-con-estas-propuestas-inicia-la-discusion/",
       "summary": "El Consejo de Representantes de la Conasami inició el proceso de fijación de los salarios mínimos generales y profesionales que estarán vigentes a partir del 1 de enero de 2027.",
@@ -1041,20 +1058,11 @@
       "source_short": "BB Línea",
       "source_scope": "México",
       "tickers": []
-    },
-    {
-      "title": "El peso mexicano pierde 3,5% en la semana y toca los MXN$19,19, su peor nivel desde junio de 2025",
-      "link": "https://www.bloomberglinea.com/latinoamerica/mexico/el-peso-mexicano-pierde-35-en-la-semana-y-toca-los-mxn1919-su-peor-nivel-desde-junio-de-2025/",
-      "summary": "La moneda mexicana cotiza en MXN$19,19 por cada billete verde, una depreciación de 0,5% frente al cierre del jueves",
-      "published": "2026-11-20T23:53:51+00:00",
-      "source_short": "BB Línea",
-      "source_scope": "México",
-      "tickers": []
     }
   ],
   "totales": {
     "articulos": 180,
-    "acciones_con_noticias": 27,
+    "acciones_con_noticias": 29,
     "sin_accion": 36
   }
 }
