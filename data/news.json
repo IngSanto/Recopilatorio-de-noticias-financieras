@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T21:05:09.340354+00:00",
+  "generated_at": "2026-12-04T05:29:45.946141+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -20,7 +20,7 @@
       "lang": "es",
       "site_url": "https://es.investing.com/news/stock-market-news",
       "article_count": 10,
-      "ventana_horas": 1.5,
+      "ventana_horas": 1.3,
       "ok": true
     },
     {
@@ -31,7 +31,7 @@
       "lang": "en",
       "site_url": "https://www.cnbc.com/markets/",
       "article_count": 30,
-      "ventana_horas": 407.8,
+      "ventana_horas": 388.9,
       "ok": true
     },
     {
@@ -42,7 +42,7 @@
       "lang": "en",
       "site_url": "https://www.cnbc.com/finance/",
       "article_count": 30,
-      "ventana_horas": 363.5,
+      "ventana_horas": 366.5,
       "ok": true
     },
     {
@@ -64,7 +64,7 @@
       "lang": "en",
       "site_url": "https://www.marketwatch.com/",
       "article_count": 10,
-      "ventana_horas": 2.6,
+      "ventana_horas": 4.9,
       "ok": true
     }
   ],
@@ -76,26 +76,10 @@
       "sector": "Semiconductores",
       "news": [
         {
-          "title": "Analista advierte que Nvidia podría enfrentar complicaciones en su presentación 10-Q",
-          "link": "https://es.investing.com/news/stock-market-news/analista-advierte-que-nvidia-podria-enfrentar-complicaciones-en-su-presentacion-10q-3952722",
-          "summary": "",
-          "published": "2026-12-03T20:45:32+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        },
-        {
-          "title": "Nvidia’s Jensen Huang is battling to defend his stewardship over the AI ecosystem. And here’s how exposed the S&P 500 really is.",
+          "title": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.",
           "link": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
           "summary": "Roughly $4 out of every $10 in the S&P 500 is riding directly on the AI buildout, according to one estimate",
-          "published": "2026-12-03T19:57:00+00:00",
-          "source_short": "MarketW",
-          "source_scope": "Internacional"
-        },
-        {
-          "title": "They lined up at 3:45 a.m. for the Jensen Huang hearing. ‘We’re here to watch Jensen get raked over the coals.’",
-          "link": "https://www.marketwatch.com/story/they-lined-up-at-3-45-a-m-for-the-jensen-huang-hearing-were-here-to-watch-jensen-get-raked-over-the-coals-291e7211?mod=mw_rss_topstories",
-          "summary": "The Nvidia CEO’s public hearing on Thursday attracted high school and college students, stock-market investors, artificial-intelligence researchers and safety activists.",
-          "published": "2026-12-03T19:44:00+00:00",
+          "published": "2026-12-04T00:17:00+00:00",
           "source_short": "MarketW",
           "source_scope": "Internacional"
         },
@@ -142,38 +126,6 @@
       ]
     },
     {
-      "ticker": "BRK.B",
-      "name": "Berkshire Hathaway",
-      "exchange": "NYSE",
-      "sector": "Finanzas",
-      "news": [
-        {
-          "title": "How Warren Buffett’s stock-selection strategy can live forever",
-          "link": "https://www.marketwatch.com/story/how-warren-buffetts-stock-selection-strategy-can-live-forever-b8efc8bd?mod=mw_rss_topstories",
-          "summary": "Researchers have discovered an investment formula that matches Berkshire Hathaway’s long-term return",
-          "published": "2026-12-03T20:36:00+00:00",
-          "source_short": "MarketW",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "ASML",
-      "name": "ASML",
-      "exchange": "NASDAQ",
-      "sector": "Semiconductores",
-      "news": [
-        {
-          "title": "ASML reduce su plan de recortes en Países Bajos a 441 puestos desde los 1.300",
-          "link": "https://es.investing.com/news/stock-market-news/asml-reduce-su-plan-de-recortes-en-paises-bajos-a-441-puestos-desde-los-1300-93CH-3952701",
-          "summary": "",
-          "published": "2026-12-03T20:09:22+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
       "ticker": "ORCL",
       "name": "Oracle",
       "exchange": "NYSE",
@@ -183,7 +135,23 @@
           "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
           "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
           "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
-          "published": "2026-12-03T19:30:00+00:00",
+          "published": "2026-12-04T01:30:00+00:00",
+          "source_short": "MarketW",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla",
+      "exchange": "NASDAQ",
+      "sector": "Automotriz",
+      "news": [
+        {
+          "title": "Tesla’s annual meeting covers everything under the sun — except what investors care about most",
+          "link": "https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c?mod=mw_rss_topstories",
+          "summary": "Elon Musk discusses robot hands, “magic cats” and the Cybercab, but the company doesn’t share much new detail on SpaceX merger prospects.",
+          "published": "2026-12-03T23:23:00+00:00",
           "source_short": "MarketW",
           "source_scope": "Internacional"
         }
@@ -518,22 +486,6 @@
       ]
     },
     {
-      "ticker": "COST",
-      "name": "Costco",
-      "exchange": "NASDAQ",
-      "sector": "Retail",
-      "news": [
-        {
-          "title": "Tech outages are causing people to panic-buy. Costco is benefiting, Mizuho says",
-          "link": "https://www.cnbc.com/2026/11/18/tech-outage-costco-panic-buying.html",
-          "summary": "Shoppers are spending more at Costco as tech outages turn into a race to get emergency goods.",
-          "published": "2026-11-18T16:33:14+00:00",
-          "source_short": "CNBC",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
       "ticker": "VOLARA.MX",
       "name": "Volaris",
       "exchange": "BMV",
@@ -712,47 +664,146 @@
   ],
   "sin_accion": [
     {
-      "title": "Jefferies señala sus principales valores del sector del acero",
-      "link": "https://es.investing.com/news/stock-market-news/jefferies-senala-sus-principales-valores-del-sector-del-acero-3952716",
+      "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+      "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+      "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
+      "published": "2026-12-04T05:26:39+00:00",
+      "source_short": "CNBC",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de SoftBank?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-softbank-93CH-3953021",
       "summary": "",
-      "published": "2026-12-03T20:32:32+00:00",
+      "published": "2026-12-04T04:33:48+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Should you worry about AI cracking the encryption on your bank account? Here’s what to know.",
-      "link": "https://www.marketwatch.com/story/should-you-worry-about-ai-cracking-the-encryption-on-your-bank-account-heres-what-to-know-d5771d04?mod=mw_rss_topstories",
-      "summary": "Tech giants are sounding the alarm on cybersecurity. Here’s what consumers should do — and not do.",
-      "published": "2026-12-03T20:32:00+00:00",
+      "title": "¿Por qué cae hoy la acción de Metaplanet?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-metaplanet-93CH-3953020",
+      "summary": "",
+      "published": "2026-12-04T04:33:42+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de ZAI?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-zai-93CH-3953016",
+      "summary": "",
+      "published": "2026-12-04T04:30:15+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "¿Por qué se dispara hoy la acción de MiniMax?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-minimax-93CH-3953015",
+      "summary": "",
+      "published": "2026-12-04T04:24:03+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Las bolsas asiáticas caen por temores sobre el gasto en IA",
+      "link": "https://es.investing.com/news/stock-market-news/las-bolsas-asiaticas-caen-por-temores-sobre-el-gasto-en-ia-3953014",
+      "summary": "",
+      "published": "2026-12-04T04:16:47+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "+107% desde su selección: la apuesta de IA en servicios tecnológicos se duplica antes del informe de empleo",
+      "link": "https://es.investing.com/news/stock-market-news/107-desde-su-seleccion-la-apuesta-de-ia-en-servicios-tecnologicos-se-duplica-antes-del-informe-de-empleo-3953010",
+      "summary": "",
+      "published": "2026-12-04T04:00:12+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
+      "link": "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories",
+      "summary": "Anthropic’s stock has been on a tear, and index inclusion is the latest bit of good news for investors.",
+      "published": "2026-12-04T02:34:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Más detalles sobre los descubrimientos de IA en cifrado que motivaron la alerta de la NSA",
-      "link": "https://es.investing.com/news/stock-market-news/mas-detalles-sobre-los-descubrimientos-de-ia-en-cifrado-que-motivaron-la-alerta-de-la-nsa-3952711",
-      "summary": "",
-      "published": "2026-12-03T20:27:16+00:00",
-      "source_short": "Investing",
+      "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+      "link": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
+      "summary": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
+      "published": "2026-12-04T02:13:48+00:00",
+      "source_short": "CNBC",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "¿Por qué las acciones de Capital Power se disparan hoy?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-capital-power-se-disparan-hoy-93CH-3952709",
-      "summary": "",
-      "published": "2026-12-03T20:22:56+00:00",
-      "source_short": "Investing",
+      "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+      "link": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
+      "summary": "“The paucity of her personal details makes it impossible to stand in judgment.”",
+      "published": "2026-12-04T01:45:00+00:00",
+      "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "¿Por qué cae hoy la acción del Toronto-Dominion Bank?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-del-torontodominion-bank-93CH-3952700",
-      "summary": "",
-      "published": "2026-12-03T20:09:05+00:00",
-      "source_short": "Investing",
+      "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+      "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+      "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
+      "published": "2026-12-03T23:15:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
+      "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
+      "summary": "“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”",
+      "published": "2026-12-03T23:00:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+      "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+      "summary": "Trump said the pair discussed the economy and the labor market.",
+      "published": "2026-12-03T22:50:01+00:00",
+      "source_short": "CNBC",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "GameStop is auctioning off ‘the most important videogame collection in history’ — and critics are angry",
+      "link": "https://www.marketwatch.com/story/gamestop-is-auctioning-off-the-most-important-videogame-collection-in-history-and-critics-are-angry-e4ffabf0?mod=mw_rss_topstories",
+      "summary": "GameStop has put a vast collection of consoles, games and other gear up for auction on eBay. As bids reach $100 million, some fans say the collection belongs in a museum instead.",
+      "published": "2026-12-03T22:45:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Hackers could steal your data and unlock it years later — unless a Y2K-style tech overhaul happens",
+      "link": "https://www.marketwatch.com/story/hackers-could-steal-your-data-and-unlock-it-years-later-unless-a-y2k-style-tech-overhaul-takes-place-d82e094e?mod=mw_rss_topstories",
+      "summary": "AI is coming for encryption, and the fix will be costly.",
+      "published": "2026-12-03T22:26:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "The big November jobs report will be released Friday. Here's what to expect",
+      "link": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+      "summary": "Nonfarm payrolls likely expanded by 86,000 during the month, following the October surge of 165,000.",
+      "published": "2026-12-03T21:28:10+00:00",
+      "source_short": "CNBC",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -766,74 +817,11 @@
       "tickers": []
     },
     {
-      "title": "Big Tech’s encryption warning is rattling crypto markets. Here’s what needs to happen before bitcoin gets back to $60,000.",
-      "link": "https://www.marketwatch.com/story/why-big-techs-encryption-warning-sent-bitcoin-down-over-10-77ba7697?mod=mw_rss_topstories",
-      "summary": "The world’s largest cryptocurrency was getting hammered on Thursday after titans of the artificial-intelligence world warned that AI’s rapid advancement could leave bitcoin vulnerable to digital pickpockets.",
-      "published": "2026-12-03T19:57:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Eni comienza a perforar en el bloque petrolero Junin 5 de Venezuela",
-      "link": "https://es.investing.com/news/stock-market-news/eni-comienza-a-perforar-en-el-bloque-petrolero-junin-5-de-venezuela-93CH-3952693",
-      "summary": "",
-      "published": "2026-12-03T19:56:33+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Waymo apunta a una valoración de 140.000 millones de dólares",
-      "link": "https://es.investing.com/news/stock-market-news/waymo-apunta-a-una-valoracion-de-140000-millones-de-dolares-3952686",
-      "summary": "",
-      "published": "2026-12-03T19:39:29+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-      "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
-      "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
-      "published": "2026-12-03T19:30:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
-      "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
-      "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
-      "published": "2026-12-03T19:15:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
       "title": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
       "link": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
       "summary": "It’s the latest move by the Commodity Futures Trading Commission to rein in prediction markets, even as it supports the industry’s growth.",
       "published": "2026-12-03T19:08:31+00:00",
       "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "How to invest your retirement account like Warren Buffett",
-      "link": "https://www.marketwatch.com/story/how-to-invest-your-retirement-account-like-warren-buffett-f8b1f469?mod=mw_rss_topstories",
-      "summary": "These three principles don’t have much to do with stock picking or market timing.",
-      "published": "2026-12-03T18:54:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Anthropic shares reach a new high as cybersecurity fears spike",
-      "link": "https://www.marketwatch.com/story/anthropic-shares-reach-a-new-high-as-cybersecurity-fears-spike-6f632de1?mod=mw_rss_topstories",
-      "summary": "Anthropic has called cybersecurity “one of our most important near-term opportunities.”",
-      "published": "2026-12-03T18:01:00+00:00",
-      "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -928,42 +916,6 @@
       "tickers": []
     },
     {
-      "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
-      "link": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
-      "summary": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation.",
-      "published": "2026-12-02T08:28:24+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-      "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-      "summary": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors.",
-      "published": "2026-12-02T01:10:27+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
-      "link": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
-      "summary": "U.S. GDP growth will be reduced by about 0.2 percentage points this year as fewer immigrants come to the country and more people leave, according to the team.",
-      "published": "2026-12-01T19:57:38+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Job openings rose in October to highest level in more than two years",
-      "link": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
-      "summary": "Available positions rose to 7.74 million, up by 214,000 from September to reach their highest since May 2024.",
-      "published": "2026-12-01T17:01:17+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
       "title": "Costa Rica, México y Colombia, entre los países de la OCDE con inflación energética más baja",
       "link": "https://www.bloomberglinea.com/latinoamerica/mexico/costa-rica-mexico-y-colombia-entre-los-paises-de-la-ocde-con-inflacion-energetica-mas-baja/",
       "summary": "Los precios de la energía fueron el principal factor de la aceleración inflacionaria entre los países miembro de la OCDE.",
@@ -1038,7 +990,7 @@
   ],
   "totales": {
     "articulos": 180,
-    "acciones_con_noticias": 27,
+    "acciones_con_noticias": 25,
     "sin_accion": 36
   }
 }
