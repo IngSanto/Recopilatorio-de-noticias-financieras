@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T05:29:45.946141+00:00",
+  "generated_at": "2026-12-04T10:44:32.264864+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -20,7 +20,7 @@
       "lang": "es",
       "site_url": "https://es.investing.com/news/stock-market-news",
       "article_count": 10,
-      "ventana_horas": 1.3,
+      "ventana_horas": 0.4,
       "ok": true
     },
     {
@@ -31,7 +31,7 @@
       "lang": "en",
       "site_url": "https://www.cnbc.com/markets/",
       "article_count": 30,
-      "ventana_horas": 388.9,
+      "ventana_horas": 393.2,
       "ok": true
     },
     {
@@ -42,7 +42,7 @@
       "lang": "en",
       "site_url": "https://www.cnbc.com/finance/",
       "article_count": 30,
-      "ventana_horas": 366.5,
+      "ventana_horas": 369.6,
       "ok": true
     },
     {
@@ -64,7 +64,7 @@
       "lang": "en",
       "site_url": "https://www.marketwatch.com/",
       "article_count": 10,
-      "ventana_horas": 4.9,
+      "ventana_horas": 11.2,
       "ok": true
     }
   ],
@@ -75,6 +75,14 @@
       "exchange": "NASDAQ",
       "sector": "Semiconductores",
       "news": [
+        {
+          "title": "Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor",
+          "link": "https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories",
+          "summary": "Stephen Yiu is still betting on AI infrastructure stocks in his Blue Whale Growth Fund, even as the market and investors have wobbled.",
+          "published": "2026-12-04T08:11:00+00:00",
+          "source_short": "MarketW",
+          "source_scope": "Internacional"
+        },
         {
           "title": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.",
           "link": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
@@ -121,6 +129,38 @@
           "summary": "Wall Street strategists say Jensen Huang’s return to Nvidia could steady the AI trade, though spending and data-center risks remain.",
           "published": "2026-11-23T18:00:47+00:00",
           "source_short": "CNBC",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom",
+      "exchange": "NASDAQ",
+      "sector": "Semiconductores",
+      "news": [
+        {
+          "title": "¿Por qué cae hoy la acción de Broadcom?",
+          "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-broadcom-93CH-3953480",
+          "summary": "",
+          "published": "2026-12-04T10:30:37+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "INTC",
+      "name": "Intel",
+      "exchange": "NASDAQ",
+      "sector": "Semiconductores",
+      "news": [
+        {
+          "title": "¿Por qué cae hoy la acción de Intel?",
+          "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-intel-93CH-3953463",
+          "summary": "",
+          "published": "2026-12-04T10:27:17+00:00",
+          "source_short": "Investing",
           "source_scope": "Internacional"
         }
       ]
@@ -664,65 +704,92 @@
   ],
   "sin_accion": [
     {
-      "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-      "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-      "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
-      "published": "2026-12-04T05:26:39+00:00",
+      "title": "Turismo experiencial: la transformación de una industria que evoluciona al ritmo de las nuevas demandas de los viajeros",
+      "link": "https://es.investing.com/news/stock-market-news/turismo-experiencial-la-transformacion-de-una-industria-que-evoluciona-al-ritmo-de-las-nuevas-demandas-de-los-viajeros-3953494",
+      "summary": "",
+      "published": "2026-12-04T10:32:48+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "¿Por qué caen hoy las acciones de Arm?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-arm-93CH-3953478",
+      "summary": "",
+      "published": "2026-12-04T10:29:43+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de BE Semiconductor Industries?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-be-semiconductor-industries-93CH-3953456",
+      "summary": "",
+      "published": "2026-12-04T10:25:30+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de ASM International?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-asm-international-93CH-3953443",
+      "summary": "",
+      "published": "2026-12-04T10:21:27+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Las acciones globales de chips de IA caen por datos de ingresos de OpenAI",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-globales-de-chips-de-ia-caen-por-datos-de-ingresos-de-openai-3953417",
+      "summary": "",
+      "published": "2026-12-04T10:12:10+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de Fortinet?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-fortinet-93CH-3953412",
+      "summary": "",
+      "published": "2026-12-04T10:11:54+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Escaping mold, humidity and toxic metals: 6 celebrities talk about moving to save their health",
+      "link": "https://www.marketwatch.com/story/escaping-mold-humidity-and-toxic-metals-6-celebrities-talk-about-moving-to-save-their-health-2ba814bf?mod=mw_rss_topstories",
+      "summary": "These celebrities have spoken candidly about the health-related circumstances that inspired them to make a big move to a new home.",
+      "published": "2026-12-04T09:58:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
+      "link": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+      "summary": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands.",
+      "published": "2026-12-04T09:46:44+00:00",
       "source_short": "CNBC",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "¿Por qué cae hoy la acción de SoftBank?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-softbank-93CH-3953021",
-      "summary": "",
-      "published": "2026-12-04T04:33:48+00:00",
-      "source_short": "Investing",
+      "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+      "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+      "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
+      "published": "2026-12-04T06:03:37+00:00",
+      "source_short": "CNBC",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "¿Por qué cae hoy la acción de Metaplanet?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-metaplanet-93CH-3953020",
-      "summary": "",
-      "published": "2026-12-04T04:33:42+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de ZAI?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-zai-93CH-3953016",
-      "summary": "",
-      "published": "2026-12-04T04:30:15+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "¿Por qué se dispara hoy la acción de MiniMax?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-minimax-93CH-3953015",
-      "summary": "",
-      "published": "2026-12-04T04:24:03+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Las bolsas asiáticas caen por temores sobre el gasto en IA",
-      "link": "https://es.investing.com/news/stock-market-news/las-bolsas-asiaticas-caen-por-temores-sobre-el-gasto-en-ia-3953014",
-      "summary": "",
-      "published": "2026-12-04T04:16:47+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "+107% desde su selección: la apuesta de IA en servicios tecnológicos se duplica antes del informe de empleo",
-      "link": "https://es.investing.com/news/stock-market-news/107-desde-su-seleccion-la-apuesta-de-ia-en-servicios-tecnologicos-se-duplica-antes-del-informe-de-empleo-3953010",
-      "summary": "",
-      "published": "2026-12-04T04:00:12+00:00",
-      "source_short": "Investing",
+      "title": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
+      "link": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
+      "summary": "Golf has long had a tenuous relationship with Beijing, which has sought to build international champions while restricting golf course development.",
+      "published": "2026-12-04T05:17:33+00:00",
+      "source_short": "CNBC",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -790,15 +857,6 @@
       "tickers": []
     },
     {
-      "title": "Hackers could steal your data and unlock it years later — unless a Y2K-style tech overhaul happens",
-      "link": "https://www.marketwatch.com/story/hackers-could-steal-your-data-and-unlock-it-years-later-unless-a-y2k-style-tech-overhaul-takes-place-d82e094e?mod=mw_rss_topstories",
-      "summary": "AI is coming for encryption, and the fix will be costly.",
-      "published": "2026-12-03T22:26:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
       "title": "The big November jobs report will be released Friday. Here's what to expect",
       "link": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
       "summary": "Nonfarm payrolls likely expanded by 86,000 during the month, following the October surge of 165,000.",
@@ -844,15 +902,6 @@
       "tickers": []
     },
     {
-      "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
-      "link": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
-      "summary": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands.",
-      "published": "2026-12-03T02:44:30+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
       "title": "México pretende reducir 8% del consumo de energía al final del sexenio de Sheinbaum",
       "link": "https://www.bloomberglinea.com/latinoamerica/mexico/mexico-pretende-reducir-8-del-consumo-de-energia-al-final-del-sexenio-de-sheinbaum/",
       "summary": "La Secretaría de Energía mexicana presentó sus Programas de Eficiencia Energética 2026-2030 que incluyen 41 normas que se aplicarán al consumo de energía",
@@ -884,15 +933,6 @@
       "link": "https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html",
       "summary": "Xpeng Co-President Brian Gu shared his humanoid robot predictions with CNBC in an interview Thursday.",
       "published": "2026-12-02T13:22:27+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "China restricts exports of humanoid robots — and underlying tech",
-      "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
-      "summary": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
-      "published": "2026-12-02T13:11:42+00:00",
       "source_short": "CNBC",
       "source_scope": "Internacional",
       "tickers": []
@@ -990,7 +1030,7 @@
   ],
   "totales": {
     "articulos": 180,
-    "acciones_con_noticias": 25,
+    "acciones_con_noticias": 27,
     "sin_accion": 36
   }
 }
