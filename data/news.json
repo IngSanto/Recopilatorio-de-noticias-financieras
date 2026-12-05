@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T13:39:20.948759+00:00",
+  "generated_at": "2026-12-05T21:26:12.310021+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -20,7 +20,7 @@
       "lang": "es",
       "site_url": "https://es.investing.com/news/stock-market-news",
       "article_count": 10,
-      "ventana_horas": 15.9,
+      "ventana_horas": 19.5,
       "ok": true
     },
     {
@@ -42,7 +42,7 @@
       "lang": "en",
       "site_url": "https://www.cnbc.com/finance/",
       "article_count": 30,
-      "ventana_horas": 373.8,
+      "ventana_horas": 363.5,
       "ok": true
     },
     {
@@ -64,7 +64,7 @@
       "lang": "en",
       "site_url": "https://www.marketwatch.com/",
       "article_count": 10,
-      "ventana_horas": 0.4,
+      "ventana_horas": 6.6,
       "ok": true
     }
   ],
@@ -89,14 +89,6 @@
           "summary": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
           "published": "2026-12-04T22:49:18+00:00",
           "source_short": "CNBC",
-          "source_scope": "Internacional"
-        },
-        {
-          "title": "NVIDIA retrasa su informe 10-Q por investigación sobre Huang",
-          "link": "https://es.investing.com/news/stock-market-news/nvidia-retrasa-su-informe-10q-por-investigacion-sobre-huang-3954355",
-          "summary": "",
-          "published": "2026-12-04T21:57:36+00:00",
-          "source_short": "Investing",
           "source_scope": "Internacional"
         },
         {
@@ -137,6 +129,38 @@
           "summary": "Wall Street strategists say Jensen Huang’s return to Nvidia could steady the AI trade, though spending and data-center risks remain.",
           "published": "2026-11-23T18:00:47+00:00",
           "source_short": "CNBC",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "MBG",
+      "name": "Mercedes-Benz Group",
+      "exchange": "XETRA",
+      "sector": "Automotriz",
+      "news": [
+        {
+          "title": "Mercedes-Benz sella un acuerdo de inversión en Alemania por 7.000 millones de euros",
+          "link": "https://es.investing.com/news/stock-market-news/mercedesbenz-sella-un-acuerdo-de-inversion-en-alemania-por-7000-millones-de-euros-3954645",
+          "summary": "",
+          "published": "2026-12-05T17:33:54+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "MS",
+      "name": "Morgan Stanley",
+      "exchange": "NYSE",
+      "sector": "Banca",
+      "news": [
+        {
+          "title": "La señal alcista de Morgan Stanley: las bolsas europeas podrían rebotar",
+          "link": "https://es.investing.com/news/stock-market-news/la-senal-alcista-de-morgan-stanley-las-bolsas-europeas-podrian-rebotar-3954615",
+          "summary": "",
+          "published": "2026-12-05T14:07:45+00:00",
+          "source_short": "Investing",
           "source_scope": "Internacional"
         }
       ]
@@ -184,22 +208,6 @@
           "link": "https://es.investing.com/news/stock-market-news/la-nhtsa-cierra-la-peticion-de-recall-de-tesla-por-aceleracion-involuntaria-3954608",
           "summary": "",
           "published": "2026-12-05T12:41:43+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "005930",
-      "name": "Samsung Electronics",
-      "exchange": "KRX",
-      "sector": "Tecnología",
-      "news": [
-        {
-          "title": "Las acciones de Modexus se disparan ante un posible acuerdo de Samsung",
-          "link": "https://es.investing.com/news/stock-market-news/acciones-de-modexus-se-disparan-ante-rumor-de-compra-por-samsung-de-15000-millones-de-dolares-3954314",
-          "summary": "",
-          "published": "2026-12-04T21:21:58+00:00",
           "source_short": "Investing",
           "source_scope": "Internacional"
         }
@@ -712,56 +720,101 @@
   ],
   "sin_accion": [
     {
-      "title": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
-      "link": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
-      "summary": "A new study that found moderate drinkers have a lower risk of death hasn’t ended the debate over alcohol’s purported health benefits.",
-      "published": "2026-12-05T13:30:00+00:00",
+      "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+      "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+      "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
+      "published": "2026-12-05T20:00:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Social Security’s full retirement age is now 67 for everyone — and it may need to change again",
-      "link": "https://www.marketwatch.com/story/social-securitys-full-retirement-age-is-now-67-for-everyone-and-it-may-need-to-change-again-0c39a605?mod=mw_rss_topstories",
-      "summary": "The trust funds that support Social Security are expected to run out of money within the next six years.",
-      "published": "2026-12-05T13:16:00+00:00",
+      "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+      "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+      "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
+      "published": "2026-12-05T19:00:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Housing costs aren’t just a Gen Z problem — their parents also pay a price when young adults buy homes",
-      "link": "https://www.marketwatch.com/story/housing-costs-arent-just-a-gen-z-problem-their-parents-also-pay-a-price-when-young-adults-buy-homes-41dcd092?mod=mw_rss_topstories",
-      "summary": "Unexpected home expenses, and their impact on both homebuyers and their parents, is one area policymakers should look at closer",
-      "published": "2026-12-05T13:16:00+00:00",
+      "title": "Anthropic y OpenAI afirman que sus modelos de IA hallaron fallos en cifrado",
+      "link": "https://es.investing.com/news/stock-market-news/anthropic-y-openai-afirman-que-sus-modelos-de-ia-hallaron-fallos-de-cifrado-3954653",
+      "summary": "",
+      "published": "2026-12-05T18:17:44+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+      "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+      "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
+      "published": "2026-12-05T18:01:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "How to invest your retirement account like Warren Buffett",
-      "link": "https://www.marketwatch.com/story/how-to-invest-your-retirement-account-like-warren-buffett-f8b1f469?mod=mw_rss_topstories",
-      "summary": "These three principles don’t have much to do with stock picking or market timing.",
-      "published": "2026-12-05T13:14:00+00:00",
+      "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+      "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+      "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
+      "published": "2026-12-05T18:00:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Why has the stock market’s most famous predictor failed?",
-      "link": "https://www.marketwatch.com/story/why-has-the-stock-markets-most-famous-predictor-failed-3c45cd0e?mod=mw_rss_topstories",
-      "summary": "The market might not be as overvalued as we thought, but it’s not all good news",
-      "published": "2026-12-05T13:14:00+00:00",
+      "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+      "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+      "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
+      "published": "2026-12-05T16:58:33+00:00",
+      "source_short": "CNBC",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+      "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+      "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
+      "published": "2026-12-05T16:30:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "What it’s like to study abroad — 40 years after graduating from college",
-      "link": "https://www.marketwatch.com/story/what-its-like-to-study-abroad-40-years-after-graduating-from-college-9542351c?mod=mw_rss_topstories",
-      "summary": "University programs in places like Italy and Japan give adults a chance to be students again.",
-      "published": "2026-12-05T13:13:00+00:00",
+      "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
+      "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
+      "summary": "“Between my pension and Social Security, we have an income of about $7,600 a month.”",
+      "published": "2026-12-05T16:16:00+00:00",
       "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Acciones a seguir esta semana del 7 al 11 de diciembre de 2026",
+      "link": "https://es.investing.com/news/stock-market-news/acciones-a-seguir-esta-semana-del-7-al-11-de-diciembre-de-2026-3954628",
+      "summary": "",
+      "published": "2026-12-05T15:59:44+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Musk dice que los precios de alquiler de grandes bloques de chips de IA están subiendo mientras los pequeños bajan",
+      "link": "https://es.investing.com/news/stock-market-news/musk-dice-que-los-precios-de-alquiler-de-grandes-bloques-de-chips-de-ia-estan-subiendo-mientras-los-pequenos-bajan-3954624",
+      "summary": "",
+      "published": "2026-12-05T15:58:30+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "David Zakariadze y la estrategia de expansión internacional de grandes marcas",
+      "link": "https://es.investing.com/news/stock-market-news/david-zakariadze-y-la-estrategia-de-expansion-internacional-de-grandes-marcas-3954622",
+      "summary": "",
+      "published": "2026-12-05T15:32:53+00:00",
+      "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -788,42 +841,6 @@
       "link": "https://es.investing.com/news/stock-market-news/italia-insta-a-renovar-el-cifrado-ante-amenazas-de-ia-y-computacion-cuantica-3954578",
       "summary": "",
       "published": "2026-12-05T10:56:13+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Cheniere Energy y Roivant Sciences se unen al S&P 500 en el rebalanceo trimestral",
-      "link": "https://es.investing.com/news/stock-market-news/cheniere-energy-y-roivant-sciences-se-unen-al-sp-500-en-el-rebalanceo-trimestral-3954394",
-      "summary": "",
-      "published": "2026-12-04T22:49:37+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "S&P revisa perspectiva de Terex a positiva tras venta de unidad por 1.400 millones de dólares",
-      "link": "https://es.investing.com/news/stock-market-news/sp-revisa-perspectiva-de-terex-a-positiva-tras-venta-de-unidad-por-1400-millones-de-dolares-3954350",
-      "summary": "",
-      "published": "2026-12-04T21:54:11+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "S&P sube la calificación de Carvana a ’BB’ por mejor rendimiento operativo y menor apalancamiento",
-      "link": "https://es.investing.com/news/stock-market-news/sp-sube-la-calificacion-de-carvana-a-bb-por-mejor-rendimiento-operativo-y-menor-apalancamiento-3954336",
-      "summary": "",
-      "published": "2026-12-04T21:43:41+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "¿Por qué las acciones de Modexus Solutions se disparan tras el cierre?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-modexus-solutions-se-disparan-tras-el-cierre-93CH-3954327",
-      "summary": "",
-      "published": "2026-12-04T21:32:46+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
@@ -946,15 +963,6 @@
       "tickers": []
     },
     {
-      "title": "Robots could be doing household chores in just 1-2 years, Chinese EV firm says",
-      "link": "https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html",
-      "summary": "Xpeng Co-President Brian Gu shared his humanoid robot predictions with CNBC in an interview Thursday.",
-      "published": "2026-12-02T13:22:27+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
       "title": "México discute aumento del salario mínimo 2027 con pronósticos de empleo a la baja",
       "link": "https://www.bloomberglinea.com/latinoamerica/mexico/mexico-discute-aumento-del-salario-minimo-2027-con-pronosticos-de-empleo-a-la-baja/",
       "summary": "Banxico actualizó su pronóstico de creación de empleos para cierre de año y en su nuevo estimado ve menos generación de puestos de trabajo formales.",
@@ -1038,7 +1046,7 @@
   ],
   "totales": {
     "articulos": 180,
-    "acciones_con_noticias": 27,
+    "acciones_con_noticias": 28,
     "sin_accion": 36
   }
 }
