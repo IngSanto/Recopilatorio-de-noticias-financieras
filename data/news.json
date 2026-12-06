@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T02:32:35.604437+00:00",
+  "generated_at": "2026-12-06T13:51:48.717152+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -20,7 +20,7 @@
       "lang": "es",
       "site_url": "https://es.investing.com/news/stock-market-news",
       "article_count": 10,
-      "ventana_horas": 13.5,
+      "ventana_horas": 21.0,
       "ok": true
     },
     {
@@ -64,11 +64,59 @@
       "lang": "en",
       "site_url": "https://www.marketwatch.com/",
       "article_count": 10,
-      "ventana_horas": 8.6,
+      "ventana_horas": 23.5,
       "ok": true
     }
   ],
   "tickers": [
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom",
+      "exchange": "NASDAQ",
+      "sector": "Semiconductores",
+      "news": [
+        {
+          "title": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
+          "link": "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories",
+          "summary": "Earnings are due from Adobe and Broadcom this week.",
+          "published": "2026-12-06T12:00:00+00:00",
+          "source_short": "MarketW",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "ADBE",
+      "name": "Adobe",
+      "exchange": "NASDAQ",
+      "sector": "Tecnología",
+      "news": [
+        {
+          "title": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
+          "link": "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories",
+          "summary": "Earnings are due from Adobe and Broadcom this week.",
+          "published": "2026-12-06T12:00:00+00:00",
+          "source_short": "MarketW",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "UBS",
+      "name": "UBS",
+      "exchange": "NYSE",
+      "sector": "Banca",
+      "news": [
+        {
+          "title": "¿La caída tecnológica crea oportunidades de compra? UBS señala riesgos clave",
+          "link": "https://es.investing.com/news/stock-market-news/la-caida-tecnologica-crea-oportunidades-de-compra-ubs-senala-riesgos-3954719",
+          "summary": "",
+          "published": "2026-12-06T03:01:15+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
     {
       "ticker": "HSBC",
       "name": "HSBC",
@@ -102,19 +150,27 @@
       ]
     },
     {
+      "ticker": "TSM",
+      "name": "TSMC",
+      "exchange": "NYSE",
+      "sector": "Semiconductores",
+      "news": [
+        {
+          "title": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
+          "link": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
+          "summary": "From TSMC to two under-the-radar Japanese robotics companies, here is how one money manager is playing the physical AI buildout.",
+          "published": "2026-12-05T13:31:00+00:00",
+          "source_short": "MarketW",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
       "ticker": "NVDA",
       "name": "Nvidia",
       "exchange": "NASDAQ",
       "sector": "Semiconductores",
       "news": [
-        {
-          "title": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
-          "link": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
-          "summary": "Also in Weekend Reads: What’s ahead for the Nvidia saga, cybersecurity ups and downs, and advice from the Moneyist.",
-          "published": "2026-12-05T13:24:00+00:00",
-          "source_short": "MarketW",
-          "source_scope": "Internacional"
-        },
         {
           "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
           "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
@@ -161,70 +217,6 @@
           "summary": "Wall Street strategists say Jensen Huang’s return to Nvidia could steady the AI trade, though spending and data-center risks remain.",
           "published": "2026-11-23T18:00:47+00:00",
           "source_short": "CNBC",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "MS",
-      "name": "Morgan Stanley",
-      "exchange": "NYSE",
-      "sector": "Banca",
-      "news": [
-        {
-          "title": "La señal alcista de Morgan Stanley: las bolsas europeas podrían rebotar",
-          "link": "https://es.investing.com/news/stock-market-news/la-senal-alcista-de-morgan-stanley-las-bolsas-europeas-podrian-rebotar-3954615",
-          "summary": "",
-          "published": "2026-12-05T14:07:45+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "TSM",
-      "name": "TSMC",
-      "exchange": "NYSE",
-      "sector": "Semiconductores",
-      "news": [
-        {
-          "title": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
-          "link": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
-          "summary": "From TSMC to two under-the-radar Japanese robotics companies, here is how one money manager is playing the physical AI buildout.",
-          "published": "2026-12-05T13:31:00+00:00",
-          "source_short": "MarketW",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "BRK.B",
-      "name": "Berkshire Hathaway",
-      "exchange": "NYSE",
-      "sector": "Finanzas",
-      "news": [
-        {
-          "title": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
-          "link": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
-          "summary": "Also in Weekend Reads: What’s ahead for the Nvidia saga, cybersecurity ups and downs, and advice from the Moneyist.",
-          "published": "2026-12-05T13:24:00+00:00",
-          "source_short": "MarketW",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "TSLA",
-      "name": "Tesla",
-      "exchange": "NASDAQ",
-      "sector": "Automotriz",
-      "news": [
-        {
-          "title": "La NHTSA cierra la petición de recall de Tesla por aceleración involuntaria",
-          "link": "https://es.investing.com/news/stock-market-news/la-nhtsa-cierra-la-peticion-de-recall-de-tesla-por-aceleracion-involuntaria-3954608",
-          "summary": "",
-          "published": "2026-12-05T12:41:43+00:00",
-          "source_short": "Investing",
           "source_scope": "Internacional"
         }
       ]
@@ -736,10 +728,19 @@
   ],
   "sin_accion": [
     {
-      "title": "Los principales gestores de fondos de China diversifican más allá de la IA tras la caída tecnológica",
-      "link": "https://es.investing.com/news/stock-market-news/los-principales-gestores-de-fondos-de-china-diversifican-mas-alla-de-la-ia-tras-la-caida-tecnologica-3954713",
+      "title": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
+      "link": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
+      "summary": "The dollar is at its highest level since March 2025. Here’s why the rally might not be over yet.",
+      "published": "2026-12-06T13:00:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Authentic Brands Group busca bancos para una OPV en Nueva York valorada en hasta 30.000 millones de dólares",
+      "link": "https://es.investing.com/news/stock-market-news/authentic-brands-group-busca-bancos-para-una-opv-en-nueva-york-valorada-en-hasta-30000-millones-de-dolares-3954771",
       "summary": "",
-      "published": "2026-12-06T01:43:35+00:00",
+      "published": "2026-12-06T12:32:49+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
@@ -748,8 +749,26 @@
       "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
       "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
       "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
-      "published": "2026-12-05T22:00:00+00:00",
+      "published": "2026-12-06T12:30:00+00:00",
       "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "El Banco de Japón informa al Gobierno de sus planes de subir los tipos al 1,5%",
+      "link": "https://es.investing.com/news/stock-market-news/el-banco-de-japon-informa-al-gobierno-de-sus-planes-de-subir-los-tipos-al-15-3954753",
+      "summary": "",
+      "published": "2026-12-06T09:05:02+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Los principales gestores de fondos de China diversifican más allá de la IA tras la caída tecnológica",
+      "link": "https://es.investing.com/news/stock-market-news/los-principales-gestores-de-fondos-de-china-diversifican-mas-alla-de-la-ia-tras-la-caida-tecnologica-3954713",
+      "summary": "",
+      "published": "2026-12-06T01:43:35+00:00",
+      "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -808,15 +827,6 @@
       "tickers": []
     },
     {
-      "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
-      "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
-      "summary": "“Between my pension and Social Security, we have an income of about $7,600 a month.”",
-      "published": "2026-12-05T16:16:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
       "title": "Acciones a seguir esta semana del 7 al 11 de diciembre de 2026",
       "link": "https://es.investing.com/news/stock-market-news/acciones-a-seguir-esta-semana-del-7-al-11-de-diciembre-de-2026-3954628",
       "summary": "",
@@ -835,29 +845,11 @@
       "tickers": []
     },
     {
-      "title": "David Zakariadze y la estrategia de expansión internacional de grandes marcas",
-      "link": "https://es.investing.com/news/stock-market-news/david-zakariadze-y-la-estrategia-de-expansion-internacional-de-grandes-marcas-3954622",
-      "summary": "",
-      "published": "2026-12-05T15:32:53+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
       "title": "AI is changing the labor market — even if it’s not killing jobs",
       "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
       "summary": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
       "published": "2026-12-05T13:00:01+00:00",
       "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "¿Cuándo romperá la IA el cifrado actual? Un analista da su pronóstico",
-      "link": "https://es.investing.com/news/stock-market-news/cuando-rompera-la-ia-el-cifrado-actual-un-analista-da-su-pronostico-3954604",
-      "summary": "",
-      "published": "2026-12-05T12:14:46+00:00",
-      "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
