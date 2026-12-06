@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T21:26:12.310021+00:00",
+  "generated_at": "2026-12-06T02:32:35.604437+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -20,7 +20,7 @@
       "lang": "es",
       "site_url": "https://es.investing.com/news/stock-market-news",
       "article_count": 10,
-      "ventana_horas": 19.5,
+      "ventana_horas": 13.5,
       "ok": true
     },
     {
@@ -64,11 +64,43 @@
       "lang": "en",
       "site_url": "https://www.marketwatch.com/",
       "article_count": 10,
-      "ventana_horas": 6.6,
+      "ventana_horas": 8.6,
       "ok": true
     }
   ],
   "tickers": [
+    {
+      "ticker": "HSBC",
+      "name": "HSBC",
+      "exchange": "NYSE",
+      "sector": "Banca",
+      "news": [
+        {
+          "title": "Estos 4 factores impulsarán las acciones europeas en 2027, según HSBC",
+          "link": "https://es.investing.com/news/stock-market-news/estos-4-factores-impulsaran-las-acciones-europeas-en-2027-segun-hsbc-3954698",
+          "summary": "",
+          "published": "2026-12-05T23:58:47+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "MBG",
+      "name": "Mercedes-Benz Group",
+      "exchange": "XETRA",
+      "sector": "Automotriz",
+      "news": [
+        {
+          "title": "Mercedes-Benz sella un acuerdo de inversión en Alemania por 7.000 millones de euros",
+          "link": "https://es.investing.com/news/stock-market-news/mercedesbenz-sella-un-acuerdo-de-inversion-en-alemania-por-7000-millones-de-euros-3954645",
+          "summary": "",
+          "published": "2026-12-05T17:33:54+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
     {
       "ticker": "NVDA",
       "name": "Nvidia",
@@ -129,22 +161,6 @@
           "summary": "Wall Street strategists say Jensen Huang’s return to Nvidia could steady the AI trade, though spending and data-center risks remain.",
           "published": "2026-11-23T18:00:47+00:00",
           "source_short": "CNBC",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "MBG",
-      "name": "Mercedes-Benz Group",
-      "exchange": "XETRA",
-      "sector": "Automotriz",
-      "news": [
-        {
-          "title": "Mercedes-Benz sella un acuerdo de inversión en Alemania por 7.000 millones de euros",
-          "link": "https://es.investing.com/news/stock-market-news/mercedesbenz-sella-un-acuerdo-de-inversion-en-alemania-por-7000-millones-de-euros-3954645",
-          "summary": "",
-          "published": "2026-12-05T17:33:54+00:00",
-          "source_short": "Investing",
           "source_scope": "Internacional"
         }
       ]
@@ -720,6 +736,24 @@
   ],
   "sin_accion": [
     {
+      "title": "Los principales gestores de fondos de China diversifican más allá de la IA tras la caída tecnológica",
+      "link": "https://es.investing.com/news/stock-market-news/los-principales-gestores-de-fondos-de-china-diversifican-mas-alla-de-la-ia-tras-la-caida-tecnologica-3954713",
+      "summary": "",
+      "published": "2026-12-06T01:43:35+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+      "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+      "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
+      "published": "2026-12-05T22:00:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
       "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
       "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
       "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
@@ -743,15 +777,6 @@
       "summary": "",
       "published": "2026-12-05T18:17:44+00:00",
       "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
-      "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
-      "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
-      "published": "2026-12-05T18:01:00+00:00",
-      "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -832,15 +857,6 @@
       "link": "https://es.investing.com/news/stock-market-news/cuando-rompera-la-ia-el-cifrado-actual-un-analista-da-su-pronostico-3954604",
       "summary": "",
       "published": "2026-12-05T12:14:46+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Italia insta a renovar el cifrado ante amenazas de IA y computación cuántica",
-      "link": "https://es.investing.com/news/stock-market-news/italia-insta-a-renovar-el-cifrado-ante-amenazas-de-ia-y-computacion-cuantica-3954578",
-      "summary": "",
-      "published": "2026-12-05T10:56:13+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
@@ -1046,7 +1062,7 @@
   ],
   "totales": {
     "articulos": 180,
-    "acciones_con_noticias": 28,
+    "acciones_con_noticias": 29,
     "sin_accion": 36
   }
 }
