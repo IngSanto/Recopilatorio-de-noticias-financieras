@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T21:26:26.415157+00:00",
+  "generated_at": "2026-12-07T02:45:16.545386+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -20,7 +20,7 @@
       "lang": "es",
       "site_url": "https://es.investing.com/news/stock-market-news",
       "article_count": 10,
-      "ventana_horas": 26.5,
+      "ventana_horas": 6.1,
       "ok": true
     },
     {
@@ -31,7 +31,7 @@
       "lang": "en",
       "site_url": "https://www.cnbc.com/markets/",
       "article_count": 30,
-      "ventana_horas": 397.3,
+      "ventana_horas": 369.8,
       "ok": true
     },
     {
@@ -42,7 +42,7 @@
       "lang": "en",
       "site_url": "https://www.cnbc.com/finance/",
       "article_count": 30,
-      "ventana_horas": 363.5,
+      "ventana_horas": 394.6,
       "ok": true
     },
     {
@@ -64,97 +64,25 @@
       "lang": "en",
       "site_url": "https://www.marketwatch.com/",
       "article_count": 10,
-      "ventana_horas": 5.2,
+      "ventana_horas": 9.1,
       "ok": true
     }
   ],
   "tickers": [
-    {
-      "ticker": "TSLA",
-      "name": "Tesla",
-      "exchange": "NASDAQ",
-      "sector": "Automotriz",
-      "news": [
-        {
-          "title": "¿Pueden los robotaxis de Tesla convertirse en una máquina de miles de millones?",
-          "link": "https://es.investing.com/news/stock-market-news/pueden-los-robotaxis-de-tesla-convertirse-en-una-maquina-de-miles-de-millones-3954802",
-          "summary": "",
-          "published": "2026-12-06T20:06:38+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "ORCL",
-      "name": "Oracle",
-      "exchange": "NYSE",
-      "sector": "Tecnología",
-      "news": [
-        {
-          "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
-          "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-          "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
-          "published": "2026-12-06T17:30:00+00:00",
-          "source_short": "MarketW",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "UBS",
-      "name": "UBS",
-      "exchange": "NYSE",
-      "sector": "Banca",
-      "news": [
-        {
-          "title": "¿La caída tecnológica crea oportunidades de compra? UBS señala riesgos clave",
-          "link": "https://es.investing.com/news/stock-market-news/la-caida-tecnologica-crea-oportunidades-de-compra-ubs-senala-riesgos-3954719",
-          "summary": "",
-          "published": "2026-12-06T03:01:15+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "HSBC",
-      "name": "HSBC",
-      "exchange": "NYSE",
-      "sector": "Banca",
-      "news": [
-        {
-          "title": "Estos 4 factores impulsarán las acciones europeas en 2027, según HSBC",
-          "link": "https://es.investing.com/news/stock-market-news/estos-4-factores-impulsaran-las-acciones-europeas-en-2027-segun-hsbc-3954698",
-          "summary": "",
-          "published": "2026-12-05T23:58:47+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "MBG",
-      "name": "Mercedes-Benz Group",
-      "exchange": "XETRA",
-      "sector": "Automotriz",
-      "news": [
-        {
-          "title": "Mercedes-Benz sella un acuerdo de inversión en Alemania por 7.000 millones de euros",
-          "link": "https://es.investing.com/news/stock-market-news/mercedesbenz-sella-un-acuerdo-de-inversion-en-alemania-por-7000-millones-de-euros-3954645",
-          "summary": "",
-          "published": "2026-12-05T17:33:54+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
     {
       "ticker": "NVDA",
       "name": "Nvidia",
       "exchange": "NASDAQ",
       "sector": "Semiconductores",
       "news": [
+        {
+          "title": "Los futuros de EE.UU. suben tras el alivio de Nvidia; la atención se centra en la subida de tipos de la Fed",
+          "link": "https://es.investing.com/news/stock-market-news/los-futuros-de-eeuu-suben-tras-el-alivio-de-nvidia-la-atencion-se-centra-en-la-subida-de-tipos-de-la-fed-3954819",
+          "summary": "",
+          "published": "2026-12-07T00:00:06+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        },
         {
           "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
           "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
@@ -201,6 +129,94 @@
           "summary": "Wall Street strategists say Jensen Huang’s return to Nvidia could steady the AI trade, though spending and data-center risks remain.",
           "published": "2026-11-23T18:00:47+00:00",
           "source_short": "CNBC",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "JPM",
+      "name": "JPMorgan Chase",
+      "exchange": "NYSE",
+      "sector": "Banca",
+      "news": [
+        {
+          "title": "JPMorgan apuesta por cinco valores europeos de servicios empresariales para 2027",
+          "link": "https://es.investing.com/news/stock-market-news/jpmorgan-apuesta-por-cinco-valores-europeos-de-servicios-empresariales-para-2027-3954834",
+          "summary": "",
+          "published": "2026-12-07T01:36:31+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        },
+        {
+          "title": "Danesa CIP invertirá US$1.500 millones en dos proyectos de energía solar propuestos por el Gobierno de México",
+          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/danesa-cip-invertira-us1500-millones-en-dos-proyectos-de-energia-solar-propuestos-por-el-gobierno-de-mexico/",
+          "summary": "BNP Paribas, JPMorgan Chase Bank, Natixis CIB, Santander y Scotiabank aportaron financiamiento por US$990 millones para uno de los proyectos solares de CIP.",
+          "published": "2026-11-30T13:08:06+00:00",
+          "source_short": "BB Línea",
+          "source_scope": "México"
+        }
+      ]
+    },
+    {
+      "ticker": "MU",
+      "name": "Micron",
+      "exchange": "NASDAQ",
+      "sector": "Semiconductores",
+      "news": [
+        {
+          "title": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
+          "link": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories",
+          "summary": "Micron’s relatively high exposure to conventional dynamic random-access memory has worked in its favor. But soon it could become a disadvantage, according to an analyst.",
+          "published": "2026-12-07T02:37:00+00:00",
+          "source_short": "MarketW",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "HMC",
+      "name": "Honda",
+      "exchange": "NYSE",
+      "sector": "Automotriz",
+      "news": [
+        {
+          "title": "¿Por qué sube hoy la acción de Honda Motor?",
+          "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-honda-motor-93CH-3954842",
+          "summary": "",
+          "published": "2026-12-07T02:13:15+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "ORCL",
+      "name": "Oracle",
+      "exchange": "NYSE",
+      "sector": "Tecnología",
+      "news": [
+        {
+          "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+          "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+          "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+          "published": "2026-12-06T23:30:00+00:00",
+          "source_short": "MarketW",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla",
+      "exchange": "NASDAQ",
+      "sector": "Automotriz",
+      "news": [
+        {
+          "title": "¿Pueden los robotaxis de Tesla convertirse en una máquina de miles de millones?",
+          "link": "https://es.investing.com/news/stock-market-news/pueden-los-robotaxis-de-tesla-convertirse-en-una-maquina-de-miles-de-millones-3954802",
+          "summary": "",
+          "published": "2026-12-06T20:06:38+00:00",
+          "source_short": "Investing",
           "source_scope": "Internacional"
         }
       ]
@@ -470,22 +486,6 @@
       ]
     },
     {
-      "ticker": "JPM",
-      "name": "JPMorgan Chase",
-      "exchange": "NYSE",
-      "sector": "Banca",
-      "news": [
-        {
-          "title": "Danesa CIP invertirá US$1.500 millones en dos proyectos de energía solar propuestos por el Gobierno de México",
-          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/danesa-cip-invertira-us1500-millones-en-dos-proyectos-de-energia-solar-propuestos-por-el-gobierno-de-mexico/",
-          "summary": "BNP Paribas, JPMorgan Chase Bank, Natixis CIB, Santander y Scotiabank aportaron financiamiento por US$990 millones para uno de los proyectos solares de CIP.",
-          "published": "2026-11-30T13:08:06+00:00",
-          "source_short": "BB Línea",
-          "source_scope": "México"
-        }
-      ]
-    },
-    {
       "ticker": "BNS",
       "name": "Scotiabank",
       "exchange": "NYSE",
@@ -712,11 +712,83 @@
   ],
   "sin_accion": [
     {
-      "title": "Citi explica qué están comprando los gestores de fondos de cara a finales de 2026",
-      "link": "https://es.investing.com/news/stock-market-news/citi-explica-que-estan-comprando-los-gestores-de-fondos-de-cara-a-finales-de-2026-3954795",
+      "title": "Las acciones de LG Energy Solution caen a mínimos de 2 semanas tras ciberataque",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-lg-energy-solution-caen-a-minimos-de-2-semanas-tras-ciberataque-3954841",
       "summary": "",
-      "published": "2026-12-06T19:30:10+00:00",
+      "published": "2026-12-07T02:07:24+00:00",
       "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "¿Por qué se desploma hoy la acción de Ingenia Communities?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploma-hoy-la-accion-de-ingenia-communities-93CH-3954839",
+      "summary": "",
+      "published": "2026-12-07T01:51:18+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "+64% y un nuevo máximo: la acción elegida por IA que ignoró el shock del empleo del viernes",
+      "link": "https://es.investing.com/news/stock-market-news/64-y-un-nuevo-maximo-la-accion-elegida-por-ia-que-ignoro-el-shock-del-empleo-del-viernes-3954838",
+      "summary": "",
+      "published": "2026-12-07T01:44:59+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Ingenia de Australia dice que Warburg Pincus retira su oferta de adquisición",
+      "link": "https://es.investing.com/news/stock-market-news/ingenia-de-australia-dice-que-warburg-pincus-retira-su-oferta-de-adquisicion-3954836",
+      "summary": "",
+      "published": "2026-12-07T01:43:13+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Qantas obtiene aprobación judicial para acuerdo de 105 millones de dólares australianos por créditos de vuelo COVID",
+      "link": "https://es.investing.com/news/stock-market-news/qantas-obtiene-aprobacion-judicial-para-acuerdo-de-105-millones-de-dolares-australianos-por-creditos-de-vuelo-covid-3954831",
+      "summary": "",
+      "published": "2026-12-07T01:08:04+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
+      "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
+      "summary": "Modern China's first generation of entrepreneurs face a business transition test.",
+      "published": "2026-12-07T00:52:54+00:00",
+      "source_short": "CNBC",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "El Departamento de Justicia investiga a Alice Huang por presuntos vínculos con agentes extranjeros",
+      "link": "https://es.investing.com/news/stock-market-news/el-departamento-de-justicia-investiga-a-alice-huang-por-presuntos-vinculos-con-agentes-extranjeros-3954821",
+      "summary": "",
+      "published": "2026-12-07T00:04:28+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+      "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+      "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
+      "published": "2026-12-06T23:15:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+      "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+      "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
+      "published": "2026-12-06T23:00:00+00:00",
+      "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -724,7 +796,7 @@
       "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
       "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
       "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
-      "published": "2026-12-06T19:15:00+00:00",
+      "published": "2026-12-06T22:46:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
@@ -757,74 +829,11 @@
       "tickers": []
     },
     {
-      "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-      "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-      "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
-      "published": "2026-12-06T18:00:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Don’t sleep on the stock market today. Trading will go on for 23 hours.",
-      "link": "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories",
-      "summary": "MarketWatch looks behind the curtain for a peek at what overnight trading already looks like for individual investors.",
-      "published": "2026-12-06T17:32:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Standard Chartered suspende la banca digital en Asia por mejoras de seguridad",
-      "link": "https://es.investing.com/news/stock-market-news/standard-chartered-suspende-la-banca-digital-en-asia-por-mejoras-de-seguridad-3954789",
-      "summary": "",
-      "published": "2026-12-06T17:13:53+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
       "title": "AI is changing the labor market — even if it’s not killing jobs",
       "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
       "summary": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
       "published": "2026-12-06T15:06:45+00:00",
       "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Authentic Brands Group busca bancos para una OPV en Nueva York valorada en hasta 30.000 millones de dólares",
-      "link": "https://es.investing.com/news/stock-market-news/authentic-brands-group-busca-bancos-para-una-opv-en-nueva-york-valorada-en-hasta-30000-millones-de-dolares-3954771",
-      "summary": "",
-      "published": "2026-12-06T12:32:49+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "El Banco de Japón informa al Gobierno de sus planes de subir los tipos al 1,5%",
-      "link": "https://es.investing.com/news/stock-market-news/el-banco-de-japon-informa-al-gobierno-de-sus-planes-de-subir-los-tipos-al-15-3954753",
-      "summary": "",
-      "published": "2026-12-06T09:05:02+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Los principales gestores de fondos de China diversifican más allá de la IA tras la caída tecnológica",
-      "link": "https://es.investing.com/news/stock-market-news/los-principales-gestores-de-fondos-de-china-diversifican-mas-alla-de-la-ia-tras-la-caida-tecnologica-3954713",
-      "summary": "",
-      "published": "2026-12-06T01:43:35+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Anthropic y OpenAI afirman que sus modelos de IA hallaron fallos en cifrado",
-      "link": "https://es.investing.com/news/stock-market-news/anthropic-y-openai-afirman-que-sus-modelos-de-ia-hallaron-fallos-de-cifrado-3954653",
-      "summary": "",
-      "published": "2026-12-05T18:17:44+00:00",
-      "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -869,15 +878,6 @@
       "link": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
       "summary": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands.",
       "published": "2026-12-04T09:46:44+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-      "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-      "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
-      "published": "2026-12-04T06:03:37+00:00",
       "source_short": "CNBC",
       "source_scope": "Internacional",
       "tickers": []
@@ -1037,8 +1037,8 @@
     }
   ],
   "totales": {
-    "articulos": 180,
-    "acciones_con_noticias": 28,
+    "articulos": 179,
+    "acciones_con_noticias": 27,
     "sin_accion": 36
   }
 }
