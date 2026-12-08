@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T16:01:59.502024+00:00",
+  "generated_at": "2026-12-08T03:07:24.503991+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -9,7 +9,7 @@
       "lang": "es",
       "site_url": "https://www.bloomberglinea.com/latinoamerica/mexico/",
       "article_count": 100,
-      "ventana_horas": 8903.4,
+      "ventana_horas": 8911.5,
       "ok": true
     },
     {
@@ -20,7 +20,7 @@
       "lang": "es",
       "site_url": "https://es.investing.com/news/stock-market-news",
       "article_count": 10,
-      "ventana_horas": 0.4,
+      "ventana_horas": 4.0,
       "ok": true
     },
     {
@@ -42,7 +42,7 @@
       "lang": "en",
       "site_url": "https://www.cnbc.com/finance/",
       "article_count": 30,
-      "ventana_horas": 394.6,
+      "ventana_horas": 408.7,
       "ok": true
     },
     {
@@ -64,7 +64,7 @@
       "lang": "en",
       "site_url": "https://www.marketwatch.com/",
       "article_count": 10,
-      "ventana_horas": 1.4,
+      "ventana_horas": 3.3,
       "ok": true
     }
   ],
@@ -76,19 +76,11 @@
       "sector": "Semiconductores",
       "news": [
         {
-          "title": "Nvidia’s stock drops as 10-Q delay raises fresh questions for investors",
-          "link": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories",
-          "summary": "Analysts will be looking out for additional risk factors and financial disclosures on Wednesday, which is the extended deadline for Nvidia’s quarterly filing.",
-          "published": "2026-12-07T15:39:00+00:00",
-          "source_short": "MarketW",
-          "source_scope": "Internacional"
-        },
-        {
-          "title": "Blue Origin pulls in over $10 billion from Nvidia, OpenAI and others in bid to challenge SpaceX",
-          "link": "https://www.marketwatch.com/story/blue-origin-pulls-in-over-10-billion-from-nvidia-openai-and-others-in-bid-to-challenge-spacex-dcf6285b?mod=mw_rss_topstories",
-          "summary": "Jeff Bezos’s space company just completed its first round of external financing.",
-          "published": "2026-12-07T14:37:00+00:00",
-          "source_short": "MarketW",
+          "title": "Algunos directores de Nvidia quieren más tiempo para presentar el 10-Q retrasado",
+          "link": "https://es.investing.com/news/stock-market-news/algunos-directores-de-nvidia-quieren-mas-tiempo-para-presentar-el-10q-retrasado-3956479",
+          "summary": "",
+          "published": "2026-12-08T02:57:45+00:00",
+          "source_short": "Investing",
           "source_scope": "Internacional"
         },
         {
@@ -142,146 +134,26 @@
       ]
     },
     {
-      "ticker": "ORCL",
-      "name": "Oracle",
-      "exchange": "NYSE",
+      "ticker": "AAPL",
+      "name": "Apple",
+      "exchange": "NASDAQ",
       "sector": "Tecnología",
       "news": [
         {
-          "title": "Las opciones de Oracle apuntan a un movimiento del 13% antes de resultados",
-          "link": "https://es.investing.com/news/stock-market-news/las-opciones-de-oracle-apuntan-a-un-movimiento-del-13-antes-de-resultados-93CH-3955999",
-          "summary": "",
-          "published": "2026-12-07T15:28:06+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        },
-        {
-          "title": "¿Por qué caen hoy las acciones de Oracle?",
-          "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-oracle-93CH-3955984",
-          "summary": "",
-          "published": "2026-12-07T15:09:12+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "COIN",
-      "name": "Coinbase",
-      "exchange": "NASDAQ",
-      "sector": "Cripto",
-      "news": [
-        {
-          "title": "¿Por qué sube hoy la acción de Coinbase?",
-          "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-coinbase-93CH-3955982",
-          "summary": "",
-          "published": "2026-12-07T15:07:36+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        },
-        {
-          "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
-          "link": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
-          "summary": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.",
-          "published": "2026-12-03T16:13:18+00:00",
-          "source_short": "CNBC",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "MS",
-      "name": "Morgan Stanley",
-      "exchange": "NYSE",
-      "sector": "Banca",
-      "news": [
-        {
-          "title": "Buy any dip following the Fed meeting: The market has already done the central bank’s job, analyst says",
-          "link": "https://www.marketwatch.com/story/buy-any-dip-following-the-fed-meeting-the-market-has-already-done-the-central-banks-job-analyst-says-1104d813?mod=mw_rss_topstories",
-          "summary": "Financial conditions have already tightened ahead of the Federal Reserve’s next interest-rate decision, according to Morgan Stanley.",
-          "published": "2026-12-07T15:51:00+00:00",
+          "title": "How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst",
+          "link": "https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories",
+          "summary": "Apple is winning over investors with its steady upgrade cycle and share buybacks while the rest of Big Tech spends on AI.",
+          "published": "2026-12-08T00:38:00+00:00",
           "source_short": "MarketW",
           "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "NFLX",
-      "name": "Netflix",
-      "exchange": "NASDAQ",
-      "sector": "Medios",
-      "news": [
+        },
         {
-          "title": "¿Por qué sube hoy la acción de Netflix?",
-          "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-netflix-93CH-3955995",
-          "summary": "",
-          "published": "2026-12-07T15:21:23+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "MSFT",
-      "name": "Microsoft",
-      "exchange": "NASDAQ",
-      "sector": "Tecnología",
-      "news": [
-        {
-          "title": "¿Por qué sube hoy la acción de Microsoft?",
-          "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-microsoft-93CH-3955993",
-          "summary": "",
-          "published": "2026-12-07T15:19:50+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "GOOGL",
-      "name": "Alphabet (Google)",
-      "exchange": "NASDAQ",
-      "sector": "Tecnología",
-      "news": [
-        {
-          "title": "¿Por qué sube hoy la acción de Alphabet?",
-          "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-alphabet-93CH-3955992",
-          "summary": "",
-          "published": "2026-12-07T15:18:13+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "CSCO",
-      "name": "Cisco",
-      "exchange": "NASDAQ",
-      "sector": "Tecnología",
-      "news": [
-        {
-          "title": "¿Por qué las acciones de Cisco Systems se disparan hoy?",
-          "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-cisco-systems-se-disparan-hoy-93CH-3955990",
-          "summary": "",
-          "published": "2026-12-07T15:16:32+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "INTC",
-      "name": "Intel",
-      "exchange": "NASDAQ",
-      "sector": "Semiconductores",
-      "news": [
-        {
-          "title": "¿Por qué cae hoy la acción de Intel?",
-          "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-intel-93CH-3955981",
-          "summary": "",
-          "published": "2026-12-07T15:06:16+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
+          "title": "Grupo Sanborns se beneficia de ventas de iPhone, e-commerce y festival del mollete",
+          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/grupo-sanborns-se-beneficia-de-ventas-de-iphone-e-commerce-y-festival-del-mollete/",
+          "summary": "La división comercial de Grupo Carso ve espacio para seguir expandiendo el margen EBITDA.",
+          "published": "2026-10-27T21:07:21+00:00",
+          "source_short": "BB Línea",
+          "source_scope": "México"
         }
       ]
     },
@@ -295,7 +167,7 @@
           "title": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings",
           "link": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
           "summary": "Micron’s stock is falling Monday as the AI trade comes under pressure and investors assess some cautious analyst commentary.",
-          "published": "2026-12-07T15:02:00+00:00",
+          "published": "2026-12-07T21:30:00+00:00",
           "source_short": "MarketW",
           "source_scope": "Internacional"
         }
@@ -311,7 +183,7 @@
           "title": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’",
           "link": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
           "summary": "“Tesla’s shareholders and board likely believe the stock is worth a significant premium to where it currently trades, and they were not willing to accept terms that undervalued it,” one analyst says.",
-          "published": "2026-12-07T14:40:00+00:00",
+          "published": "2026-12-07T21:20:00+00:00",
           "source_short": "MarketW",
           "source_scope": "Internacional"
         }
@@ -566,6 +438,22 @@
       ]
     },
     {
+      "ticker": "COIN",
+      "name": "Coinbase",
+      "exchange": "NASDAQ",
+      "sector": "Cripto",
+      "news": [
+        {
+          "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
+          "link": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
+          "summary": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.",
+          "published": "2026-12-03T16:13:18+00:00",
+          "source_short": "CNBC",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
       "ticker": "AMZN",
       "name": "Amazon",
       "exchange": "NASDAQ",
@@ -710,22 +598,6 @@
       ]
     },
     {
-      "ticker": "AAPL",
-      "name": "Apple",
-      "exchange": "NASDAQ",
-      "sector": "Tecnología",
-      "news": [
-        {
-          "title": "Grupo Sanborns se beneficia de ventas de iPhone, e-commerce y festival del mollete",
-          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/grupo-sanborns-se-beneficia-de-ventas-de-iphone-e-commerce-y-festival-del-mollete/",
-          "summary": "La división comercial de Grupo Carso ve espacio para seguir expandiendo el margen EBITDA.",
-          "published": "2026-10-27T21:07:21+00:00",
-          "source_short": "BB Línea",
-          "source_scope": "México"
-        }
-      ]
-    },
-    {
       "ticker": "AMXB.MX",
       "name": "América Móvil",
       "exchange": "BMV",
@@ -824,66 +696,147 @@
   ],
   "sin_accion": [
     {
-      "title": "Moderate drinkers live longer than people who rarely drink, a new study shows. But it might have more to do with wealth than wine.",
-      "link": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
-      "summary": "A new study that found moderate drinkers have a lower risk of death hasn’t ended the debate over alcohol’s purported health benefits.",
-      "published": "2026-12-07T15:44:00+00:00",
+      "title": "\"Frena el ritmo\", dice el CEO de Anthropic. La IA vendió este gigante de chips tras una ganancia del 227%",
+      "link": "https://es.investing.com/news/stock-market-news/frena-el-ritmo-dice-el-ceo-de-anthropic-la-ia-vendio-este-gigante-de-chips-tras-una-ganancia-del-227-3956477",
+      "summary": "",
+      "published": "2026-12-08T02:54:26+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "¿Por qué se desploma hoy la acción de Collins Foods?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploma-hoy-la-accion-de-collins-foods-93CH-3956469",
+      "summary": "",
+      "published": "2026-12-08T02:23:04+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "¿Por qué suben hoy las acciones de Worley?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-suben-hoy-las-acciones-de-worley-93CH-3956468",
+      "summary": "",
+      "published": "2026-12-08T02:22:43+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "+9% en un día bajista: la nueva pequeña capitalización de la IA ya sube un 11% en una semana",
+      "link": "https://es.investing.com/news/stock-market-news/9-en-un-dia-bajista-la-nueva-pequena-capitalizacion-de-la-ia-ya-sube-un-11-en-una-semana-3956457",
+      "summary": "",
+      "published": "2026-12-08T01:52:32+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Citi apuesta por acciones de visión artificial y robótica en China",
+      "link": "https://es.investing.com/news/stock-market-news/citi-apuesta-por-acciones-de-vision-artificial-y-robotica-en-china-3956455",
+      "summary": "",
+      "published": "2026-12-08T01:41:19+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Northern Star rechaza la oferta de adquisición de Gold Fields por 25.900 millones de dólares",
+      "link": "https://es.investing.com/news/stock-market-news/northern-star-rechaza-la-oferta-de-adquisicion-de-gold-fields-por-25900-millones-de-dolares-3956453",
+      "summary": "",
+      "published": "2026-12-08T01:35:38+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
+      "link": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
+      "summary": "It’s been a tough start to December for investors. U.S. stocks fell again on Monday.",
+      "published": "2026-12-08T00:27:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. Were we cheated?",
+      "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
       "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-      "summary": "“My husband received $5,000, but I believe the rest of his family received more.”",
-      "published": "2026-12-07T15:35:00+00:00",
+      "summary": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
+      "published": "2026-12-07T23:15:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Verizon cierra acuerdos por 8.000 millones de dólares con Fidium y Array",
-      "link": "https://es.investing.com/news/stock-market-news/verizon-cierra-acuerdos-por-8000-millones-de-dolares-con-fidium-y-array-3956000",
-      "summary": "",
-      "published": "2026-12-07T15:28:06+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Acciones de Eupraxia se desploman 58% pese a cumplir objetivos de fase 2b",
-      "link": "https://es.investing.com/news/stock-market-news/acciones-de-eupraxia-se-desploman-58-pese-a-cumplir-objetivos-de-fase-2b-3955997",
-      "summary": "",
-      "published": "2026-12-07T15:21:21+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "What bitcoin’s worst two-day loss on record signals for the S&P 500’s next move",
-      "link": "https://www.marketwatch.com/story/what-bitcoins-worst-two-day-loss-on-record-signals-for-the-s-p-500s-next-move-d4a43e14?mod=mw_rss_topstories",
-      "summary": "Bitcoin pulled back from a fresh two-year low hit over the weekend and analysts are looking at what’s next, as well as its relation to the S&P 500.",
-      "published": "2026-12-07T15:01:00+00:00",
+      "title": "Bitcoin’s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?",
+      "link": "https://www.marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd?mod=mw_rss_topstories",
+      "summary": "The crypto industry is no stranger to doomsday predictions. Every regulatory crackdown and spectacular implosion of some of its biggest players has set off another round of bitcoin obituaries. Yet each time, it bounced back.",
+      "published": "2026-12-07T21:51:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+      "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+      "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
+      "published": "2026-12-07T21:45:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Sheinbaum está abierta a trabajar en una reforma fiscal “integral” para 2028: CCE",
+      "link": "https://www.bloomberglinea.com/latinoamerica/mexico/sheinbaum-esta-abierta-a-trabajar-en-una-reforma-fiscal-integral-para-2028-cce/",
+      "summary": "La presidenta de México dijo que hay una mesa de trabajo con el sector empresarial sobre lo que será la Ley de Ingresos del 2028.",
+      "published": "2026-12-07T21:44:05+00:00",
+      "source_short": "BB Línea",
+      "source_scope": "México",
       "tickers": []
     },
     {
       "title": "Lilly’s newest weight-loss shot helped patients lose more weight than Zepbound",
       "link": "https://www.marketwatch.com/story/lillys-newest-weight-loss-shot-helped-patients-lose-more-weight-than-zepbound-09dd8365?mod=mw_rss_topstories",
       "summary": "The company plans to submit drug, which is called retatrutide, to U.S. regulators early next year.",
-      "published": "2026-12-07T14:38:00+00:00",
+      "published": "2026-12-07T21:27:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Plus-size clothing sales are falling as GLP-1 use grows: ‘This is a real turning point.’",
-      "link": "https://www.marketwatch.com/story/plus-size-clothing-sales-are-falling-as-glp-1-use-grows-this-is-a-real-turning-point-841dbc74?mod=mw_rss_topstories",
-      "summary": "“It’s very difficult for plus-size retailers to capture that demand when people are changing sizes so rapidly,” one analyst says.",
-      "published": "2026-12-07T14:30:00+00:00",
+      "title": "Two reasons why CoreWeave and other neocloud stocks fell on Monday",
+      "link": "https://www.marketwatch.com/story/two-reasons-coreweave-and-other-neocloud-stocks-are-falling-on-monday-09b6f642?mod=mw_rss_topstories",
+      "summary": "CoreWeave is moving to raise money through a stock offering, and a new report casts a more skeptical light on neocloud revenue prospects.",
+      "published": "2026-12-07T21:24:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+      "link": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+      "summary": "Raising rates might be the easiest decision the Fed will have to make for a while.",
+      "published": "2026-12-07T20:42:19+00:00",
+      "source_short": "CNBC",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
+      "link": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
+      "summary": "The event contract platform said in a brief on Monday that lower courts need to reconsider previous decisions based on new rules from regulators.",
+      "published": "2026-12-07T20:14:20+00:00",
+      "source_short": "CNBC",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Salario mínimo en México aumentará a MXN$348,12 diarios para 2027",
+      "link": "https://www.bloomberglinea.com/latinoamerica/mexico/salario-minimo-en-mexico-aumentara-a-mxn34812-diarios-para-2027/",
+      "summary": "El Consejo de Representantes de la Conasami aprobó por unanimidad un alza salarial de 10,5% al salario mínimo general.",
+      "published": "2026-12-07T13:52:07+00:00",
+      "source_short": "BB Línea",
+      "source_scope": "México",
       "tickers": []
     },
     {
@@ -977,30 +930,12 @@
       "tickers": []
     },
     {
-      "title": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
-      "link": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
-      "summary": "It’s the latest move by the Commodity Futures Trading Commission to rein in prediction markets, even as it supports the industry’s growth.",
-      "published": "2026-12-03T19:08:31+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
       "title": "Salario mínimo en México castiga la experiencia laboral de profesionistas y técnicos",
       "link": "https://www.bloomberglinea.com/latinoamerica/mexico/salario-minimo-en-mexico-castiga-la-experiencia-laboral-de-profesionistas-y-tecnicos/",
       "summary": "El aumento acelerado del salario mínimo ha generado una compactación de tabuladores salariales y reducción de las diferencias entre remuneraciones.",
       "published": "2026-12-03T13:45:38+00:00",
       "source_short": "BB Línea",
       "source_scope": "México",
-      "tickers": []
-    },
-    {
-      "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
-      "link": "https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html",
-      "summary": "Bitcoin's latest bear market may reflect a broader dynamic underway on Wall Street.",
-      "published": "2026-12-03T12:00:01+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
       "tickers": []
     },
     {
@@ -1083,29 +1018,11 @@
       "source_short": "BB Línea",
       "source_scope": "México",
       "tickers": []
-    },
-    {
-      "title": "México niega que operativo contra ‘Chapo Isidro’ implique una guerra contra el narco",
-      "link": "https://www.bloomberglinea.com/latinoamerica/mexico/mexico-niega-que-operativo-contra-chapo-isidro-implique-una-guerra-contra-el-narco/",
-      "summary": "El Ejército mexicano dijo que en la “Operación Centella” participaron centenas de militares, helicópteros artillados y murieron miembros de las Fuerzas Armadas y presuntos delincuentes.",
-      "published": "2026-11-23T20:30:03+00:00",
-      "source_short": "BB Línea",
-      "source_scope": "México",
-      "tickers": []
-    },
-    {
-      "title": "México captura a capo de los más buscados por el FBI mientras Sheinbaum y Trump avanzan en acuerdo comercial",
-      "link": "https://www.bloomberglinea.com/latinoamerica/mexico/mexico-captura-a-capo-buscado-por-el-fbi-mientras-sheinbaum-y-trump-avanzan-en-acuerdo-comercial/",
-      "summary": "El Gabinete de Seguridad indicó que la detención fue resultado de la cooperación bilateral con EE.UU. y dijo que “Chapo Isidro” cuenta con una orden de extradición a ese país.",
-      "published": "2026-11-21T16:34:06+00:00",
-      "source_short": "BB Línea",
-      "source_scope": "México",
-      "tickers": []
     }
   ],
   "totales": {
     "articulos": 179,
-    "acciones_con_noticias": 33,
-    "sin_accion": 31
+    "acciones_con_noticias": 26,
+    "sin_accion": 36
   }
 }
