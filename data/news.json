@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T09:52:01.683396+00:00",
+  "generated_at": "2026-12-10T20:02:45.044322+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -20,7 +20,7 @@
       "lang": "es",
       "site_url": "https://es.investing.com/news/stock-market-news",
       "article_count": 10,
-      "ventana_horas": 0.7,
+      "ventana_horas": 0.6,
       "ok": true
     },
     {
@@ -31,7 +31,7 @@
       "lang": "en",
       "site_url": "https://www.cnbc.com/markets/",
       "article_count": 30,
-      "ventana_horas": 322.2,
+      "ventana_horas": 253.1,
       "ok": true
     },
     {
@@ -42,7 +42,7 @@
       "lang": "en",
       "site_url": "https://www.cnbc.com/finance/",
       "article_count": 30,
-      "ventana_horas": 368.4,
+      "ventana_horas": 361.7,
       "ok": true
     },
     {
@@ -64,182 +64,46 @@
       "lang": "en",
       "site_url": "https://www.marketwatch.com/",
       "article_count": 10,
-      "ventana_horas": 11.0,
+      "ventana_horas": 1.9,
       "ok": true
     }
   ],
   "tickers": [
     {
-      "ticker": "NVDA",
-      "name": "Nvidia",
+      "ticker": "AMZN",
+      "name": "Amazon",
       "exchange": "NASDAQ",
-      "sector": "Semiconductores",
+      "sector": "Retail / Nube",
       "news": [
         {
-          "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
-          "link": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
-          "summary": "Nvidia was able to get the much-anticipated filing out by its extended deadline.",
-          "published": "2026-12-10T01:05:00+00:00",
-          "source_short": "MarketW",
-          "source_scope": "Internacional"
-        },
-        {
-          "title": "Jensen Huang’s Nvidia pay is now just $1 — while his fellow executives get big bonuses if they stay on",
-          "link": "https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6?mod=mw_rss_topstories",
-          "summary": "The Nvidia chief took a massive pay cut when he returned to the company after last month’s upheaval.",
-          "published": "2026-12-09T22:52:00+00:00",
-          "source_short": "MarketW",
-          "source_scope": "Internacional"
-        },
-        {
-          "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-          "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-          "summary": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
-          "published": "2026-12-04T22:49:18+00:00",
-          "source_short": "CNBC",
-          "source_scope": "Internacional"
-        },
-        {
-          "title": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
-          "link": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
-          "summary": "Jensen Huang's return as Nvidia CEO demonstrates that the U.S.-China artificial intelligence race is not just about semiconductors, but tech talent too.",
-          "published": "2026-12-02T13:21:54+00:00",
-          "source_short": "CNBC",
-          "source_scope": "Internacional"
-        },
-        {
-          "title": "Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals",
-          "link": "https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html",
-          "summary": "The extreme market gyrations and the drama surrounding Nvidia this past week have highlighted the dilemma facing Federal Reserve Chairman Kevin Warsh.",
-          "published": "2026-11-27T13:29:43+00:00",
-          "source_short": "CNBC",
-          "source_scope": "Internacional"
-        },
-        {
-          "title": "Buyer beware? Nvidia's volatile swings expose risks of single-stock ETFs",
-          "link": "https://www.cnbc.com/2026/11/26/nvidias-volatile-swings-expose-risks-of-single-stock-etfs.html",
-          "summary": "ETF Action founding partner Mike Akins and GraniteShares CEO Will Rhind react to Nvidia's sharp losses and latest comeback.",
-          "published": "2026-11-26T16:00:01+00:00",
-          "source_short": "CNBC",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "AVGO",
-      "name": "Broadcom",
-      "exchange": "NASDAQ",
-      "sector": "Semiconductores",
-      "news": [
-        {
-          "title": "Broadcom’s stock rises as the chip maker expects revenue to double — as analyst says SpaceX is mystery client",
-          "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
-          "summary": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI chip revenue for the latest quarter.",
-          "published": "2026-12-10T09:28:00+00:00",
-          "source_short": "MarketW",
-          "source_scope": "Internacional"
-        },
-        {
-          "title": "¿Por qué sube hoy la acción de Broadcom?",
-          "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-broadcom-93CH-3960356",
+          "title": "Mamdani y el Ayuntamiento acuerdan reformar las entregas de Amazon en Nueva York",
+          "link": "https://es.investing.com/news/stock-market-news/mamdani-y-el-ayuntamiento-acuerdan-reformar-las-entregas-de-amazon-en-nueva-york-3961578",
           "summary": "",
-          "published": "2026-12-10T09:18:53+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "ADBE",
-      "name": "Adobe",
-      "exchange": "NASDAQ",
-      "sector": "Tecnología",
-      "news": [
-        {
-          "title": "¿Por qué cae hoy la acción de Adobe?",
-          "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-adobe-93CH-3960355",
-          "summary": "",
-          "published": "2026-12-10T09:18:32+00:00",
+          "published": "2026-12-10T19:33:38+00:00",
           "source_short": "Investing",
           "source_scope": "Internacional"
         },
         {
-          "title": "Adobe’s stock falls as weak outlook adds to the software sector’s gloom",
-          "link": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
-          "summary": "Software maker’s revenue projections, growth rate are red flags for investors.",
-          "published": "2026-12-10T01:03:00+00:00",
-          "source_short": "MarketW",
-          "source_scope": "Internacional"
+          "title": "Amazon nombra a la argentina Rocio Jalil como nueva directora en México",
+          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/amazon-nombra-a-la-argentina-rocio-jalil-como-nueva-directora-en-mexico/",
+          "summary": "El gigante del comercio electrónico dijo que su actual country manager en México, Pedro Huerta, asumirá un nuevo rol en EE.UU.",
+          "published": "2026-12-01T01:05:26+00:00",
+          "source_short": "BB Línea",
+          "source_scope": "México"
         }
       ]
     },
     {
-      "ticker": "COIN",
-      "name": "Coinbase",
-      "exchange": "NASDAQ",
-      "sector": "Cripto",
-      "news": [
-        {
-          "title": "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already ‘postquantum resilient’",
-          "link": "https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b?mod=mw_rss_topstories",
-          "summary": "Bitcoin’s selloff has been driven by news headlines more than real problems, Coinbase CFO Alesia Haas said.",
-          "published": "2026-12-09T23:24:00+00:00",
-          "source_short": "MarketW",
-          "source_scope": "Internacional"
-        },
-        {
-          "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
-          "link": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
-          "summary": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.",
-          "published": "2026-12-03T16:13:18+00:00",
-          "source_short": "CNBC",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "DB",
-      "name": "Deutsche Bank",
+      "ticker": "CAT",
+      "name": "Caterpillar",
       "exchange": "NYSE",
-      "sector": "Banca",
+      "sector": "Industria",
       "news": [
         {
-          "title": "Experian cae tras la rebaja de Deutsche Bank a ’mantener’ tras un rally del 20%",
-          "link": "https://es.investing.com/news/stock-market-news/experian-cae-tras-la-rebaja-de-deutsche-bank-a-mantener-tras-un-rally-del-20-3960325",
-          "summary": "",
-          "published": "2026-12-10T09:05:52+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "UBS",
-      "name": "UBS",
-      "exchange": "NYSE",
-      "sector": "Banca",
-      "news": [
-        {
-          "title": "UBS sube bioMérieux a ’compra’ y prevé una recuperación del BPA en 2027",
-          "link": "https://es.investing.com/news/stock-market-news/ubs-sube-biomerieux-a-compra-y-preve-una-recuperacion-del-bpa-en-2027-3960300",
-          "summary": "",
-          "published": "2026-12-10T08:49:52+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "MSFT",
-      "name": "Microsoft",
-      "exchange": "NASDAQ",
-      "sector": "Tecnología",
-      "news": [
-        {
-          "title": "Microsoft’s stock just had its worst day since June. Here’s why.",
-          "link": "https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16?mod=mw_rss_topstories",
-          "summary": "Analysts point to cybersecurity jitters and new cloud regulations in Europe.",
-          "published": "2026-12-09T22:38:00+00:00",
+          "title": "Caterpillar’s stock weighs down the Dow and shows that AI pressures extend far beyond tech",
+          "link": "https://www.marketwatch.com/story/caterpillars-stock-weighs-down-the-dow-and-shows-that-ai-pressures-now-extend-far-beyond-tech-64977bc6?mod=mw_rss_topstories",
+          "summary": "Latest stumble hits “already uneasy” investors, with Caterpillar’s stock down 50% from its June high.",
+          "published": "2026-12-10T18:41:00+00:00",
           "source_short": "MarketW",
           "source_scope": "Internacional"
         }
@@ -462,6 +326,46 @@
       ]
     },
     {
+      "ticker": "NVDA",
+      "name": "Nvidia",
+      "exchange": "NASDAQ",
+      "sector": "Semiconductores",
+      "news": [
+        {
+          "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+          "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+          "summary": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
+          "published": "2026-12-04T22:49:18+00:00",
+          "source_short": "CNBC",
+          "source_scope": "Internacional"
+        },
+        {
+          "title": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
+          "link": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
+          "summary": "Jensen Huang's return as Nvidia CEO demonstrates that the U.S.-China artificial intelligence race is not just about semiconductors, but tech talent too.",
+          "published": "2026-12-02T13:21:54+00:00",
+          "source_short": "CNBC",
+          "source_scope": "Internacional"
+        },
+        {
+          "title": "Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals",
+          "link": "https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html",
+          "summary": "The extreme market gyrations and the drama surrounding Nvidia this past week have highlighted the dilemma facing Federal Reserve Chairman Kevin Warsh.",
+          "published": "2026-11-27T13:29:43+00:00",
+          "source_short": "CNBC",
+          "source_scope": "Internacional"
+        },
+        {
+          "title": "Buyer beware? Nvidia's volatile swings expose risks of single-stock ETFs",
+          "link": "https://www.cnbc.com/2026/11/26/nvidias-volatile-swings-expose-risks-of-single-stock-etfs.html",
+          "summary": "ETF Action founding partner Mike Akins and GraniteShares CEO Will Rhind react to Nvidia's sharp losses and latest comeback.",
+          "published": "2026-11-26T16:00:01+00:00",
+          "source_short": "CNBC",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
       "ticker": "PBR",
       "name": "Petrobras",
       "exchange": "NYSE",
@@ -542,18 +446,18 @@
       ]
     },
     {
-      "ticker": "AMZN",
-      "name": "Amazon",
+      "ticker": "COIN",
+      "name": "Coinbase",
       "exchange": "NASDAQ",
-      "sector": "Retail / Nube",
+      "sector": "Cripto",
       "news": [
         {
-          "title": "Amazon nombra a la argentina Rocio Jalil como nueva directora en México",
-          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/amazon-nombra-a-la-argentina-rocio-jalil-como-nueva-directora-en-mexico/",
-          "summary": "El gigante del comercio electrónico dijo que su actual country manager en México, Pedro Huerta, asumirá un nuevo rol en EE.UU.",
-          "published": "2026-12-01T01:05:26+00:00",
-          "source_short": "BB Línea",
-          "source_scope": "México"
+          "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
+          "link": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
+          "summary": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.",
+          "published": "2026-12-03T16:13:18+00:00",
+          "source_short": "CNBC",
+          "source_scope": "Internacional"
         }
       ]
     },
@@ -784,56 +688,164 @@
   ],
   "sin_accion": [
     {
-      "title": "Esta acción elegida por nuestra IA se dispara +456% desde mayo: mira su estrategia",
-      "link": "https://es.investing.com/news/stock-market-news/esta-accion-elegida-por-nuestra-ia-se-dispara-456-desde-mayo-mira-su-estrategia-3960411",
+      "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+      "link": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
+      "summary": "The U.S. budget hole grew deeper in November, putting the deficit at more than half a trillion dollars just two months into the fiscal year.",
+      "published": "2026-12-10T19:51:51+00:00",
+      "source_short": "CNBC",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "La respuesta de Dan Loeb al plan ’Gravar a los ricos’ de Mamdani",
+      "link": "https://es.investing.com/news/stock-market-news/la-respuesta-de-dan-loeb-al-plan-gravar-a-los-ricos-de-mamdani-3961592",
       "summary": "",
-      "published": "2026-12-10T09:30:27+00:00",
+      "published": "2026-12-10T19:49:39+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "¿Por qué las acciones de Metropole Television suben hoy?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-metropole-television-suben-hoy-93CH-3960409",
+      "title": "Nscale estudia vender su principal centro de datos tras retrasar su OPV",
+      "link": "https://es.investing.com/news/stock-market-news/nscale-estudia-vender-su-principal-centro-de-datos-tras-retrasar-su-opv-3961588",
       "summary": "",
-      "published": "2026-12-10T09:28:03+00:00",
+      "published": "2026-12-10T19:45:13+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "+119%, +76%: Estas pequeñas empresas seleccionadas por IA ya están subiendo",
-      "link": "https://es.investing.com/news/stock-market-news/119-76-estas-pequenas-empresas-seleccionadas-por-ia-ya-estan-subiendo-3960353",
+      "title": "De la planificación a los imprevistos: así afronta Valenciana De Mudanzas los retos del sector",
+      "link": "https://es.investing.com/news/stock-market-news/de-la-planificacion-a-los-imprevistos-asi-afronta-valenciana-de-mudanzas-los-retos-del-sector-3961580",
       "summary": "",
-      "published": "2026-12-10T09:13:25+00:00",
+      "published": "2026-12-10T19:44:58+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "¿Por qué cae hoy la acción de Experian?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-experian-93CH-3960312",
+      "title": "Decidir cuando falta información: cómo los sesgos mentales condicionan las decisiones empresariales",
+      "link": "https://es.investing.com/news/stock-market-news/decidir-cuando-falta-informacion-como-los-sesgos-mentales-condicionan-las-decisiones-empresariales-3961581",
       "summary": "",
-      "published": "2026-12-10T09:02:32+00:00",
+      "published": "2026-12-10T19:44:48+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "¿Por qué sube hoy la acción de AT&S Austria Technologie?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-ats-austria-technologie-93CH-3960303",
+      "title": "I used to avoid returning things. These 3 tips helped me get $135 back this fall.",
+      "link": "https://www.marketwatch.com/story/i-used-to-avoid-returning-things-these-3-tips-helped-me-get-135-back-this-fall-3593c578?mod=mw_rss_topstories",
+      "summary": "It might be easier than you think to get your money back on impulse buys.",
+      "published": "2026-12-10T19:40:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "¿Por qué el alza de la Fed hace urgente una herramienta IA para elegir acciones?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-el-alza-de-la-fed-hace-urgente-una-herramienta-ia-para-elegir-acciones-3961569",
       "summary": "",
-      "published": "2026-12-10T08:55:00+00:00",
+      "published": "2026-12-10T19:26:09+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "¿Por qué las acciones de Ubisoft suben un 17% hoy?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-ubisoft-suben-un-17-hoy-93CH-3960295",
+      "title": "Time’s ‘Person of the Year’ Dario Amodei is now the face of AI",
+      "link": "https://www.marketwatch.com/story/times-person-of-the-year-dario-amodei-is-now-the-face-of-ai-8a904b1e?mod=mw_rss_topstories",
+      "summary": "Time chose Amodei ‘for pioneering a new form of intelligence’ and ‘giving voice to the promise and the risks of this new age;’ Editor-in-Chief Sam Jacobs wrote in a letter to readers",
+      "published": "2026-12-10T19:25:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+      "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+      "summary": "Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began.",
+      "published": "2026-12-10T19:21:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "¿Por qué cae el ETF Vanguard S&P 500 hoy?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-el-etf-vanguard-sp-500-hoy-93CH-3961566",
       "summary": "",
-      "published": "2026-12-10T08:46:44+00:00",
+      "published": "2026-12-10T19:20:49+00:00",
       "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Fed rate hikes are flattening the yield curve again. Could a recession warning be next?",
+      "link": "https://www.marketwatch.com/story/fed-rate-hikes-are-flattening-the-yield-curve-again-could-a-recession-warning-be-next-e8532034?mod=mw_rss_topstories",
+      "summary": "Weakening bank stocks may flashing a red light ahead of a potential yield-curve inversion",
+      "published": "2026-12-10T19:03:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
+      "link": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
+      "summary": "Anthropic CEO Dario Amodei had just 1% chance of receiving the honor. New York City Zohran Mamdani had more than 90% odds.",
+      "published": "2026-12-10T18:48:36+00:00",
+      "source_short": "CNBC",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
+      "link": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
+      "summary": "The case against converting disregards an expiring tax break and what tax rates may be in the future",
+      "published": "2026-12-10T18:47:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Could you stomach a bitcoin-funded retirement right now?",
+      "link": "https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories",
+      "summary": "What crypto investors can teach us about whether to “sell or stay” as prices fall off a cliff.",
+      "published": "2026-12-10T18:21:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+      "link": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
+      "summary": "Implan estimates fewer entry-level hires in AI-exposed fields could reduce U.S. GDP by about $11 billion a year.",
+      "published": "2026-12-10T16:51:27+00:00",
+      "source_short": "CNBC",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+      "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+      "summary": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
+      "published": "2026-12-10T16:34:49+00:00",
+      "source_short": "CNBC",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+      "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+      "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
+      "published": "2026-12-10T15:04:52+00:00",
+      "source_short": "CNBC",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
+      "link": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
+      "summary": "U.S. retail sales rose 0.2% in November and 3.4% from a year earlier as holiday shopping began, according to the CNBC/NRF Retail Monitor.",
+      "published": "2026-12-10T12:52:50+00:00",
+      "source_short": "CNBC",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -843,24 +855,6 @@
       "summary": "As of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark.",
       "published": "2026-12-10T07:24:51+00:00",
       "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-      "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-      "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
-      "published": "2026-12-10T02:00:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
-      "link": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
-      "summary": "“I haven’t converted my traditional IRA to a Roth IRA, even though I had savings that could have helped pay the tax.”",
-      "published": "2026-12-10T01:45:00+00:00",
-      "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -883,29 +877,11 @@
       "tickers": []
     },
     {
-      "title": "More dads are using paternity leave to save their families thousands of dollars — but they still have to win the ‘boss lottery’",
-      "link": "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories",
-      "summary": "Fathers are staggering their time off to save money on childcare and maximize bonding time with their children.",
-      "published": "2026-12-09T22:33:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
       "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
       "link": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
       "summary": "DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed raised rates and projected a higher 2027 policy path.",
       "published": "2026-12-09T22:31:06+00:00",
       "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
-      "link": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
-      "summary": "The Federal Reserve sent a clear message to Wall Street and Main Street alike: It’s going to jack up interest rates as much as needed to bring stubborn U.S. inflation under control.",
-      "published": "2026-12-09T22:27:00+00:00",
-      "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -937,42 +913,6 @@
       "tickers": []
     },
     {
-      "title": "Here is what changed in the new Fed statement",
-      "link": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html",
-      "summary": "This is a comparison of Wednesday's Federal Open Market Committee statement with the one issued after the Fed's previous policymaking meeting in October.",
-      "published": "2026-12-09T19:17:00+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
-      "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
-      "summary": "Respondents in the latest CNBC Fed Survey give Fed Chair Kevin Warsh a C+ for his overall monetary policy. But it's getting harder to dispute his independence.",
-      "published": "2026-12-09T17:41:15+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
-      "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
-      "summary": "The Fed is expected to raise rates by 25 basis points to 4%-4.25% as it seeks to tame above-target inflation.",
-      "published": "2026-12-09T03:15:59+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-      "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
-      "summary": "China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS.",
-      "published": "2026-12-09T02:19:47+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
       "title": "Jonathan Heath nunca ha mostrado evidencia del impacto de salario mínimo en inflación: presidente de Conasami",
       "link": "https://www.bloomberglinea.com/latinoamerica/mexico/jonathan-heath-nunca-ha-mostrado-evidencia-del-impacto-de-salario-minimo-en-inflacion-presidente-de-conasami/",
       "summary": "Luis Munguía, presidente de la Comisión Nacional de los Salarios Mínimos, dijo que no se espera que el incremento del salario mínimo para 2027 genere efectos sobre los precios al consumidor.",
@@ -991,30 +931,12 @@
       "tickers": []
     },
     {
-      "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
-      "link": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
-      "summary": "Kalshi and S&P are building indexes tied to the 30 NBA teams, while the CME is also expanding sports futures offerings.",
-      "published": "2026-12-08T16:48:19+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
       "title": "Sheinbaum está abierta a trabajar en una reforma fiscal “integral” para 2028: CCE",
       "link": "https://www.bloomberglinea.com/latinoamerica/mexico/sheinbaum-esta-abierta-a-trabajar-en-una-reforma-fiscal-integral-para-2028-cce/",
       "summary": "La presidenta de México dijo que hay una mesa de trabajo con el sector empresarial sobre lo que será la Ley de Ingresos del 2028.",
       "published": "2026-12-07T21:44:05+00:00",
       "source_short": "BB Línea",
       "source_scope": "México",
-      "tickers": []
-    },
-    {
-      "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-      "link": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
-      "summary": "Raising rates might be the easiest decision the Fed will have to make for a while.",
-      "published": "2026-12-07T20:42:19+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
       "tickers": []
     },
     {
@@ -1092,7 +1014,7 @@
   ],
   "totales": {
     "articulos": 178,
-    "acciones_con_noticias": 31,
-    "sin_accion": 34
+    "acciones_con_noticias": 27,
+    "sin_accion": 36
   }
 }
