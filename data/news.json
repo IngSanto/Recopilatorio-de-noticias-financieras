@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T04:27:01.480726+00:00",
+  "generated_at": "2026-12-10T09:52:01.683396+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -20,7 +20,7 @@
       "lang": "es",
       "site_url": "https://es.investing.com/news/stock-market-news",
       "article_count": 10,
-      "ventana_horas": 3.3,
+      "ventana_horas": 0.7,
       "ok": true
     },
     {
@@ -42,7 +42,7 @@
       "lang": "en",
       "site_url": "https://www.cnbc.com/finance/",
       "article_count": 30,
-      "ventana_horas": 361.8,
+      "ventana_horas": 368.4,
       "ok": true
     },
     {
@@ -64,7 +64,7 @@
       "lang": "en",
       "site_url": "https://www.marketwatch.com/",
       "article_count": 10,
-      "ventana_horas": 3.5,
+      "ventana_horas": 11.0,
       "ok": true
     }
   ],
@@ -126,6 +126,54 @@
       ]
     },
     {
+      "ticker": "AVGO",
+      "name": "Broadcom",
+      "exchange": "NASDAQ",
+      "sector": "Semiconductores",
+      "news": [
+        {
+          "title": "Broadcom’s stock rises as the chip maker expects revenue to double — as analyst says SpaceX is mystery client",
+          "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
+          "summary": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI chip revenue for the latest quarter.",
+          "published": "2026-12-10T09:28:00+00:00",
+          "source_short": "MarketW",
+          "source_scope": "Internacional"
+        },
+        {
+          "title": "¿Por qué sube hoy la acción de Broadcom?",
+          "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-broadcom-93CH-3960356",
+          "summary": "",
+          "published": "2026-12-10T09:18:53+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "ADBE",
+      "name": "Adobe",
+      "exchange": "NASDAQ",
+      "sector": "Tecnología",
+      "news": [
+        {
+          "title": "¿Por qué cae hoy la acción de Adobe?",
+          "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-adobe-93CH-3960355",
+          "summary": "",
+          "published": "2026-12-10T09:18:32+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        },
+        {
+          "title": "Adobe’s stock falls as weak outlook adds to the software sector’s gloom",
+          "link": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
+          "summary": "Software maker’s revenue projections, growth rate are red flags for investors.",
+          "published": "2026-12-10T01:03:00+00:00",
+          "source_short": "MarketW",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
       "ticker": "COIN",
       "name": "Coinbase",
       "exchange": "NASDAQ",
@@ -150,33 +198,33 @@
       ]
     },
     {
-      "ticker": "AVGO",
-      "name": "Broadcom",
-      "exchange": "NASDAQ",
-      "sector": "Semiconductores",
+      "ticker": "DB",
+      "name": "Deutsche Bank",
+      "exchange": "NYSE",
+      "sector": "Banca",
       "news": [
         {
-          "title": "Broadcom’s stock rises as the chip maker expects revenue to double",
-          "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
-          "summary": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI chip revenue for the latest quarter.",
-          "published": "2026-12-10T01:04:00+00:00",
-          "source_short": "MarketW",
+          "title": "Experian cae tras la rebaja de Deutsche Bank a ’mantener’ tras un rally del 20%",
+          "link": "https://es.investing.com/news/stock-market-news/experian-cae-tras-la-rebaja-de-deutsche-bank-a-mantener-tras-un-rally-del-20-3960325",
+          "summary": "",
+          "published": "2026-12-10T09:05:52+00:00",
+          "source_short": "Investing",
           "source_scope": "Internacional"
         }
       ]
     },
     {
-      "ticker": "ADBE",
-      "name": "Adobe",
-      "exchange": "NASDAQ",
-      "sector": "Tecnología",
+      "ticker": "UBS",
+      "name": "UBS",
+      "exchange": "NYSE",
+      "sector": "Banca",
       "news": [
         {
-          "title": "Adobe’s stock falls as weak outlook adds to the software sector’s gloom",
-          "link": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
-          "summary": "Software maker’s revenue projections, growth rate are red flags for investors.",
-          "published": "2026-12-10T01:03:00+00:00",
-          "source_short": "MarketW",
+          "title": "UBS sube bioMérieux a ’compra’ y prevé una recuperación del BPA en 2027",
+          "link": "https://es.investing.com/news/stock-market-news/ubs-sube-biomerieux-a-compra-y-preve-una-recuperacion-del-bpa-en-2027-3960300",
+          "summary": "",
+          "published": "2026-12-10T08:49:52+00:00",
+          "source_short": "Investing",
           "source_scope": "Internacional"
         }
       ]
@@ -736,56 +784,65 @@
   ],
   "sin_accion": [
     {
-      "title": "Las acciones asiáticas suben impulsadas por el sector tecnológico; la atención se centra en la Fed",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-asiaticas-suben-impulsadas-por-el-sector-tecnologico-la-atencion-se-centra-en-la-fed-3960086",
+      "title": "Esta acción elegida por nuestra IA se dispara +456% desde mayo: mira su estrategia",
+      "link": "https://es.investing.com/news/stock-market-news/esta-accion-elegida-por-nuestra-ia-se-dispara-456-desde-mayo-mira-su-estrategia-3960411",
       "summary": "",
-      "published": "2026-12-10T03:51:27+00:00",
+      "published": "2026-12-10T09:30:27+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "¿Por qué las acciones de Suzhou Ribo Life Science se disparan hoy?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-suzhou-ribo-life-science-se-disparan-hoy-93CH-3960078",
+      "title": "¿Por qué las acciones de Metropole Television suben hoy?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-metropole-television-suben-hoy-93CH-3960409",
       "summary": "",
-      "published": "2026-12-10T03:27:35+00:00",
+      "published": "2026-12-10T09:28:03+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "¿Por qué se dispara hoy la acción de Nextdc?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-nextdc-93CH-3960069",
+      "title": "+119%, +76%: Estas pequeñas empresas seleccionadas por IA ya están subiendo",
+      "link": "https://es.investing.com/news/stock-market-news/119-76-estas-pequenas-empresas-seleccionadas-por-ia-ya-estan-subiendo-3960353",
       "summary": "",
-      "published": "2026-12-10T03:09:25+00:00",
+      "published": "2026-12-10T09:13:25+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "¿Por qué sube hoy la acción de Southern Cross Electrical Engineering?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-southern-cross-electrical-engineering-93CH-3960068",
+      "title": "¿Por qué cae hoy la acción de Experian?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-experian-93CH-3960312",
       "summary": "",
-      "published": "2026-12-10T03:09:02+00:00",
+      "published": "2026-12-10T09:02:32+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "¿Por qué cae hoy la acción de Endeavour?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-endeavour-93CH-3960067",
+      "title": "¿Por qué sube hoy la acción de AT&S Austria Technologie?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-ats-austria-technologie-93CH-3960303",
       "summary": "",
-      "published": "2026-12-10T03:08:59+00:00",
+      "published": "2026-12-10T08:55:00+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Nscale pausa temporalmente la construcción de su centro de datos para Anthropic",
-      "link": "https://es.investing.com/news/stock-market-news/nscale-pausa-temporalmente-la-construccion-de-su-centro-de-datos-para-anthropic-3960052",
+      "title": "¿Por qué las acciones de Ubisoft suben un 17% hoy?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-ubisoft-suben-un-17-hoy-93CH-3960295",
       "summary": "",
-      "published": "2026-12-10T02:30:17+00:00",
+      "published": "2026-12-10T08:46:44+00:00",
       "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+      "link": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
+      "summary": "As of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark.",
+      "published": "2026-12-10T07:24:51+00:00",
+      "source_short": "CNBC",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -970,15 +1027,6 @@
       "tickers": []
     },
     {
-      "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-      "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-      "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
-      "published": "2026-12-05T16:58:33+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
       "title": "Salario mínimo en México castiga la experiencia laboral de profesionistas y técnicos",
       "link": "https://www.bloomberglinea.com/latinoamerica/mexico/salario-minimo-en-mexico-castiga-la-experiencia-laboral-de-profesionistas-y-tecnicos/",
       "summary": "El aumento acelerado del salario mínimo ha generado una compactación de tabuladores salariales y reducción de las diferencias entre remuneraciones.",
@@ -1044,7 +1092,7 @@
   ],
   "totales": {
     "articulos": 178,
-    "acciones_con_noticias": 29,
+    "acciones_con_noticias": 31,
     "sin_accion": 34
   }
 }
