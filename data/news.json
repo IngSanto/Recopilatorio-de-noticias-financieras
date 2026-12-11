@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T06:44:59.873431+00:00",
+  "generated_at": "2026-12-11T11:00:26.766924+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -20,7 +20,7 @@
       "lang": "es",
       "site_url": "https://es.investing.com/news/stock-market-news",
       "article_count": 10,
-      "ventana_horas": 0.6,
+      "ventana_horas": 1.2,
       "ok": true
     },
     {
@@ -64,33 +64,89 @@
       "lang": "en",
       "site_url": "https://www.marketwatch.com/",
       "article_count": 10,
-      "ventana_horas": 2.6,
+      "ventana_horas": 12.4,
       "ok": true
     }
   ],
   "tickers": [
+    {
+      "ticker": "AAPL",
+      "name": "Apple",
+      "exchange": "NASDAQ",
+      "sector": "Tecnología",
+      "news": [
+        {
+          "title": "Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
+          "link": "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories",
+          "summary": "Recession risks are still underpriced by the market — and a simple collection of nine stocks that has thrived as the broader stock market has tumbled since its October peak are ripe for faltering, said a team of Wall Street strategists on Friday.",
+          "published": "2026-12-11T09:32:00+00:00",
+          "source_short": "MarketW",
+          "source_scope": "Internacional"
+        },
+        {
+          "title": "Grupo Sanborns se beneficia de ventas de iPhone, e-commerce y festival del mollete",
+          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/grupo-sanborns-se-beneficia-de-ventas-de-iphone-e-commerce-y-festival-del-mollete/",
+          "summary": "La división comercial de Grupo Carso ve espacio para seguir expandiendo el margen EBITDA.",
+          "published": "2026-10-27T21:07:21+00:00",
+          "source_short": "BB Línea",
+          "source_scope": "México"
+        }
+      ]
+    },
+    {
+      "ticker": "BAC",
+      "name": "Bank of America",
+      "exchange": "NYSE",
+      "sector": "Banca",
+      "news": [
+        {
+          "title": "Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
+          "link": "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories",
+          "summary": "Recession risks are still underpriced by the market — and a simple collection of nine stocks that has thrived as the broader stock market has tumbled since its October peak are ripe for faltering, said a team of Wall Street strategists on Friday.",
+          "published": "2026-12-11T09:32:00+00:00",
+          "source_short": "MarketW",
+          "source_scope": "Internacional"
+        },
+        {
+          "title": "Relevo en Banxico: BofA espera defensor del mandato; Barclays prevé sesgo dovish",
+          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/relevo-en-banxico-bofa-espera-defensor-del-mandato-barclays-preve-sesgo-dovish/",
+          "summary": "Las filiales de Bank of America y Barclays en México compartieron sus expectativas ante la próxima salida de Jonathan Heath de la Junta de Gobierno del banco central.",
+          "published": "2026-12-07T13:39:06+00:00",
+          "source_short": "BB Línea",
+          "source_scope": "México"
+        }
+      ]
+    },
+    {
+      "ticker": "COST",
+      "name": "Costco",
+      "exchange": "NASDAQ",
+      "sector": "Retail",
+      "news": [
+        {
+          "title": "Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
+          "link": "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories",
+          "summary": "Recession risks are still underpriced by the market — and a simple collection of nine stocks that has thrived as the broader stock market has tumbled since its October peak are ripe for faltering, said a team of Wall Street strategists on Friday.",
+          "published": "2026-12-11T09:32:00+00:00",
+          "source_short": "MarketW",
+          "source_scope": "Internacional"
+        },
+        {
+          "title": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
+          "link": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
+          "summary": "Costco said it had received $489 million so far in refunds from Trump’s emergency-powers tariffs, or 90% of the refunds expected.",
+          "published": "2026-12-10T23:32:00+00:00",
+          "source_short": "MarketW",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
     {
       "ticker": "NVDA",
       "name": "Nvidia",
       "exchange": "NASDAQ",
       "sector": "Semiconductores",
       "news": [
-        {
-          "title": "La bolsa hoy: IBEX 35, Euro Dólar, IA, Nvidia y Fed",
-          "link": "https://es.investing.com/news/stock-market-news/la-bolsa-hoy-ibex-35-euro-dolar-ia-nvidia-y-fed-3961971",
-          "summary": "",
-          "published": "2026-12-11T06:07:36+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        },
-        {
-          "title": "Las acciones de Nvidia prueban mínimos tras temores sobre la IA",
-          "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-nvidia-prueban-minimos-tras-temores-sobre-la-ia-3961961",
-          "summary": "",
-          "published": "2026-12-11T05:51:36+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        },
         {
           "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return",
           "link": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories",
@@ -137,38 +193,6 @@
           "summary": "ETF Action founding partner Mike Akins and GraniteShares CEO Will Rhind react to Nvidia's sharp losses and latest comeback.",
           "published": "2026-11-26T16:00:01+00:00",
           "source_short": "CNBC",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "TSM",
-      "name": "TSMC",
-      "exchange": "NYSE",
-      "sector": "Semiconductores",
-      "news": [
-        {
-          "title": "¿Por qué cae hoy la acción de Taiwan Semiconductor Manufacturing?",
-          "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-taiwan-semiconductor-manufacturing-93CH-3961967",
-          "summary": "",
-          "published": "2026-12-11T06:01:45+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "COST",
-      "name": "Costco",
-      "exchange": "NASDAQ",
-      "sector": "Retail",
-      "news": [
-        {
-          "title": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
-          "link": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
-          "summary": "Costco said it had received $489 million so far in refunds from Trump’s emergency-powers tariffs, or 90% of the refunds expected.",
-          "published": "2026-12-10T23:32:00+00:00",
-          "source_short": "MarketW",
           "source_scope": "Internacional"
         }
       ]
@@ -226,22 +250,6 @@
           "published": "2026-12-09T14:35:28+00:00",
           "source_short": "CNBC",
           "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "BAC",
-      "name": "Bank of America",
-      "exchange": "NYSE",
-      "sector": "Banca",
-      "news": [
-        {
-          "title": "Relevo en Banxico: BofA espera defensor del mandato; Barclays prevé sesgo dovish",
-          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/relevo-en-banxico-bofa-espera-defensor-del-mandato-barclays-preve-sesgo-dovish/",
-          "summary": "Las filiales de Bank of America y Barclays en México compartieron sus expectativas ante la próxima salida de Jonathan Heath de la Junta de Gobierno del banco central.",
-          "published": "2026-12-07T13:39:06+00:00",
-          "source_short": "BB Línea",
-          "source_scope": "México"
         }
       ]
     },
@@ -614,22 +622,6 @@
       ]
     },
     {
-      "ticker": "AAPL",
-      "name": "Apple",
-      "exchange": "NASDAQ",
-      "sector": "Tecnología",
-      "news": [
-        {
-          "title": "Grupo Sanborns se beneficia de ventas de iPhone, e-commerce y festival del mollete",
-          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/grupo-sanborns-se-beneficia-de-ventas-de-iphone-e-commerce-y-festival-del-mollete/",
-          "summary": "La división comercial de Grupo Carso ve espacio para seguir expandiendo el margen EBITDA.",
-          "published": "2026-10-27T21:07:21+00:00",
-          "source_short": "BB Línea",
-          "source_scope": "México"
-        }
-      ]
-    },
-    {
       "ticker": "AMXB.MX",
       "name": "América Móvil",
       "exchange": "BMV",
@@ -728,56 +720,83 @@
   ],
   "sin_accion": [
     {
-      "title": "Director ejecutivo de Anthropic alerta sobre riesgos de la IA y critica a líderes tecnológicos",
-      "link": "https://es.investing.com/news/stock-market-news/director-ejecutivo-de-anthropic-alerta-sobre-riesgos-de-la-ia-y-critica-a-lideres-tecnologicos-3961980",
+      "title": "Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans",
+      "link": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
+      "summary": "Principal Financial has disclosed a security incident that is disrupting access for a 401(k) holders at a growing list of companies.",
+      "published": "2026-12-11T10:47:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Consigue un 55% de descuento en InvestingPro antes de que acabe nuestra oferta extendida del Cyber Monday",
+      "link": "https://es.investing.com/news/stock-market-news/consigue-un-55-de-descuento-en-investingpro-antes-de-que-acabe-nuestra-oferta-extendida-del-cyber-monday-3962293",
       "summary": "",
-      "published": "2026-12-11T06:26:26+00:00",
+      "published": "2026-12-11T10:44:30+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Citi señala sus mejores opciones en medtech de EE.UU. ante mejora del sector",
-      "link": "https://es.investing.com/news/stock-market-news/citi-senala-sus-mejores-opciones-en-medtech-de-eeuu-ante-mejora-del-sector-3961972",
+      "title": "¿Puede el mercado bursátil de EE.UU. resistir dos subidas más de la Fed?",
+      "link": "https://es.investing.com/news/stock-market-news/puede-el-mercado-bursatil-de-eeuu-resistir-dos-subidas-mas-de-la-fed-3962281",
       "summary": "",
-      "published": "2026-12-11T06:06:47+00:00",
+      "published": "2026-12-11T10:42:15+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "¿Por qué cae hoy la acción de Atturra?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-atturra-93CH-3961965",
+      "title": "¿Por qué las acciones de Magnum Ice Cream se disparan hoy?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-magnum-ice-cream-se-disparan-hoy-93CH-3962260",
       "summary": "",
-      "published": "2026-12-11T06:01:20+00:00",
+      "published": "2026-12-11T10:40:43+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "¿Por qué sube hoy la acción de Sattrix Information Security?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-sattrix-information-security-93CH-3961964",
+      "title": "La oferta extendida del Cyber Monday termina hoy: 55% de descuento en InvestingPro",
+      "link": "https://es.investing.com/news/stock-market-news/la-oferta-extendida-del-cyber-monday-termina-hoy-55-de-descuento-en-investingpro-3962273",
       "summary": "",
-      "published": "2026-12-11T06:00:29+00:00",
+      "published": "2026-12-11T10:31:14+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Albemarle estudia la venta de sus refinerías de litio en China",
-      "link": "https://es.investing.com/news/stock-market-news/albemarle-estudia-la-venta-de-sus-refinerias-de-litio-en-china-3961966",
+      "title": "Las acciones de Sunrise caen tras la rebaja de Citi",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-sunrise-caen-tras-la-rebaja-de-citi-93CH-3962237",
       "summary": "",
-      "published": "2026-12-11T06:00:20+00:00",
+      "published": "2026-12-11T10:24:23+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "¿Por qué caen hoy las acciones de Centuria Capital?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-centuria-capital-93CH-3961962",
+      "title": "ÚLTIMAS 24 HORAS: No pierdas el 55% de descuento en InvestingPro",
+      "link": "https://es.investing.com/news/stock-market-news/ultimas-24-horas-no-pierdas-el-55-de-descuento-en-investingpro-3962234",
       "summary": "",
-      "published": "2026-12-11T05:59:58+00:00",
+      "published": "2026-12-11T10:05:45+00:00",
       "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Chris Pratt and Katherine Schwarzenegger sell Pacific Palisades mansion for $17 million",
+      "link": "https://www.marketwatch.com/story/chris-pratt-and-katherine-schwarzenegger-sell-pacific-palisades-mansion-for-17-million-920d8825?mod=mw_rss_topstories",
+      "summary": "“Jurassic World” star Chris Pratt and his wife, Katherine Schwarzenegger have sold their sprawling California megamansion for $17 million—nearly $3 million under their initial asking price.",
+      "published": "2026-12-11T10:02:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+      "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+      "summary": "“My wife loves it and calls it her happy place.”",
+      "published": "2026-12-11T10:00:00+00:00",
+      "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -822,33 +841,6 @@
       "link": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
       "summary": "Many 401(k) already offer hedge funds, gold and crypto. Few take the option to buy them — usually for good reason.",
       "published": "2026-12-10T22:26:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-      "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-      "summary": "“He was with a man in a black suit, asking her to sign a document.”",
-      "published": "2026-12-10T22:15:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "These investors didn’t blink when their retirement accounts fell 30%",
-      "link": "https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories",
-      "summary": "Lessons about whether to “sell or stay” as prices fall off a cliff.",
-      "published": "2026-12-10T22:13:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-      "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-      "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
-      "published": "2026-12-10T22:01:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
@@ -1054,7 +1046,7 @@
   ],
   "totales": {
     "articulos": 178,
-    "acciones_con_noticias": 28,
+    "acciones_con_noticias": 27,
     "sin_accion": 36
   }
 }
