@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T11:19:33.509628+00:00",
+  "generated_at": "2026-12-12T19:59:19.119469+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -42,7 +42,7 @@
       "lang": "en",
       "site_url": "https://www.cnbc.com/finance/",
       "article_count": 30,
-      "ventana_horas": 386.7,
+      "ventana_horas": 396.4,
       "ok": true
     },
     {
@@ -64,119 +64,23 @@
       "lang": "en",
       "site_url": "https://www.marketwatch.com/",
       "article_count": 10,
-      "ventana_horas": 4.8,
+      "ventana_horas": 3.2,
       "ok": true
     }
   ],
   "tickers": [
     {
-      "ticker": "NFLX",
-      "name": "Netflix",
-      "exchange": "NASDAQ",
-      "sector": "Medios",
+      "ticker": "UBS",
+      "name": "UBS",
+      "exchange": "NYSE",
+      "sector": "Banca",
       "news": [
         {
-          "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
-          "link": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
-          "summary": "Netflix is paying at least $3.5 billion for U.S. broadcast rights for upcoming men’s World Cup tournaments, according to reports. Some analysts wonder if that’s too much.",
-          "published": "2026-12-12T01:02:00+00:00",
-          "source_short": "MarketW",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "NVDA",
-      "name": "Nvidia",
-      "exchange": "NASDAQ",
-      "sector": "Semiconductores",
-      "news": [
-        {
-          "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
-          "link": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
-          "summary": "The chip maker is aiming to crack down on chip diversion, and one analyst expects a “modest” hit for fiscal year 2028.",
-          "published": "2026-12-11T22:27:00+00:00",
-          "source_short": "MarketW",
-          "source_scope": "Internacional"
-        },
-        {
-          "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-          "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-          "summary": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
-          "published": "2026-12-04T22:49:18+00:00",
-          "source_short": "CNBC",
-          "source_scope": "Internacional"
-        },
-        {
-          "title": "Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals",
-          "link": "https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html",
-          "summary": "The extreme market gyrations and the drama surrounding Nvidia this past week have highlighted the dilemma facing Federal Reserve Chairman Kevin Warsh.",
-          "published": "2026-11-27T13:29:43+00:00",
-          "source_short": "CNBC",
-          "source_scope": "Internacional"
-        },
-        {
-          "title": "Buyer beware? Nvidia's volatile swings expose risks of single-stock ETFs",
-          "link": "https://www.cnbc.com/2026/11/26/nvidias-volatile-swings-expose-risks-of-single-stock-etfs.html",
-          "summary": "ETF Action founding partner Mike Akins and GraniteShares CEO Will Rhind react to Nvidia's sharp losses and latest comeback.",
-          "published": "2026-11-26T16:00:01+00:00",
-          "source_short": "CNBC",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "COIN",
-      "name": "Coinbase",
-      "exchange": "NASDAQ",
-      "sector": "Cripto",
-      "news": [
-        {
-          "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
-          "link": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
-          "summary": "Stocks bucking the week’s downward trend included Meta Platforms, Broadcom and Coinbase.",
-          "published": "2026-12-11T22:33:00+00:00",
-          "source_short": "MarketW",
-          "source_scope": "Internacional"
-        },
-        {
-          "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
-          "link": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
-          "summary": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.",
-          "published": "2026-12-03T16:13:18+00:00",
-          "source_short": "CNBC",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "META",
-      "name": "Meta Platforms",
-      "exchange": "NASDAQ",
-      "sector": "Tecnología",
-      "news": [
-        {
-          "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
-          "link": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
-          "summary": "Stocks bucking the week’s downward trend included Meta Platforms, Broadcom and Coinbase.",
-          "published": "2026-12-11T22:33:00+00:00",
-          "source_short": "MarketW",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "AVGO",
-      "name": "Broadcom",
-      "exchange": "NASDAQ",
-      "sector": "Semiconductores",
-      "news": [
-        {
-          "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
-          "link": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
-          "summary": "Stocks bucking the week’s downward trend included Meta Platforms, Broadcom and Coinbase.",
-          "published": "2026-12-11T22:33:00+00:00",
-          "source_short": "MarketW",
+          "title": "Milstein Properties cede dos torres de lujo en Manhattan a filial de UBS",
+          "link": "https://es.investing.com/news/stock-market-news/milstein-properties-cede-dos-torres-de-lujo-en-manhattan-a-filial-de-ubs-3963381",
+          "summary": "",
+          "published": "2026-12-12T15:08:26+00:00",
+          "source_short": "Investing",
           "source_scope": "Internacional"
         }
       ]
@@ -414,6 +318,30 @@
       ]
     },
     {
+      "ticker": "NVDA",
+      "name": "Nvidia",
+      "exchange": "NASDAQ",
+      "sector": "Semiconductores",
+      "news": [
+        {
+          "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+          "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+          "summary": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
+          "published": "2026-12-04T22:49:18+00:00",
+          "source_short": "CNBC",
+          "source_scope": "Internacional"
+        },
+        {
+          "title": "Buyer beware? Nvidia's volatile swings expose risks of single-stock ETFs",
+          "link": "https://www.cnbc.com/2026/11/26/nvidias-volatile-swings-expose-risks-of-single-stock-etfs.html",
+          "summary": "ETF Action founding partner Mike Akins and GraniteShares CEO Will Rhind react to Nvidia's sharp losses and latest comeback.",
+          "published": "2026-11-26T16:00:01+00:00",
+          "source_short": "CNBC",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
       "ticker": "AEROMEX.MX",
       "name": "Aeroméxico",
       "exchange": "BMV",
@@ -474,6 +402,22 @@
           "published": "2026-12-07T13:39:06+00:00",
           "source_short": "BB Línea",
           "source_scope": "México"
+        }
+      ]
+    },
+    {
+      "ticker": "COIN",
+      "name": "Coinbase",
+      "exchange": "NASDAQ",
+      "sector": "Cripto",
+      "news": [
+        {
+          "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
+          "link": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
+          "summary": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.",
+          "published": "2026-12-03T16:13:18+00:00",
+          "source_short": "CNBC",
+          "source_scope": "Internacional"
         }
       ]
     },
@@ -720,6 +664,114 @@
   ],
   "sin_accion": [
     {
+      "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+      "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+      "summary": "Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began.",
+      "published": "2026-12-12T19:50:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
+      "link": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
+      "summary": "The case against converting disregards an expiring tax break and what tax rates may be in the future",
+      "published": "2026-12-12T19:16:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "These investors didn’t blink when their retirement accounts fell 30%",
+      "link": "https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories",
+      "summary": "Lessons about whether to “sell or stay” as prices fall off a cliff.",
+      "published": "2026-12-12T18:41:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Medicaid work-rule ‘grace period’ allows millions to keep health insurance for now",
+      "link": "https://www.marketwatch.com/story/medicaid-work-rule-grace-period-allows-millions-to-keep-health-insurance-for-now-bb24b5e4?mod=mw_rss_topstories",
+      "summary": "At least 29 states and the District of Columbia will delay work requirements for Medicaid coverage, getting more time to sort through administrative burdens and educate the public about the new rules.",
+      "published": "2026-12-12T18:28:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "VENTA EXTENDIDA CYBER MONDAY: 55% de descuento en InvestingPro",
+      "link": "https://es.investing.com/news/stock-market-news/venta-extendida-cyber-monday-55-de-descuento-en-investingpro-3963392",
+      "summary": "",
+      "published": "2026-12-12T18:21:07+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+      "link": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+      "summary": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
+      "published": "2026-12-12T18:00:01+00:00",
+      "source_short": "CNBC",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "I inherited my dad’s Roth IRA five years ago. When did the clock start for me to empty it?",
+      "link": "https://www.marketwatch.com/story/i-inherited-my-dads-roth-ira-five-years-ago-when-did-the-clock-start-for-me-to-empty-it-9147411a?mod=mw_rss_topstories",
+      "summary": "There are a few things to watch for when you are the beneficiary of a Roth.",
+      "published": "2026-12-12T17:57:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+      "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+      "summary": "“My wife loves it and calls it her happy place.”",
+      "published": "2026-12-12T17:45:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+      "link": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
+      "summary": "High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's Jerome Schneider.",
+      "published": "2026-12-12T16:00:01+00:00",
+      "source_short": "CNBC",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Aerolíneas europeas sacudidas por una oleada de ciberataques y filtraciones de datos",
+      "link": "https://es.investing.com/news/stock-market-news/aerolineas-europeas-sacudidas-por-una-oleada-de-ciberataques-y-filtraciones-de-datos-3963372",
+      "summary": "",
+      "published": "2026-12-12T14:08:19+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "China convoca a GM y otros fabricantes de autos de EE.UU. por ley de vehículos conectados",
+      "link": "https://es.investing.com/news/stock-market-news/china-convoca-a-gm-y-otros-fabricantes-de-autos-de-eeuu-por-ley-de-vehiculos-conectados-3963353",
+      "summary": "",
+      "published": "2026-12-12T12:30:00+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "El primer gran inversor de Anthropic pide detener el entrenamiento de nuevos modelos de IA",
+      "link": "https://es.investing.com/news/stock-market-news/el-primer-gran-inversor-de-anthropic-pide-detener-el-entrenamiento-de-nuevos-modelos-de-ia-3963346",
+      "summary": "",
+      "published": "2026-12-12T11:53:22+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
       "title": "Las acciones europeas podrían quedarse atrás frente a EE.UU. en 2027",
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-europeas-podrian-rezagarse-frente-a-eeuu-en-2027-3963339",
       "summary": "",
@@ -734,96 +786,6 @@
       "summary": "",
       "published": "2026-12-12T10:24:11+00:00",
       "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "¿Pueden las acciones de la eurozona recuperar su ventaja frente a Reino Unido y Suiza?",
-      "link": "https://es.investing.com/news/stock-market-news/pueden-las-acciones-de-la-eurozona-recuperar-su-ventaja-frente-a-reino-unido-y-suiza-3963296",
-      "summary": "",
-      "published": "2026-12-12T04:57:41+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Presunto ciberataque interrumpe seguros de salud en nueve estados de EE.UU.",
-      "link": "https://es.investing.com/news/stock-market-news/presunto-ciberataque-interrumpe-seguros-de-salud-en-nueve-estados-de-eeuu-3963276",
-      "summary": "",
-      "published": "2026-12-12T03:44:00+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Acciones a seguir esta semana: 14–18 de diciembre de 2026",
-      "link": "https://es.investing.com/news/stock-market-news/acciones-a-seguir-esta-semana-1418-de-diciembre-de-2026-3963272",
-      "summary": "",
-      "published": "2026-12-12T03:04:15+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-      "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-      "summary": "“He was with a man in a black suit, asking her to sign a document.”",
-      "published": "2026-12-12T02:30:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-      "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-      "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
-      "published": "2026-12-12T02:01:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
-      "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
-      "summary": "“My wife loves it and calls it her happy place.”",
-      "published": "2026-12-12T01:31:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "MXN, ARS, COP, CLP: Bolsas y divisas de América Latina al cierre, 11 de diciembre",
-      "link": "https://es.investing.com/news/stock-market-news/mxn-ars-cop-clp-bolsas-y-divisas-de-america-latina-al-cierre-11-de-diciembre-3963198",
-      "summary": "",
-      "published": "2026-12-12T00:24:09+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
-      "link": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
-      "summary": "A cybersecurity incident at one of the biggest retirement-plan providers in the U.S. has left customers locked out of their 401(k) accounts for a ninth day as of Friday, disrupting access at American Express and other companies.",
-      "published": "2026-12-11T22:23:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
-      "link": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories",
-      "summary": "While some S&P 500 stocks saw increased volumes during the new ‘overnight’ session, most of the investors who traded were based in Asia.",
-      "published": "2026-12-11T22:08:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
-      "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-      "summary": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
-      "published": "2026-12-11T22:00:00+00:00",
-      "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -922,24 +884,6 @@
       "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
       "summary": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
       "published": "2026-12-09T22:59:12+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
-      "link": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
-      "summary": "DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed raised rates and projected a higher 2027 policy path.",
-      "published": "2026-12-09T22:31:06+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-      "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
-      "summary": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase",
-      "published": "2026-12-09T22:10:57+00:00",
       "source_short": "CNBC",
       "source_scope": "Internacional",
       "tickers": []
@@ -1046,7 +990,7 @@
   ],
   "totales": {
     "articulos": 178,
-    "acciones_con_noticias": 29,
+    "acciones_con_noticias": 27,
     "sin_accion": 36
   }
 }
