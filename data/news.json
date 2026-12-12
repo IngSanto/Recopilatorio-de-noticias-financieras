@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T06:41:51.522764+00:00",
+  "generated_at": "2026-12-12T11:19:33.509628+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -20,7 +20,7 @@
       "lang": "es",
       "site_url": "https://es.investing.com/news/stock-market-news",
       "article_count": 10,
-      "ventana_horas": 9.6,
+      "ventana_horas": 15.3,
       "ok": true
     },
     {
@@ -69,6 +69,22 @@
     }
   ],
   "tickers": [
+    {
+      "ticker": "NFLX",
+      "name": "Netflix",
+      "exchange": "NASDAQ",
+      "sector": "Medios",
+      "news": [
+        {
+          "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
+          "link": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
+          "summary": "Netflix is paying at least $3.5 billion for U.S. broadcast rights for upcoming men’s World Cup tournaments, according to reports. Some analysts wonder if that’s too much.",
+          "published": "2026-12-12T01:02:00+00:00",
+          "source_short": "MarketW",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
     {
       "ticker": "NVDA",
       "name": "Nvidia",
@@ -129,22 +145,6 @@
           "summary": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.",
           "published": "2026-12-03T16:13:18+00:00",
           "source_short": "CNBC",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "NFLX",
-      "name": "Netflix",
-      "exchange": "NASDAQ",
-      "sector": "Medios",
-      "news": [
-        {
-          "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
-          "link": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
-          "summary": "Netflix is paying at least $3.5 billion for U.S. broadcast rights for upcoming men’s World Cup tournaments, according to reports. Some analysts wonder if that’s too much.",
-          "published": "2026-12-12T01:02:00+00:00",
-          "source_short": "MarketW",
           "source_scope": "Internacional"
         }
       ]
@@ -720,6 +720,24 @@
   ],
   "sin_accion": [
     {
+      "title": "Las acciones europeas podrían quedarse atrás frente a EE.UU. en 2027",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-europeas-podrian-rezagarse-frente-a-eeuu-en-2027-3963339",
+      "summary": "",
+      "published": "2026-12-12T11:04:03+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Alice Huang siguió involucrada en Megaspeed tras su salida, según Reuters",
+      "link": "https://es.investing.com/news/stock-market-news/alice-huang-siguio-involucrada-en-megaspeed-tras-su-salida-segun-reuters-3963333",
+      "summary": "",
+      "published": "2026-12-12T10:24:11+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
       "title": "¿Pueden las acciones de la eurozona recuperar su ventaja frente a Reino Unido y Suiza?",
       "link": "https://es.investing.com/news/stock-market-news/pueden-las-acciones-de-la-eurozona-recuperar-su-ventaja-frente-a-reino-unido-y-suiza-3963296",
       "summary": "",
@@ -778,24 +796,6 @@
       "link": "https://es.investing.com/news/stock-market-news/mxn-ars-cop-clp-bolsas-y-divisas-de-america-latina-al-cierre-11-de-diciembre-3963198",
       "summary": "",
       "published": "2026-12-12T00:24:09+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Keo Energy busca salir a bolsa en el Nasdaq para financiar la recuperación petrolera en Venezuela",
-      "link": "https://es.investing.com/news/stock-market-news/keo-energy-busca-salir-a-bolsa-en-el-nasdaq-para-financiar-la-recuperacion-petrolera-en-venezuela-93CH-3963169",
-      "summary": "",
-      "published": "2026-12-11T22:26:26+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Hoyne Bancorp sube un 2,1% tras aprobar recompra de acciones por 15 millones de dólares",
-      "link": "https://es.investing.com/news/stock-market-news/hoyne-bancorp-sube-un-21-tras-aprobar-recompra-de-acciones-por-15-millones-de-dolares-3963166",
-      "summary": "",
-      "published": "2026-12-11T22:24:30+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
