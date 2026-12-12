@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T21:17:29.158157+00:00",
+  "generated_at": "2026-12-12T06:41:51.522764+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -9,7 +9,7 @@
       "lang": "es",
       "site_url": "https://www.bloomberglinea.com/latinoamerica/mexico/",
       "article_count": 100,
-      "ventana_horas": 8960.9,
+      "ventana_horas": 9273.2,
       "ok": true
     },
     {
@@ -20,7 +20,7 @@
       "lang": "es",
       "site_url": "https://es.investing.com/news/stock-market-news",
       "article_count": 10,
-      "ventana_horas": 1.0,
+      "ventana_horas": 9.6,
       "ok": true
     },
     {
@@ -64,7 +64,7 @@
       "lang": "en",
       "site_url": "https://www.marketwatch.com/",
       "article_count": 10,
-      "ventana_horas": 3.0,
+      "ventana_horas": 4.8,
       "ok": true
     }
   ],
@@ -76,10 +76,10 @@
       "sector": "Semiconductores",
       "news": [
         {
-          "title": "Nvidia’s Jensen Huang frustrates Congress again. Is there a way Washington can oust him?",
-          "link": "https://www.marketwatch.com/story/nvidias-jensen-huang-frustrates-congress-again-is-there-a-way-washington-can-oust-him-b0961b00?mod=mw_rss_topstories",
-          "summary": "Commerce Secretary Howard Lutnick also faces pressure and is due to appear on Capitol Hill next week.",
-          "published": "2026-12-11T20:31:00+00:00",
+          "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
+          "link": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
+          "summary": "The chip maker is aiming to crack down on chip diversion, and one analyst expects a “modest” hit for fiscal year 2028.",
+          "published": "2026-12-11T22:27:00+00:00",
           "source_short": "MarketW",
           "source_scope": "Internacional"
         },
@@ -110,25 +110,73 @@
       ]
     },
     {
-      "ticker": "GS",
-      "name": "Goldman Sachs",
-      "exchange": "NYSE",
-      "sector": "Banca",
+      "ticker": "COIN",
+      "name": "Coinbase",
+      "exchange": "NASDAQ",
+      "sector": "Cripto",
       "news": [
         {
-          "title": "Las mejores selecciones del sector de herramientas de Goldman Sachs para 2027",
-          "link": "https://es.investing.com/news/stock-market-news/las-mejores-selecciones-del-sector-de-herramientas-de-goldman-sachs-para-2027-3963068",
-          "summary": "",
-          "published": "2026-12-11T19:13:24+00:00",
-          "source_short": "Investing",
+          "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
+          "link": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
+          "summary": "Stocks bucking the week’s downward trend included Meta Platforms, Broadcom and Coinbase.",
+          "published": "2026-12-11T22:33:00+00:00",
+          "source_short": "MarketW",
           "source_scope": "Internacional"
         },
         {
-          "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-          "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
-          "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
-          "published": "2026-12-09T14:35:28+00:00",
+          "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
+          "link": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
+          "summary": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.",
+          "published": "2026-12-03T16:13:18+00:00",
           "source_short": "CNBC",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "NFLX",
+      "name": "Netflix",
+      "exchange": "NASDAQ",
+      "sector": "Medios",
+      "news": [
+        {
+          "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
+          "link": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
+          "summary": "Netflix is paying at least $3.5 billion for U.S. broadcast rights for upcoming men’s World Cup tournaments, according to reports. Some analysts wonder if that’s too much.",
+          "published": "2026-12-12T01:02:00+00:00",
+          "source_short": "MarketW",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "META",
+      "name": "Meta Platforms",
+      "exchange": "NASDAQ",
+      "sector": "Tecnología",
+      "news": [
+        {
+          "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
+          "link": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
+          "summary": "Stocks bucking the week’s downward trend included Meta Platforms, Broadcom and Coinbase.",
+          "published": "2026-12-11T22:33:00+00:00",
+          "source_short": "MarketW",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom",
+      "exchange": "NASDAQ",
+      "sector": "Semiconductores",
+      "news": [
+        {
+          "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
+          "link": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
+          "summary": "Stocks bucking the week’s downward trend included Meta Platforms, Broadcom and Coinbase.",
+          "published": "2026-12-11T22:33:00+00:00",
+          "source_short": "MarketW",
           "source_scope": "Internacional"
         }
       ]
@@ -162,6 +210,22 @@
       "name": "IBM",
       "exchange": "NYSE",
       "sector": "Tecnología",
+      "news": [
+        {
+          "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+          "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+          "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
+          "published": "2026-12-09T14:35:28+00:00",
+          "source_short": "CNBC",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "GS",
+      "name": "Goldman Sachs",
+      "exchange": "NYSE",
+      "sector": "Banca",
       "news": [
         {
           "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
@@ -414,22 +478,6 @@
       ]
     },
     {
-      "ticker": "COIN",
-      "name": "Coinbase",
-      "exchange": "NASDAQ",
-      "sector": "Cripto",
-      "news": [
-        {
-          "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
-          "link": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
-          "summary": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.",
-          "published": "2026-12-03T16:13:18+00:00",
-          "source_short": "CNBC",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
       "ticker": "AMZN",
       "name": "Amazon",
       "exchange": "NASDAQ",
@@ -672,28 +720,46 @@
   ],
   "sin_accion": [
     {
+      "title": "¿Pueden las acciones de la eurozona recuperar su ventaja frente a Reino Unido y Suiza?",
+      "link": "https://es.investing.com/news/stock-market-news/pueden-las-acciones-de-la-eurozona-recuperar-su-ventaja-frente-a-reino-unido-y-suiza-3963296",
+      "summary": "",
+      "published": "2026-12-12T04:57:41+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Presunto ciberataque interrumpe seguros de salud en nueve estados de EE.UU.",
+      "link": "https://es.investing.com/news/stock-market-news/presunto-ciberataque-interrumpe-seguros-de-salud-en-nueve-estados-de-eeuu-3963276",
+      "summary": "",
+      "published": "2026-12-12T03:44:00+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Acciones a seguir esta semana: 14–18 de diciembre de 2026",
+      "link": "https://es.investing.com/news/stock-market-news/acciones-a-seguir-esta-semana-1418-de-diciembre-de-2026-3963272",
+      "summary": "",
+      "published": "2026-12-12T03:04:15+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
       "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
       "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
       "summary": "“He was with a man in a black suit, asking her to sign a document.”",
-      "published": "2026-12-11T21:00:00+00:00",
+      "published": "2026-12-12T02:30:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year",
-      "link": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
-      "summary": "Budget battles are on deck next year as Democrats take over Congress and prepare to spar with President Donald Trump.",
-      "published": "2026-12-11T20:59:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Is the money in my 401(k) safe? What to know as Principal Financial locks people out of their retirement accounts.",
-      "link": "https://www.marketwatch.com/story/is-the-money-in-my-401-k-safe-what-to-know-as-principal-financial-locks-people-out-of-their-retirement-accounts-2af5770d?mod=mw_rss_topstories",
-      "summary": "Here are five questions you may be asking about this 401(k) disruption and what financial planners say to do.",
-      "published": "2026-12-11T20:56:00+00:00",
+      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+      "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+      "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
+      "published": "2026-12-12T02:01:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
@@ -702,7 +768,43 @@
       "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
       "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
       "summary": "“My wife loves it and calls it her happy place.”",
-      "published": "2026-12-11T20:45:00+00:00",
+      "published": "2026-12-12T01:31:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "MXN, ARS, COP, CLP: Bolsas y divisas de América Latina al cierre, 11 de diciembre",
+      "link": "https://es.investing.com/news/stock-market-news/mxn-ars-cop-clp-bolsas-y-divisas-de-america-latina-al-cierre-11-de-diciembre-3963198",
+      "summary": "",
+      "published": "2026-12-12T00:24:09+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Keo Energy busca salir a bolsa en el Nasdaq para financiar la recuperación petrolera en Venezuela",
+      "link": "https://es.investing.com/news/stock-market-news/keo-energy-busca-salir-a-bolsa-en-el-nasdaq-para-financiar-la-recuperacion-petrolera-en-venezuela-93CH-3963169",
+      "summary": "",
+      "published": "2026-12-11T22:26:26+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Hoyne Bancorp sube un 2,1% tras aprobar recompra de acciones por 15 millones de dólares",
+      "link": "https://es.investing.com/news/stock-market-news/hoyne-bancorp-sube-un-21-tras-aprobar-recompra-de-acciones-por-15-millones-de-dolares-3963166",
+      "summary": "",
+      "published": "2026-12-11T22:24:30+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
+      "link": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
+      "summary": "A cybersecurity incident at one of the biggest retirement-plan providers in the U.S. has left customers locked out of their 401(k) accounts for a ninth day as of Friday, disrupting access at American Express and other companies.",
+      "published": "2026-12-11T22:23:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
@@ -711,7 +813,16 @@
       "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
       "link": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories",
       "summary": "While some S&P 500 stocks saw increased volumes during the new ‘overnight’ session, most of the investors who traded were based in Asia.",
-      "published": "2026-12-11T20:43:00+00:00",
+      "published": "2026-12-11T22:08:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
+      "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+      "summary": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
+      "published": "2026-12-11T22:00:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
@@ -731,69 +842,6 @@
       "summary": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
       "published": "2026-12-11T19:52:02+00:00",
       "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Los semiconductores podrían repuntar si el riesgo de guerra entre EE.UU. e Irán se desvanece",
-      "link": "https://es.investing.com/news/stock-market-news/los-semiconductores-podrian-repuntar-si-el-riesgo-de-guerra-entre-eeuu-e-iran-se-desvanece-3963085",
-      "summary": "",
-      "published": "2026-12-11T19:46:48+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "URS Spain, más de 30 años de certificación internacional con presencia en más de 60 países",
-      "link": "https://es.investing.com/news/stock-market-news/urs-spain-mas-de-30-anos-de-certificacion-internacional-con-presencia-en-mas-de-60-paises-3963073",
-      "summary": "",
-      "published": "2026-12-11T19:19:26+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Creamos IA refuerza su formación en inteligencia artificial bonificable por FUNDAE para empresas",
-      "link": "https://es.investing.com/news/stock-market-news/creamos-ia-refuerza-su-formacion-en-inteligencia-artificial-bonificable-por-fundae-para-empresas-3963072",
-      "summary": "",
-      "published": "2026-12-11T19:19:23+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Crock & Cock suma una marca de croquetas a su restaurante vegano y no vegano de Bilbao",
-      "link": "https://es.investing.com/news/stock-market-news/crock--cock-suma-una-marca-de-croquetas-a-su-restaurante-vegano-y-no-vegano-de-bilbao-3963071",
-      "summary": "",
-      "published": "2026-12-11T19:19:14+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Las acciones de la semana según Investing.com",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-la-semana-segun-investingcom-3963066",
-      "summary": "",
-      "published": "2026-12-11T19:11:20+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "OpenAI lanza GPT-6.3 Astra con modo persistente",
-      "link": "https://es.investing.com/news/stock-market-news/openai-lanza-gpt63-astra-con-modo-persistente-3963063",
-      "summary": "",
-      "published": "2026-12-11T19:02:19+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Finfluencer Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds",
-      "link": "https://www.marketwatch.com/story/tiktoks-tyler-gardner-shares-the-key-to-rebalancing-your-portfolio-and-it-takes-as-little-as-60-seconds-1bcd44fd?mod=mw_rss_topstories",
-      "summary": "You can tiptoe into investing with just a few dollars — but eventually you need a strategy for “real wealth.”",
-      "published": "2026-12-11T18:35:00+00:00",
-      "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -998,7 +1046,7 @@
   ],
   "totales": {
     "articulos": 178,
-    "acciones_con_noticias": 26,
+    "acciones_con_noticias": 29,
     "sin_accion": 36
   }
 }
