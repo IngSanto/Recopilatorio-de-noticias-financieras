@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T19:59:19.119469+00:00",
+  "generated_at": "2026-12-13T05:20:12.600308+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -20,7 +20,7 @@
       "lang": "es",
       "site_url": "https://es.investing.com/news/stock-market-news",
       "article_count": 10,
-      "ventana_horas": 15.3,
+      "ventana_horas": 16.0,
       "ok": true
     },
     {
@@ -64,11 +64,27 @@
       "lang": "en",
       "site_url": "https://www.marketwatch.com/",
       "article_count": 10,
-      "ventana_horas": 3.2,
+      "ventana_horas": 5.5,
       "ok": true
     }
   ],
   "tickers": [
+    {
+      "ticker": "PEP",
+      "name": "PepsiCo",
+      "exchange": "NASDAQ",
+      "sector": "Alimentos",
+      "news": [
+        {
+          "title": "PepsiCo estudia sucesión de su director ejecutivo ante caída de ventas en EE.UU.",
+          "link": "https://es.investing.com/news/stock-market-news/pepsico-estudia-sucesion-de-su-director-ejecutivo-ante-caida-de-ventas-en-eeuu-3963421",
+          "summary": "",
+          "published": "2026-12-12T21:13:43+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
     {
       "ticker": "UBS",
       "name": "UBS",
@@ -664,6 +680,78 @@
   ],
   "sin_accion": [
     {
+      "title": "El rebote bursátil de India por 814.000 millones de dólares afronta grandes pruebas en 2027",
+      "link": "https://es.investing.com/news/stock-market-news/el-rebote-de-814000-millones-de-dolares-en-india-afronta-grandes-retos-en-2027-3963444",
+      "summary": "",
+      "published": "2026-12-13T04:32:18+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "5 desafíos urgentes de gobernanza que la IA debe resolver",
+      "link": "https://es.investing.com/news/stock-market-news/5-desafios-urgentes-de-gobernanza-que-la-ia-debe-resolver-3963439",
+      "summary": "",
+      "published": "2026-12-13T02:34:46+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "El colapso del ETF apalancado de SK Hynix desata medidas regulatorias en Asia",
+      "link": "https://es.investing.com/news/stock-market-news/el-colapso-del-etf-apalancado-de-sk-hynix-desata-medidas-regulatorias-en-asia-3963434",
+      "summary": "",
+      "published": "2026-12-13T00:56:57+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "¿Qué puede enseñarnos el dólar de las ’puntocom’ sobre el ’dólar de la IA’?",
+      "link": "https://es.investing.com/news/stock-market-news/que-puede-ensenarnos-el-dolar-de-las-puntocom-sobre-el-dolar-de-la-ia-3963430",
+      "summary": "",
+      "published": "2026-12-12T23:56:19+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+      "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+      "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
+      "published": "2026-12-12T23:00:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+      "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+      "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
+      "published": "2026-12-12T22:45:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
+      "link": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
+      "summary": "“I finally decided on two separate brokerage accounts.”",
+      "published": "2026-12-12T22:30:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "De los depósitos a las inversiones: ¿Un cambio duradero en Europa?",
+      "link": "https://es.investing.com/news/stock-market-news/de-los-depositos-a-las-inversiones-un-cambio-duradero-en-europa-3963410",
+      "summary": "",
+      "published": "2026-12-12T20:21:31+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
       "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
       "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
       "summary": "Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began.",
@@ -691,15 +779,6 @@
       "tickers": []
     },
     {
-      "title": "Medicaid work-rule ‘grace period’ allows millions to keep health insurance for now",
-      "link": "https://www.marketwatch.com/story/medicaid-work-rule-grace-period-allows-millions-to-keep-health-insurance-for-now-bb24b5e4?mod=mw_rss_topstories",
-      "summary": "At least 29 states and the District of Columbia will delay work requirements for Medicaid coverage, getting more time to sort through administrative burdens and educate the public about the new rules.",
-      "published": "2026-12-12T18:28:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
       "title": "VENTA EXTENDIDA CYBER MONDAY: 55% de descuento en InvestingPro",
       "link": "https://es.investing.com/news/stock-market-news/venta-extendida-cyber-monday-55-de-descuento-en-investingpro-3963392",
       "summary": "",
@@ -718,74 +797,11 @@
       "tickers": []
     },
     {
-      "title": "I inherited my dad’s Roth IRA five years ago. When did the clock start for me to empty it?",
-      "link": "https://www.marketwatch.com/story/i-inherited-my-dads-roth-ira-five-years-ago-when-did-the-clock-start-for-me-to-empty-it-9147411a?mod=mw_rss_topstories",
-      "summary": "There are a few things to watch for when you are the beneficiary of a Roth.",
-      "published": "2026-12-12T17:57:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
-      "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
-      "summary": "“My wife loves it and calls it her happy place.”",
-      "published": "2026-12-12T17:45:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
       "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
       "link": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
       "summary": "High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's Jerome Schneider.",
       "published": "2026-12-12T16:00:01+00:00",
       "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Aerolíneas europeas sacudidas por una oleada de ciberataques y filtraciones de datos",
-      "link": "https://es.investing.com/news/stock-market-news/aerolineas-europeas-sacudidas-por-una-oleada-de-ciberataques-y-filtraciones-de-datos-3963372",
-      "summary": "",
-      "published": "2026-12-12T14:08:19+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "China convoca a GM y otros fabricantes de autos de EE.UU. por ley de vehículos conectados",
-      "link": "https://es.investing.com/news/stock-market-news/china-convoca-a-gm-y-otros-fabricantes-de-autos-de-eeuu-por-ley-de-vehiculos-conectados-3963353",
-      "summary": "",
-      "published": "2026-12-12T12:30:00+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "El primer gran inversor de Anthropic pide detener el entrenamiento de nuevos modelos de IA",
-      "link": "https://es.investing.com/news/stock-market-news/el-primer-gran-inversor-de-anthropic-pide-detener-el-entrenamiento-de-nuevos-modelos-de-ia-3963346",
-      "summary": "",
-      "published": "2026-12-12T11:53:22+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Las acciones europeas podrían quedarse atrás frente a EE.UU. en 2027",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-europeas-podrian-rezagarse-frente-a-eeuu-en-2027-3963339",
-      "summary": "",
-      "published": "2026-12-12T11:04:03+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Alice Huang siguió involucrada en Megaspeed tras su salida, según Reuters",
-      "link": "https://es.investing.com/news/stock-market-news/alice-huang-siguio-involucrada-en-megaspeed-tras-su-salida-segun-reuters-3963333",
-      "summary": "",
-      "published": "2026-12-12T10:24:11+00:00",
-      "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -990,7 +1006,7 @@
   ],
   "totales": {
     "articulos": 178,
-    "acciones_con_noticias": 27,
+    "acciones_con_noticias": 28,
     "sin_accion": 36
   }
 }
