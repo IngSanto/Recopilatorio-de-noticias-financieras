@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T09:13:36.861385+00:00",
+  "generated_at": "2026-12-13T19:25:52.917076+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -20,7 +20,7 @@
       "lang": "es",
       "site_url": "https://es.investing.com/news/stock-market-news",
       "article_count": 10,
-      "ventana_horas": 16.0,
+      "ventana_horas": 21.5,
       "ok": true
     },
     {
@@ -64,11 +64,83 @@
       "lang": "en",
       "site_url": "https://www.marketwatch.com/",
       "article_count": 10,
-      "ventana_horas": 5.5,
+      "ventana_horas": 23.0,
       "ok": true
     }
   ],
   "tickers": [
+    {
+      "ticker": "NVDA",
+      "name": "Nvidia",
+      "exchange": "NASDAQ",
+      "sector": "Semiconductores",
+      "news": [
+        {
+          "title": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.",
+          "link": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories",
+          "summary": "Micron reports quarterly results on Thursday amid an ongoing memory-chip supply crunch.",
+          "published": "2026-12-13T15:00:00+00:00",
+          "source_short": "MarketW",
+          "source_scope": "Internacional"
+        },
+        {
+          "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+          "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+          "summary": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
+          "published": "2026-12-04T22:49:18+00:00",
+          "source_short": "CNBC",
+          "source_scope": "Internacional"
+        },
+        {
+          "title": "Buyer beware? Nvidia's volatile swings expose risks of single-stock ETFs",
+          "link": "https://www.cnbc.com/2026/11/26/nvidias-volatile-swings-expose-risks-of-single-stock-etfs.html",
+          "summary": "ETF Action founding partner Mike Akins and GraniteShares CEO Will Rhind react to Nvidia's sharp losses and latest comeback.",
+          "published": "2026-11-26T16:00:01+00:00",
+          "source_short": "CNBC",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "MU",
+      "name": "Micron",
+      "exchange": "NASDAQ",
+      "sector": "Semiconductores",
+      "news": [
+        {
+          "title": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.",
+          "link": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories",
+          "summary": "Micron reports quarterly results on Thursday amid an ongoing memory-chip supply crunch.",
+          "published": "2026-12-13T15:00:00+00:00",
+          "source_short": "MarketW",
+          "source_scope": "Internacional"
+        },
+        {
+          "title": "5 grandes movimientos de analistas en IA: Micron y Tesla rebajados, mejores valores para 2027",
+          "link": "https://es.investing.com/news/stock-market-news/5-grandes-movimientos-de-analistas-en-ia-micron-y-tesla-rebajados-mejores-valores-para-2027-3963466",
+          "summary": "",
+          "published": "2026-12-13T09:00:02+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla",
+      "exchange": "NASDAQ",
+      "sector": "Automotriz",
+      "news": [
+        {
+          "title": "5 grandes movimientos de analistas en IA: Micron y Tesla rebajados, mejores valores para 2027",
+          "link": "https://es.investing.com/news/stock-market-news/5-grandes-movimientos-de-analistas-en-ia-micron-y-tesla-rebajados-mejores-valores-para-2027-3963466",
+          "summary": "",
+          "published": "2026-12-13T09:00:02+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
     {
       "ticker": "PEP",
       "name": "PepsiCo",
@@ -97,62 +169,6 @@
           "summary": "",
           "published": "2026-12-12T15:08:26+00:00",
           "source_short": "Investing",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "JPM",
-      "name": "JPMorgan Chase",
-      "exchange": "NYSE",
-      "sector": "Banca",
-      "news": [
-        {
-          "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-          "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
-          "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
-          "published": "2026-12-09T14:35:28+00:00",
-          "source_short": "CNBC",
-          "source_scope": "Internacional"
-        },
-        {
-          "title": "Danesa CIP invertirá US$1.500 millones en dos proyectos de energía solar propuestos por el Gobierno de México",
-          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/danesa-cip-invertira-us1500-millones-en-dos-proyectos-de-energia-solar-propuestos-por-el-gobierno-de-mexico/",
-          "summary": "BNP Paribas, JPMorgan Chase Bank, Natixis CIB, Santander y Scotiabank aportaron financiamiento por US$990 millones para uno de los proyectos solares de CIP.",
-          "published": "2026-11-30T13:08:06+00:00",
-          "source_short": "BB Línea",
-          "source_scope": "México"
-        }
-      ]
-    },
-    {
-      "ticker": "IBM",
-      "name": "IBM",
-      "exchange": "NYSE",
-      "sector": "Tecnología",
-      "news": [
-        {
-          "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-          "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
-          "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
-          "published": "2026-12-09T14:35:28+00:00",
-          "source_short": "CNBC",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "GS",
-      "name": "Goldman Sachs",
-      "exchange": "NYSE",
-      "sector": "Banca",
-      "news": [
-        {
-          "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-          "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
-          "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
-          "published": "2026-12-09T14:35:28+00:00",
-          "source_short": "CNBC",
           "source_scope": "Internacional"
         }
       ]
@@ -334,26 +350,26 @@
       ]
     },
     {
-      "ticker": "NVDA",
-      "name": "Nvidia",
-      "exchange": "NASDAQ",
-      "sector": "Semiconductores",
+      "ticker": "JPM",
+      "name": "JPMorgan Chase",
+      "exchange": "NYSE",
+      "sector": "Banca",
       "news": [
         {
-          "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-          "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-          "summary": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
-          "published": "2026-12-04T22:49:18+00:00",
+          "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+          "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+          "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
+          "published": "2026-12-09T14:35:28+00:00",
           "source_short": "CNBC",
           "source_scope": "Internacional"
         },
         {
-          "title": "Buyer beware? Nvidia's volatile swings expose risks of single-stock ETFs",
-          "link": "https://www.cnbc.com/2026/11/26/nvidias-volatile-swings-expose-risks-of-single-stock-etfs.html",
-          "summary": "ETF Action founding partner Mike Akins and GraniteShares CEO Will Rhind react to Nvidia's sharp losses and latest comeback.",
-          "published": "2026-11-26T16:00:01+00:00",
-          "source_short": "CNBC",
-          "source_scope": "Internacional"
+          "title": "Danesa CIP invertirá US$1.500 millones en dos proyectos de energía solar propuestos por el Gobierno de México",
+          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/danesa-cip-invertira-us1500-millones-en-dos-proyectos-de-energia-solar-propuestos-por-el-gobierno-de-mexico/",
+          "summary": "BNP Paribas, JPMorgan Chase Bank, Natixis CIB, Santander y Scotiabank aportaron financiamiento por US$990 millones para uno de los proyectos solares de CIP.",
+          "published": "2026-11-30T13:08:06+00:00",
+          "source_short": "BB Línea",
+          "source_scope": "México"
         }
       ]
     },
@@ -402,6 +418,38 @@
           "published": "2026-10-27T19:20:55+00:00",
           "source_short": "BB Línea",
           "source_scope": "México"
+        }
+      ]
+    },
+    {
+      "ticker": "IBM",
+      "name": "IBM",
+      "exchange": "NYSE",
+      "sector": "Tecnología",
+      "news": [
+        {
+          "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+          "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+          "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
+          "published": "2026-12-09T14:35:28+00:00",
+          "source_short": "CNBC",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "GS",
+      "name": "Goldman Sachs",
+      "exchange": "NYSE",
+      "sector": "Banca",
+      "news": [
+        {
+          "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+          "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+          "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
+          "published": "2026-12-09T14:35:28+00:00",
+          "source_short": "CNBC",
+          "source_scope": "Internacional"
         }
       ]
     },
@@ -680,6 +728,69 @@
   ],
   "sin_accion": [
     {
+      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+      "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+      "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
+      "published": "2026-12-13T18:15:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+      "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+      "summary": "“My wife loves it and calls it her happy place.”",
+      "published": "2026-12-13T18:00:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
+      "link": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
+      "summary": "“I finally decided on two separate brokerage accounts.”",
+      "published": "2026-12-13T17:30:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+      "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+      "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
+      "published": "2026-12-13T17:00:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
+      "link": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+      "summary": "“We have been under a rate lock with a major car-insurance company for a couple of years.”",
+      "published": "2026-12-13T16:25:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
+      "link": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
+      "summary": "Why are Federal Reserve officials suddenly talking and acting so aggressively after more than a year of stubbornly high U.S. inflation? In two words, spillover effects.",
+      "published": "2026-12-13T15:56:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "BofA recomienda comprar este mercado ante las dudas sobre el gasto en IA",
+      "link": "https://es.investing.com/news/stock-market-news/bofa-recomienda-comprar-este-mercado-ante-las-dudas-sobre-el-gasto-en-ia-3963486",
+      "summary": "",
+      "published": "2026-12-13T12:35:35+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
       "title": "El rebote bursátil de India por 814.000 millones de dólares afronta grandes pruebas en 2027",
       "link": "https://es.investing.com/news/stock-market-news/el-rebote-de-814000-millones-de-dolares-en-india-afronta-grandes-retos-en-2027-3963444",
       "summary": "",
@@ -716,73 +827,10 @@
       "tickers": []
     },
     {
-      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-      "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-      "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
-      "published": "2026-12-12T23:00:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-      "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-      "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
-      "published": "2026-12-12T22:45:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
-      "link": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
-      "summary": "“I finally decided on two separate brokerage accounts.”",
-      "published": "2026-12-12T22:30:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
       "title": "De los depósitos a las inversiones: ¿Un cambio duradero en Europa?",
       "link": "https://es.investing.com/news/stock-market-news/de-los-depositos-a-las-inversiones-un-cambio-duradero-en-europa-3963410",
       "summary": "",
       "published": "2026-12-12T20:21:31+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
-      "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
-      "summary": "Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began.",
-      "published": "2026-12-12T19:50:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
-      "link": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
-      "summary": "The case against converting disregards an expiring tax break and what tax rates may be in the future",
-      "published": "2026-12-12T19:16:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "These investors didn’t blink when their retirement accounts fell 30%",
-      "link": "https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories",
-      "summary": "Lessons about whether to “sell or stay” as prices fall off a cliff.",
-      "published": "2026-12-12T18:41:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "VENTA EXTENDIDA CYBER MONDAY: 55% de descuento en InvestingPro",
-      "link": "https://es.investing.com/news/stock-market-news/venta-extendida-cyber-monday-55-de-descuento-en-investingpro-3963392",
-      "summary": "",
-      "published": "2026-12-12T18:21:07+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
@@ -1006,7 +1054,7 @@
   ],
   "totales": {
     "articulos": 178,
-    "acciones_con_noticias": 28,
+    "acciones_con_noticias": 30,
     "sin_accion": 36
   }
 }
