@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T04:31:21.210876+00:00",
+  "generated_at": "2026-12-14T09:36:50.857204+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -20,7 +20,7 @@
       "lang": "es",
       "site_url": "https://es.investing.com/news/stock-market-news",
       "article_count": 10,
-      "ventana_horas": 4.0,
+      "ventana_horas": 0.7,
       "ok": true
     },
     {
@@ -70,40 +70,16 @@
   ],
   "tickers": [
     {
-      "ticker": "BP",
-      "name": "BP",
-      "exchange": "NYSE",
-      "sector": "Energía",
+      "ticker": "VOW3",
+      "name": "Volkswagen",
+      "exchange": "XETRA",
+      "sector": "Automotriz",
       "news": [
         {
-          "title": "BP vende su negocio en el Mar del Norte a Serica Energy por hasta 3.600 millones de dólares",
-          "link": "https://es.investing.com/news/stock-market-news/bp-vende-su-negocio-en-el-mar-del-norte-a-serica-energy-por-hasta-3600-millones-de-dolares-3963539",
+          "title": "¿Por qué sube hoy la acción de Volkswagen?",
+          "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-volkswagen-93CH-3963933",
           "summary": "",
-          "published": "2026-12-13T23:43:36+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        },
-        {
-          "title": "Pemex trabaja con BP y Eni en exploración de aguas profundas de México",
-          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/pemex-trabaja-con-bp-y-eni-en-exploracion-de-aguas-profundas-de-mexico/",
-          "summary": "El objetivo de las alianzas estratégicas con empresas privadas es mantener la meta de producción de 1,8 millones de barriles diarios de crudo.",
-          "published": "2026-11-10T15:28:43+00:00",
-          "source_short": "BB Línea",
-          "source_scope": "México"
-        }
-      ]
-    },
-    {
-      "ticker": "MSFT",
-      "name": "Microsoft",
-      "exchange": "NASDAQ",
-      "sector": "Tecnología",
-      "news": [
-        {
-          "title": "Microsoft alerta de una interrupción en sus servicios de Azure",
-          "link": "https://es.investing.com/news/stock-market-news/microsoft-alerta-de-una-interrupcion-en-sus-servicios-de-azure-3963543",
-          "summary": "",
-          "published": "2026-12-14T00:20:53+00:00",
+          "published": "2026-12-14T09:17:58+00:00",
           "source_short": "Investing",
           "source_scope": "Internacional"
         }
@@ -582,6 +558,22 @@
       ]
     },
     {
+      "ticker": "BP",
+      "name": "BP",
+      "exchange": "NYSE",
+      "sector": "Energía",
+      "news": [
+        {
+          "title": "Pemex trabaja con BP y Eni en exploración de aguas profundas de México",
+          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/pemex-trabaja-con-bp-y-eni-en-exploracion-de-aguas-profundas-de-mexico/",
+          "summary": "El objetivo de las alianzas estratégicas con empresas privadas es mantener la meta de producción de 1,8 millones de barriles diarios de crudo.",
+          "published": "2026-11-10T15:28:43+00:00",
+          "source_short": "BB Línea",
+          "source_scope": "México"
+        }
+      ]
+    },
+    {
       "ticker": "AAPL",
       "name": "Apple",
       "exchange": "NASDAQ",
@@ -696,55 +688,55 @@
   ],
   "sin_accion": [
     {
-      "title": "Las acciones de Anthropic caen ante el vencimiento de un gran periodo de bloqueo",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-anthropic-caen-ante-el-vencimiento-de-un-gran-periodo-de-bloqueo-3963575",
+      "title": "Las bolsas europeas rebotan: Wall Street en foco tras la Fed",
+      "link": "https://es.investing.com/news/stock-market-news/bolsas-europeas-rebotan-wall-street-en-foco-tras-la-fed-3963943",
       "summary": "",
-      "published": "2026-12-14T03:38:19+00:00",
+      "published": "2026-12-14T09:23:44+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Las acciones asiáticas suben con el rebote de los chips; persisten las dudas sobre la IA",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-asiaticas-suben-con-el-rebote-de-los-chips-persisten-las-dudas-sobre-la-ia-3963569",
+      "title": "Latecoere advierte de menores beneficios en 2026 por la inflación",
+      "link": "https://es.investing.com/news/stock-market-news/latecoere-advierte-de-menores-beneficios-en-2026-por-la-inflacion-93CH-3963941",
       "summary": "",
-      "published": "2026-12-14T03:38:15+00:00",
+      "published": "2026-12-14T09:23:37+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "+451%, +125%, +120%: Cómo las selecciones de IA siguen ganando cuando cae el mercado",
-      "link": "https://es.investing.com/news/stock-market-news/451-125-120-como-las-selecciones-de-ia-siguen-ganando-mientras-el-mercado-cae-3963560",
+      "title": "Barclays sube los autos europeos a Neutral en una revisión de ratings para 2027",
+      "link": "https://es.investing.com/news/stock-market-news/barclays-sube-los-autos-europeos-a-neutral-en-una-revision-de-ratings-para-2027-3963949",
       "summary": "",
-      "published": "2026-12-14T02:28:43+00:00",
+      "published": "2026-12-14T09:21:28+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "+112%, +62%, +52% en 2026: Las selecciones de la IA con un 55% de descuento antes de que termine la oferta",
-      "link": "https://es.investing.com/news/stock-market-news/112-62-52-en-2026-las-selecciones-de-la-ia-con-un-55-de-descuento-antes-de-que-termine-la-oferta-3963554",
+      "title": "¿Por qué cae hoy la acción de Latecoere?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-latecoere-93CH-3963931",
       "summary": "",
-      "published": "2026-12-14T02:04:09+00:00",
+      "published": "2026-12-14T09:12:37+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "¿Por qué cae hoy la acción de Woolworths?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-woolworths-93CH-3963552",
+      "title": "¿Qué revelan las conferencias de resultados del tercer trimestre sobre la salud corporativa de EE.UU.?",
+      "link": "https://es.investing.com/news/stock-market-news/que-revelan-las-conferencias-de-resultados-del-tercer-trimestre-sobre-la-salud-corporativa-de-eeuu-3963921",
       "summary": "",
-      "published": "2026-12-14T02:01:22+00:00",
+      "published": "2026-12-14T09:02:13+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Los futuros de EE.UU. suben mientras Wall St recupera pérdidas semanales por la IA",
-      "link": "https://es.investing.com/news/stock-market-news/los-futuros-de-las-acciones-de-eeuu-suben-tras-las-perdidas-semanales-por-la-ia-y-los-tipos-3963548",
+      "title": "Fármaco contra el cáncer de AbbVie y Genmab reduce el riesgo en linfoma",
+      "link": "https://es.investing.com/news/stock-market-news/farmaco-contra-el-cancer-de-abbvie-y-genmab-reduce-el-riesgo-en-linfoma-93CH-3963906",
       "summary": "",
-      "published": "2026-12-14T01:10:57+00:00",
+      "published": "2026-12-14T08:59:08+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
