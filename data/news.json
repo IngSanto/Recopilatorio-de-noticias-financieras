@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T19:25:52.917076+00:00",
+  "generated_at": "2026-12-14T04:31:21.210876+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -20,7 +20,7 @@
       "lang": "es",
       "site_url": "https://es.investing.com/news/stock-market-news",
       "article_count": 10,
-      "ventana_horas": 21.5,
+      "ventana_horas": 4.0,
       "ok": true
     },
     {
@@ -31,7 +31,7 @@
       "lang": "en",
       "site_url": "https://www.cnbc.com/markets/",
       "article_count": 30,
-      "ventana_horas": 273.5,
+      "ventana_horas": 305.7,
       "ok": true
     },
     {
@@ -69,6 +69,46 @@
     }
   ],
   "tickers": [
+    {
+      "ticker": "BP",
+      "name": "BP",
+      "exchange": "NYSE",
+      "sector": "Energía",
+      "news": [
+        {
+          "title": "BP vende su negocio en el Mar del Norte a Serica Energy por hasta 3.600 millones de dólares",
+          "link": "https://es.investing.com/news/stock-market-news/bp-vende-su-negocio-en-el-mar-del-norte-a-serica-energy-por-hasta-3600-millones-de-dolares-3963539",
+          "summary": "",
+          "published": "2026-12-13T23:43:36+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        },
+        {
+          "title": "Pemex trabaja con BP y Eni en exploración de aguas profundas de México",
+          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/pemex-trabaja-con-bp-y-eni-en-exploracion-de-aguas-profundas-de-mexico/",
+          "summary": "El objetivo de las alianzas estratégicas con empresas privadas es mantener la meta de producción de 1,8 millones de barriles diarios de crudo.",
+          "published": "2026-11-10T15:28:43+00:00",
+          "source_short": "BB Línea",
+          "source_scope": "México"
+        }
+      ]
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft",
+      "exchange": "NASDAQ",
+      "sector": "Tecnología",
+      "news": [
+        {
+          "title": "Microsoft alerta de una interrupción en sus servicios de Azure",
+          "link": "https://es.investing.com/news/stock-market-news/microsoft-alerta-de-una-interrupcion-en-sus-servicios-de-azure-3963543",
+          "summary": "",
+          "published": "2026-12-14T00:20:53+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
     {
       "ticker": "NVDA",
       "name": "Nvidia",
@@ -113,62 +153,6 @@
           "summary": "Micron reports quarterly results on Thursday amid an ongoing memory-chip supply crunch.",
           "published": "2026-12-13T15:00:00+00:00",
           "source_short": "MarketW",
-          "source_scope": "Internacional"
-        },
-        {
-          "title": "5 grandes movimientos de analistas en IA: Micron y Tesla rebajados, mejores valores para 2027",
-          "link": "https://es.investing.com/news/stock-market-news/5-grandes-movimientos-de-analistas-en-ia-micron-y-tesla-rebajados-mejores-valores-para-2027-3963466",
-          "summary": "",
-          "published": "2026-12-13T09:00:02+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "TSLA",
-      "name": "Tesla",
-      "exchange": "NASDAQ",
-      "sector": "Automotriz",
-      "news": [
-        {
-          "title": "5 grandes movimientos de analistas en IA: Micron y Tesla rebajados, mejores valores para 2027",
-          "link": "https://es.investing.com/news/stock-market-news/5-grandes-movimientos-de-analistas-en-ia-micron-y-tesla-rebajados-mejores-valores-para-2027-3963466",
-          "summary": "",
-          "published": "2026-12-13T09:00:02+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "PEP",
-      "name": "PepsiCo",
-      "exchange": "NASDAQ",
-      "sector": "Alimentos",
-      "news": [
-        {
-          "title": "PepsiCo estudia sucesión de su director ejecutivo ante caída de ventas en EE.UU.",
-          "link": "https://es.investing.com/news/stock-market-news/pepsico-estudia-sucesion-de-su-director-ejecutivo-ante-caida-de-ventas-en-eeuu-3963421",
-          "summary": "",
-          "published": "2026-12-12T21:13:43+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "UBS",
-      "name": "UBS",
-      "exchange": "NYSE",
-      "sector": "Banca",
-      "news": [
-        {
-          "title": "Milstein Properties cede dos torres de lujo en Manhattan a filial de UBS",
-          "link": "https://es.investing.com/news/stock-market-news/milstein-properties-cede-dos-torres-de-lujo-en-manhattan-a-filial-de-ubs-3963381",
-          "summary": "",
-          "published": "2026-12-12T15:08:26+00:00",
-          "source_short": "Investing",
           "source_scope": "Internacional"
         }
       ]
@@ -598,22 +582,6 @@
       ]
     },
     {
-      "ticker": "BP",
-      "name": "BP",
-      "exchange": "NYSE",
-      "sector": "Energía",
-      "news": [
-        {
-          "title": "Pemex trabaja con BP y Eni en exploración de aguas profundas de México",
-          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/pemex-trabaja-con-bp-y-eni-en-exploracion-de-aguas-profundas-de-mexico/",
-          "summary": "El objetivo de las alianzas estratégicas con empresas privadas es mantener la meta de producción de 1,8 millones de barriles diarios de crudo.",
-          "published": "2026-11-10T15:28:43+00:00",
-          "source_short": "BB Línea",
-          "source_scope": "México"
-        }
-      ]
-    },
-    {
       "ticker": "AAPL",
       "name": "Apple",
       "exchange": "NASDAQ",
@@ -728,6 +696,69 @@
   ],
   "sin_accion": [
     {
+      "title": "Las acciones de Anthropic caen ante el vencimiento de un gran periodo de bloqueo",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-anthropic-caen-ante-el-vencimiento-de-un-gran-periodo-de-bloqueo-3963575",
+      "summary": "",
+      "published": "2026-12-14T03:38:19+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Las acciones asiáticas suben con el rebote de los chips; persisten las dudas sobre la IA",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-asiaticas-suben-con-el-rebote-de-los-chips-persisten-las-dudas-sobre-la-ia-3963569",
+      "summary": "",
+      "published": "2026-12-14T03:38:15+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "+451%, +125%, +120%: Cómo las selecciones de IA siguen ganando cuando cae el mercado",
+      "link": "https://es.investing.com/news/stock-market-news/451-125-120-como-las-selecciones-de-ia-siguen-ganando-mientras-el-mercado-cae-3963560",
+      "summary": "",
+      "published": "2026-12-14T02:28:43+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "+112%, +62%, +52% en 2026: Las selecciones de la IA con un 55% de descuento antes de que termine la oferta",
+      "link": "https://es.investing.com/news/stock-market-news/112-62-52-en-2026-las-selecciones-de-la-ia-con-un-55-de-descuento-antes-de-que-termine-la-oferta-3963554",
+      "summary": "",
+      "published": "2026-12-14T02:04:09+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de Woolworths?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-woolworths-93CH-3963552",
+      "summary": "",
+      "published": "2026-12-14T02:01:22+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Los futuros de EE.UU. suben mientras Wall St recupera pérdidas semanales por la IA",
+      "link": "https://es.investing.com/news/stock-market-news/los-futuros-de-las-acciones-de-eeuu-suben-tras-las-perdidas-semanales-por-la-ia-y-los-tipos-3963548",
+      "summary": "",
+      "published": "2026-12-14T01:10:57+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
+      "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+      "summary": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
+      "published": "2026-12-13T22:47:31+00:00",
+      "source_short": "CNBC",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
       "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
       "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
       "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
@@ -778,60 +809,6 @@
       "summary": "Why are Federal Reserve officials suddenly talking and acting so aggressively after more than a year of stubbornly high U.S. inflation? In two words, spillover effects.",
       "published": "2026-12-13T15:56:00+00:00",
       "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "BofA recomienda comprar este mercado ante las dudas sobre el gasto en IA",
-      "link": "https://es.investing.com/news/stock-market-news/bofa-recomienda-comprar-este-mercado-ante-las-dudas-sobre-el-gasto-en-ia-3963486",
-      "summary": "",
-      "published": "2026-12-13T12:35:35+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "El rebote bursátil de India por 814.000 millones de dólares afronta grandes pruebas en 2027",
-      "link": "https://es.investing.com/news/stock-market-news/el-rebote-de-814000-millones-de-dolares-en-india-afronta-grandes-retos-en-2027-3963444",
-      "summary": "",
-      "published": "2026-12-13T04:32:18+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "5 desafíos urgentes de gobernanza que la IA debe resolver",
-      "link": "https://es.investing.com/news/stock-market-news/5-desafios-urgentes-de-gobernanza-que-la-ia-debe-resolver-3963439",
-      "summary": "",
-      "published": "2026-12-13T02:34:46+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "El colapso del ETF apalancado de SK Hynix desata medidas regulatorias en Asia",
-      "link": "https://es.investing.com/news/stock-market-news/el-colapso-del-etf-apalancado-de-sk-hynix-desata-medidas-regulatorias-en-asia-3963434",
-      "summary": "",
-      "published": "2026-12-13T00:56:57+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "¿Qué puede enseñarnos el dólar de las ’puntocom’ sobre el ’dólar de la IA’?",
-      "link": "https://es.investing.com/news/stock-market-news/que-puede-ensenarnos-el-dolar-de-las-puntocom-sobre-el-dolar-de-la-ia-3963430",
-      "summary": "",
-      "published": "2026-12-12T23:56:19+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "De los depósitos a las inversiones: ¿Un cambio duradero en Europa?",
-      "link": "https://es.investing.com/news/stock-market-news/de-los-depositos-a-las-inversiones-un-cambio-duradero-en-europa-3963410",
-      "summary": "",
-      "published": "2026-12-12T20:21:31+00:00",
-      "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -944,15 +921,6 @@
       "tickers": []
     },
     {
-      "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
-      "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
-      "summary": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
-      "published": "2026-12-09T22:59:12+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
       "title": "Dólar en México repunta tras alza de tasas de la Fed y expectativas de más aumentos en 2027",
       "link": "https://www.bloomberglinea.com/mercados/dolar-en-mexico-repunta-tras-alza-de-tasas-de-la-fed-y-expectativas-de-mas-aumentos-en-2027/",
       "summary": "La Reserva Federal elevó su tasa de interés en 25 puntos básicos y anticipó dos aumentos adicionales en 2027, un escenario que incrementa la vulnerabilidad del peso mexicano.",
@@ -1054,7 +1022,7 @@
   ],
   "totales": {
     "articulos": 178,
-    "acciones_con_noticias": 30,
+    "acciones_con_noticias": 28,
     "sin_accion": 36
   }
 }
