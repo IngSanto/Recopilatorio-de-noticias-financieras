@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T09:36:50.857204+00:00",
+  "generated_at": "2026-12-14T21:27:24.173933+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -9,7 +9,7 @@
       "lang": "es",
       "site_url": "https://www.bloomberglinea.com/latinoamerica/mexico/",
       "article_count": 100,
-      "ventana_horas": 9273.2,
+      "ventana_horas": 9391.1,
       "ok": true
     },
     {
@@ -20,7 +20,7 @@
       "lang": "es",
       "site_url": "https://es.investing.com/news/stock-market-news",
       "article_count": 10,
-      "ventana_horas": 0.7,
+      "ventana_horas": 1.7,
       "ok": true
     },
     {
@@ -31,7 +31,7 @@
       "lang": "en",
       "site_url": "https://www.cnbc.com/markets/",
       "article_count": 30,
-      "ventana_horas": 305.7,
+      "ventana_horas": 315.0,
       "ok": true
     },
     {
@@ -42,7 +42,7 @@
       "lang": "en",
       "site_url": "https://www.cnbc.com/finance/",
       "article_count": 30,
-      "ventana_horas": 396.4,
+      "ventana_horas": 430.6,
       "ok": true
     },
     {
@@ -64,27 +64,11 @@
       "lang": "en",
       "site_url": "https://www.marketwatch.com/",
       "article_count": 10,
-      "ventana_horas": 23.0,
+      "ventana_horas": 1.4,
       "ok": true
     }
   ],
   "tickers": [
-    {
-      "ticker": "VOW3",
-      "name": "Volkswagen",
-      "exchange": "XETRA",
-      "sector": "Automotriz",
-      "news": [
-        {
-          "title": "¿Por qué sube hoy la acción de Volkswagen?",
-          "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-volkswagen-93CH-3963933",
-          "summary": "",
-          "published": "2026-12-14T09:17:58+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
     {
       "ticker": "NVDA",
       "name": "Nvidia",
@@ -92,10 +76,18 @@
       "sector": "Semiconductores",
       "news": [
         {
-          "title": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.",
-          "link": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories",
-          "summary": "Micron reports quarterly results on Thursday amid an ongoing memory-chip supply crunch.",
-          "published": "2026-12-13T15:00:00+00:00",
+          "title": "Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says",
+          "link": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories",
+          "summary": "An analyst cut his estimates for the chip maker’s future revenue as its neocloud partners face challenges with financing.",
+          "published": "2026-12-14T21:25:00+00:00",
+          "source_short": "MarketW",
+          "source_scope": "Internacional"
+        },
+        {
+          "title": "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia",
+          "link": "https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36?mod=mw_rss_topstories",
+          "summary": "Bipartisan group of four senators calls for an end to certain export licenses that let Nvidia sell AI chips and server systems",
+          "published": "2026-12-14T21:23:00+00:00",
           "source_short": "MarketW",
           "source_scope": "Internacional"
         },
@@ -118,18 +110,58 @@
       ]
     },
     {
-      "ticker": "MU",
-      "name": "Micron",
-      "exchange": "NASDAQ",
-      "sector": "Semiconductores",
+      "ticker": "JPM",
+      "name": "JPMorgan Chase",
+      "exchange": "NYSE",
+      "sector": "Banca",
       "news": [
         {
-          "title": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.",
-          "link": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories",
-          "summary": "Micron reports quarterly results on Thursday amid an ongoing memory-chip supply crunch.",
-          "published": "2026-12-13T15:00:00+00:00",
-          "source_short": "MarketW",
+          "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+          "link": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+          "summary": "JPMorgan global M&A chief Charlie Bouckaert said AI infrastructure spending will likely hit \"maximum velocity\" in 2027 before plateauing as constraints set in.",
+          "published": "2026-12-14T14:35:08+00:00",
+          "source_short": "CNBC",
           "source_scope": "Internacional"
+        },
+        {
+          "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+          "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+          "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
+          "published": "2026-12-09T14:35:28+00:00",
+          "source_short": "CNBC",
+          "source_scope": "Internacional"
+        },
+        {
+          "title": "Danesa CIP invertirá US$1.500 millones en dos proyectos de energía solar propuestos por el Gobierno de México",
+          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/danesa-cip-invertira-us1500-millones-en-dos-proyectos-de-energia-solar-propuestos-por-el-gobierno-de-mexico/",
+          "summary": "BNP Paribas, JPMorgan Chase Bank, Natixis CIB, Santander y Scotiabank aportaron financiamiento por US$990 millones para uno de los proyectos solares de CIP.",
+          "published": "2026-11-30T13:08:06+00:00",
+          "source_short": "BB Línea",
+          "source_scope": "México"
+        }
+      ]
+    },
+    {
+      "ticker": "AAPL",
+      "name": "Apple",
+      "exchange": "NASDAQ",
+      "sector": "Tecnología",
+      "news": [
+        {
+          "title": "Apple retrasa el lanzamiento de las herramientas de IA para el Watch",
+          "link": "https://es.investing.com/news/stock-market-news/apple-retrasa-el-lanzamiento-de-las-herramientas-de-ia-para-el-watch-3964795",
+          "summary": "",
+          "published": "2026-12-14T20:37:14+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        },
+        {
+          "title": "Grupo Sanborns se beneficia de ventas de iPhone, e-commerce y festival del mollete",
+          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/grupo-sanborns-se-beneficia-de-ventas-de-iphone-e-commerce-y-festival-del-mollete/",
+          "summary": "La división comercial de Grupo Carso ve espacio para seguir expandiendo el margen EBITDA.",
+          "published": "2026-10-27T21:07:21+00:00",
+          "source_short": "BB Línea",
+          "source_scope": "México"
         }
       ]
     },
@@ -200,14 +232,6 @@
           "link": "https://www.bloomberglinea.com/latinoamerica/mexico/sheinbaum-espera-que-avance-la-colaboracion-de-pemex-y-petrobras-tras-elecciones-en-brasil/",
           "summary": "El objetivo es que Petrobras ayude a Pemex principalmente en la exploración de activos petroleros.",
           "published": "2026-10-21T19:04:25+00:00",
-          "source_short": "BB Línea",
-          "source_scope": "México"
-        },
-        {
-          "title": "Pemex reporta incendio en plataforma petrolera del Golfo de México",
-          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/pemex-reporta-incendio-en-plataforma-petrolera-del-golfo-de-mexico/",
-          "summary": "Embarcaciones contraincendios atienden la emergencia en una plataforma de Pemex en aguas mexicanas.",
-          "published": "2026-10-19T22:45:16+00:00",
           "source_short": "BB Línea",
           "source_scope": "México"
         }
@@ -304,30 +328,6 @@
           "link": "https://www.bloomberglinea.com/latinoamerica/mexico/sheinbaum-espera-que-avance-la-colaboracion-de-pemex-y-petrobras-tras-elecciones-en-brasil/",
           "summary": "El objetivo es que Petrobras ayude a Pemex principalmente en la exploración de activos petroleros.",
           "published": "2026-10-21T19:04:25+00:00",
-          "source_short": "BB Línea",
-          "source_scope": "México"
-        }
-      ]
-    },
-    {
-      "ticker": "JPM",
-      "name": "JPMorgan Chase",
-      "exchange": "NYSE",
-      "sector": "Banca",
-      "news": [
-        {
-          "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-          "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
-          "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
-          "published": "2026-12-09T14:35:28+00:00",
-          "source_short": "CNBC",
-          "source_scope": "Internacional"
-        },
-        {
-          "title": "Danesa CIP invertirá US$1.500 millones en dos proyectos de energía solar propuestos por el Gobierno de México",
-          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/danesa-cip-invertira-us1500-millones-en-dos-proyectos-de-energia-solar-propuestos-por-el-gobierno-de-mexico/",
-          "summary": "BNP Paribas, JPMorgan Chase Bank, Natixis CIB, Santander y Scotiabank aportaron financiamiento por US$990 millones para uno de los proyectos solares de CIP.",
-          "published": "2026-11-30T13:08:06+00:00",
           "source_short": "BB Línea",
           "source_scope": "México"
         }
@@ -574,22 +574,6 @@
       ]
     },
     {
-      "ticker": "AAPL",
-      "name": "Apple",
-      "exchange": "NASDAQ",
-      "sector": "Tecnología",
-      "news": [
-        {
-          "title": "Grupo Sanborns se beneficia de ventas de iPhone, e-commerce y festival del mollete",
-          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/grupo-sanborns-se-beneficia-de-ventas-de-iphone-e-commerce-y-festival-del-mollete/",
-          "summary": "La división comercial de Grupo Carso ve espacio para seguir expandiendo el margen EBITDA.",
-          "published": "2026-10-27T21:07:21+00:00",
-          "source_short": "BB Línea",
-          "source_scope": "México"
-        }
-      ]
-    },
-    {
       "ticker": "AMXB.MX",
       "name": "América Móvil",
       "exchange": "BMV",
@@ -688,65 +672,29 @@
   ],
   "sin_accion": [
     {
-      "title": "Las bolsas europeas rebotan: Wall Street en foco tras la Fed",
-      "link": "https://es.investing.com/news/stock-market-news/bolsas-europeas-rebotan-wall-street-en-foco-tras-la-fed-3963943",
+      "title": "The ‘stunning’ failure of a stroke-prevention drug is rippling across several biopharma stocks",
+      "link": "https://www.marketwatch.com/story/the-stunning-failure-of-a-stroke-prevention-drug-is-rippling-across-several-biopharma-stocks-bf93c94e?mod=mw_rss_topstories",
+      "summary": "Shares of Bristol-Myers Squibb closed 8.4% lower on Monday.",
+      "published": "2026-12-14T21:13:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Roblox amplía su publicidad con nuevos anuncios de vídeo en móvil",
+      "link": "https://es.investing.com/news/stock-market-news/roblox-amplia-su-publicidad-con-nuevos-anuncios-de-video-en-movil-3964810",
       "summary": "",
-      "published": "2026-12-14T09:23:44+00:00",
+      "published": "2026-12-14T21:04:00+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Latecoere advierte de menores beneficios en 2026 por la inflación",
-      "link": "https://es.investing.com/news/stock-market-news/latecoere-advierte-de-menores-beneficios-en-2026-por-la-inflacion-93CH-3963941",
+      "title": "Liderazgo en 2027: el reto de avanzar con la inteligencia artificial sin perder el criterio humano",
+      "link": "https://es.investing.com/news/stock-market-news/liderazgo-en-2027-el-reto-de-avanzar-con-la-inteligencia-artificial-sin-perder-el-criterio-humano-3964807",
       "summary": "",
-      "published": "2026-12-14T09:23:37+00:00",
+      "published": "2026-12-14T21:03:42+00:00",
       "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Barclays sube los autos europeos a Neutral en una revisión de ratings para 2027",
-      "link": "https://es.investing.com/news/stock-market-news/barclays-sube-los-autos-europeos-a-neutral-en-una-revision-de-ratings-para-2027-3963949",
-      "summary": "",
-      "published": "2026-12-14T09:21:28+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de Latecoere?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-latecoere-93CH-3963931",
-      "summary": "",
-      "published": "2026-12-14T09:12:37+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "¿Qué revelan las conferencias de resultados del tercer trimestre sobre la salud corporativa de EE.UU.?",
-      "link": "https://es.investing.com/news/stock-market-news/que-revelan-las-conferencias-de-resultados-del-tercer-trimestre-sobre-la-salud-corporativa-de-eeuu-3963921",
-      "summary": "",
-      "published": "2026-12-14T09:02:13+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Fármaco contra el cáncer de AbbVie y Genmab reduce el riesgo en linfoma",
-      "link": "https://es.investing.com/news/stock-market-news/farmaco-contra-el-cancer-de-abbvie-y-genmab-reduce-el-riesgo-en-linfoma-93CH-3963906",
-      "summary": "",
-      "published": "2026-12-14T08:59:08+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
-      "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
-      "summary": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
-      "published": "2026-12-13T22:47:31+00:00",
-      "source_short": "CNBC",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -754,53 +702,125 @@
       "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
       "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
       "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
-      "published": "2026-12-13T18:15:00+00:00",
+      "published": "2026-12-14T21:01:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
-      "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
-      "summary": "“My wife loves it and calls it her happy place.”",
-      "published": "2026-12-13T18:00:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
-      "link": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
-      "summary": "“I finally decided on two separate brokerage accounts.”",
-      "published": "2026-12-13T17:30:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
+      "title": "Sheinbaum y Takaichi se reúnen en G20 y acuerdan crear la Comisión México-Japón 2050",
+      "link": "https://www.bloomberglinea.com/latinoamerica/mexico/sheinbaum-y-takaichi-se-reunen-en-g20-y-acuerdan-crear-la-comision-mexico-japon-2050/",
+      "summary": "La presidenta mexicana y la primera ministra japonesa coincidieron en profundizar la cooperación en seguridad económica mediante el Diálogo Económico de Alto Nivel México-Japón y otros mecanismos bilaterales.",
+      "published": "2026-12-14T21:00:46+00:00",
+      "source_short": "BB Línea",
+      "source_scope": "México",
       "tickers": []
     },
     {
       "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
       "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
       "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
-      "published": "2026-12-13T17:00:00+00:00",
+      "published": "2026-12-14T20:30:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
-      "link": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
-      "summary": "“We have been under a rate lock with a major car-insurance company for a couple of years.”",
-      "published": "2026-12-13T16:25:00+00:00",
+      "title": "Retirement-services company Athene is latest victim of sweeping cyberattacks compromising personal data",
+      "link": "https://www.marketwatch.com/story/retirement-services-company-athene-is-latest-victim-of-sweeping-cyberattacks-compromising-personal-data-99e1c6d1?mod=mw_rss_topstories",
+      "summary": "Targets have ranged from state unemployment systems to NASA",
+      "published": "2026-12-14T20:25:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
-      "link": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
-      "summary": "Why are Federal Reserve officials suddenly talking and acting so aggressively after more than a year of stubbornly high U.S. inflation? In two words, spillover effects.",
-      "published": "2026-12-13T15:56:00+00:00",
+      "title": "Here’s how we will know if U.S. inflation is starting to slow",
+      "link": "https://www.marketwatch.com/story/heres-how-we-will-know-if-know-u-s-inflation-is-starting-to-slow-d36c927b?mod=mw_rss_topstories",
+      "summary": "If inflation in the U.S. starts to cool off, the first signs should appear in the wholesale prices that businesses pays for supplies. Just don’t expect much evidence of that before the end of the year.",
+      "published": "2026-12-14T20:24:00+00:00",
       "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Applied Digital demanda al CRO de Nscale por robo de secretos comerciales",
+      "link": "https://es.investing.com/news/stock-market-news/applied-digital-demanda-al-director-de-ingresos-de-nscale-por-robo-de-secretos-comerciales-3964786",
+      "summary": "",
+      "published": "2026-12-14T20:20:59+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "My late mother promised me her jewelry 10 years ago — now my sister wants ‘proof.’ What can I do?",
+      "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+      "summary": "‘I left the jewelry box at my father’s house for personal reasons’",
+      "published": "2026-12-14T20:15:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Chipotle reduce pérdidas tras prometer retirar superficies antiadherentes",
+      "link": "https://es.investing.com/news/stock-market-news/chipotle-reduce-perdidas-tras-prometer-retirar-superficies-antiadherentes-3964780",
+      "summary": "",
+      "published": "2026-12-14T20:01:40+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Los rendimientos canadienses caen tras datos de IPC mejores de lo esperado",
+      "link": "https://es.investing.com/news/stock-market-news/los-rendimientos-canadienses-caen-tras-datos-de-ipc-mejores-de-lo-esperado-3964777",
+      "summary": "",
+      "published": "2026-12-14T19:53:41+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "¿Por qué las acciones de Principal Financial se disparan hoy?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-principal-financial-se-disparan-hoy-93CH-3964773",
+      "summary": "",
+      "published": "2026-12-14T19:47:45+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+      "link": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+      "summary": "Musalem spoke Monday to CNBC and voiced a hawkish tone on inflation.",
+      "published": "2026-12-14T14:31:33+00:00",
+      "source_short": "CNBC",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
+      "link": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
+      "summary": "The Justice Department is slated to be at Lisa Cook’s hearing Monday. But it isn’t pursuing a case against her.",
+      "published": "2026-12-14T14:21:00+00:00",
+      "source_short": "CNBC",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
+      "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+      "summary": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
+      "published": "2026-12-14T13:08:20+00:00",
+      "source_short": "CNBC",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
+      "link": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
+      "summary": "India's retail inflation is expected to remain above the central bank's threshold of 6% for three consecutive quarters, and could lead to two more rate hikes.",
+      "published": "2026-12-14T11:07:32+00:00",
+      "source_short": "CNBC",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -872,33 +892,6 @@
       "link": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
       "summary": "The U.S. budget hole grew deeper in November, putting the deficit at more than half a trillion dollars just two months into the fiscal year.",
       "published": "2026-12-10T19:51:51+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
-      "link": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
-      "summary": "Implan estimates fewer entry-level hires in AI-exposed fields could reduce U.S. GDP by about $11 billion a year.",
-      "published": "2026-12-10T16:51:27+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-      "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-      "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
-      "published": "2026-12-10T15:04:52+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
-      "link": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
-      "summary": "U.S. retail sales rose 0.2% in November and 3.4% from a year earlier as holiday shopping began, according to the CNBC/NRF Retail Monitor.",
-      "published": "2026-12-10T12:52:50+00:00",
       "source_short": "CNBC",
       "source_scope": "Internacional",
       "tickers": []
@@ -1001,20 +994,11 @@
       "source_short": "BB Línea",
       "source_scope": "México",
       "tickers": []
-    },
-    {
-      "title": "México instala comisión para decidir salario mínimo de 2027: con estas propuestas inicia la discusión",
-      "link": "https://www.bloomberglinea.com/latinoamerica/mexico/mexico-instala-comision-para-decidir-salario-minimo-de-2027-con-estas-propuestas-inicia-la-discusion/",
-      "summary": "El Consejo de Representantes de la Conasami inició el proceso de fijación de los salarios mínimos generales y profesionales que estarán vigentes a partir del 1 de enero de 2027.",
-      "published": "2026-11-27T02:45:07+00:00",
-      "source_short": "BB Línea",
-      "source_scope": "México",
-      "tickers": []
     }
   ],
   "totales": {
     "articulos": 178,
-    "acciones_con_noticias": 28,
+    "acciones_con_noticias": 26,
     "sin_accion": 36
   }
 }
