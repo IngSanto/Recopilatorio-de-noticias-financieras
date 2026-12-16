@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T09:34:08.118382+00:00",
+  "generated_at": "2026-12-16T15:35:06.421826+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -9,7 +9,7 @@
       "lang": "es",
       "site_url": "https://www.bloomberglinea.com/latinoamerica/mexico/",
       "article_count": 100,
-      "ventana_horas": 9406.8,
+      "ventana_horas": 9430.3,
       "ok": true
     },
     {
@@ -20,7 +20,7 @@
       "lang": "es",
       "site_url": "https://es.investing.com/news/stock-market-news",
       "article_count": 10,
-      "ventana_horas": 0.8,
+      "ventana_horas": 0.3,
       "ok": true
     },
     {
@@ -64,63 +64,135 @@
       "lang": "en",
       "site_url": "https://www.marketwatch.com/",
       "article_count": 10,
-      "ventana_horas": 12.0,
+      "ventana_horas": 1.8,
       "ok": true
     }
   ],
   "tickers": [
     {
-      "ticker": "NVDA",
-      "name": "Nvidia",
+      "ticker": "AAPL",
+      "name": "Apple",
       "exchange": "NASDAQ",
-      "sector": "Semiconductores",
+      "sector": "Tecnología",
       "news": [
         {
-          "title": "Tribunal de la UE falla a favor de Nvidia en caso antimonopolio",
-          "link": "https://es.investing.com/news/stock-market-news/tribunal-de-la-ue-falla-a-favor-de-nvidia-en-caso-antimonopolio-93CH-3966902",
-          "summary": "",
-          "published": "2026-12-16T08:42:25+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        },
-        {
-          "title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
-          "link": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
-          "summary": "Analysts recommend patience as Nvidia’s stock gets swept up in a tug-of-war between risks and business fundamentals.",
-          "published": "2026-12-16T01:35:00+00:00",
+          "title": "Micron’s stock zooms as the company reveals an $8.5 billion chip deal with Apple",
+          "link": "https://www.marketwatch.com/story/microns-stock-zooms-higher-as-the-company-reveals-an-8-5-billion-chip-deal-with-apple-1fe7bc7a?mod=mw_rss_topstories",
+          "summary": "The iPhone maker has said that rising memory-chip costs have weighed on profitability.",
+          "published": "2026-12-16T14:43:00+00:00",
           "source_short": "MarketW",
           "source_scope": "Internacional"
         },
         {
-          "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-          "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-          "summary": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
-          "published": "2026-12-04T22:49:18+00:00",
-          "source_short": "CNBC",
+          "title": "Microsoft, Apple and Alphabet need new dividend playbooks for the AI age, analyst says",
+          "link": "https://www.marketwatch.com/story/microsoft-apple-and-alphabet-need-new-dividend-playbooks-for-the-ai-age-analyst-says-932ab67c?mod=mw_rss_topstories",
+          "summary": "“The world has changed, and Big Tech dividend policy should change with it,” notes an analyst at DataTrek.",
+          "published": "2026-12-16T14:32:00+00:00",
+          "source_short": "MarketW",
+          "source_scope": "Internacional"
+        },
+        {
+          "title": "Grupo Sanborns se beneficia de ventas de iPhone, e-commerce y festival del mollete",
+          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/grupo-sanborns-se-beneficia-de-ventas-de-iphone-e-commerce-y-festival-del-mollete/",
+          "summary": "La división comercial de Grupo Carso ve espacio para seguir expandiendo el margen EBITDA.",
+          "published": "2026-10-27T21:07:21+00:00",
+          "source_short": "BB Línea",
+          "source_scope": "México"
+        }
+      ]
+    },
+    {
+      "ticker": "DIS",
+      "name": "Disney",
+      "exchange": "NYSE",
+      "sector": "Medios",
+      "news": [
+        {
+          "title": "¿Por qué cae hoy la acción de Walt Disney?",
+          "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-walt-disney-93CH-3967787",
+          "summary": "",
+          "published": "2026-12-16T15:07:08+00:00",
+          "source_short": "Investing",
           "source_scope": "Internacional"
         }
       ]
     },
     {
-      "ticker": "GS",
-      "name": "Goldman Sachs",
-      "exchange": "NYSE",
-      "sector": "Banca",
+      "ticker": "AVGO",
+      "name": "Broadcom",
+      "exchange": "NASDAQ",
+      "sector": "Semiconductores",
       "news": [
         {
-          "title": "Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so.",
-          "link": "https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8?mod=mw_rss_topstories",
-          "summary": "The Goldman Sachs economics team stood nearly alone among its Wall Street rivals in insisting the Federal Reserve would raise interest rates just once more next year, even as the central bank’s own members projected two or possibly three more increases next year.",
-          "published": "2026-12-16T09:23:00+00:00",
+          "title": "¿Por qué sube hoy la acción de Broadcom?",
+          "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-broadcom-93CH-3967785",
+          "summary": "",
+          "published": "2026-12-16T15:06:13+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "ORCL",
+      "name": "Oracle",
+      "exchange": "NYSE",
+      "sector": "Tecnología",
+      "news": [
+        {
+          "title": "¿Por qué sube hoy la acción de Oracle?",
+          "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-oracle-93CH-3967779",
+          "summary": "",
+          "published": "2026-12-16T15:03:27+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "MU",
+      "name": "Micron",
+      "exchange": "NASDAQ",
+      "sector": "Semiconductores",
+      "news": [
+        {
+          "title": "Micron’s stock zooms as the company reveals an $8.5 billion chip deal with Apple",
+          "link": "https://www.marketwatch.com/story/microns-stock-zooms-higher-as-the-company-reveals-an-8-5-billion-chip-deal-with-apple-1fe7bc7a?mod=mw_rss_topstories",
+          "summary": "The iPhone maker has said that rising memory-chip costs have weighed on profitability.",
+          "published": "2026-12-16T14:43:00+00:00",
           "source_short": "MarketW",
           "source_scope": "Internacional"
-        },
+        }
+      ]
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft",
+      "exchange": "NASDAQ",
+      "sector": "Tecnología",
+      "news": [
         {
-          "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-          "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
-          "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
-          "published": "2026-12-09T14:35:28+00:00",
-          "source_short": "CNBC",
+          "title": "Microsoft, Apple and Alphabet need new dividend playbooks for the AI age, analyst says",
+          "link": "https://www.marketwatch.com/story/microsoft-apple-and-alphabet-need-new-dividend-playbooks-for-the-ai-age-analyst-says-932ab67c?mod=mw_rss_topstories",
+          "summary": "“The world has changed, and Big Tech dividend policy should change with it,” notes an analyst at DataTrek.",
+          "published": "2026-12-16T14:32:00+00:00",
+          "source_short": "MarketW",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet (Google)",
+      "exchange": "NASDAQ",
+      "sector": "Tecnología",
+      "news": [
+        {
+          "title": "Microsoft, Apple and Alphabet need new dividend playbooks for the AI age, analyst says",
+          "link": "https://www.marketwatch.com/story/microsoft-apple-and-alphabet-need-new-dividend-playbooks-for-the-ai-age-analyst-says-932ab67c?mod=mw_rss_topstories",
+          "summary": "“The world has changed, and Big Tech dividend policy should change with it,” notes an analyst at DataTrek.",
+          "published": "2026-12-16T14:32:00+00:00",
+          "source_short": "MarketW",
           "source_scope": "Internacional"
         }
       ]
@@ -390,6 +462,22 @@
       ]
     },
     {
+      "ticker": "GS",
+      "name": "Goldman Sachs",
+      "exchange": "NYSE",
+      "sector": "Banca",
+      "news": [
+        {
+          "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+          "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+          "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
+          "published": "2026-12-09T14:35:28+00:00",
+          "source_short": "CNBC",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
       "ticker": "BAC",
       "name": "Bank of America",
       "exchange": "NYSE",
@@ -402,6 +490,22 @@
           "published": "2026-12-07T13:39:06+00:00",
           "source_short": "BB Línea",
           "source_scope": "México"
+        }
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "name": "Nvidia",
+      "exchange": "NASDAQ",
+      "sector": "Semiconductores",
+      "news": [
+        {
+          "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+          "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+          "summary": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
+          "published": "2026-12-04T22:49:18+00:00",
+          "source_short": "CNBC",
+          "source_scope": "Internacional"
         }
       ]
     },
@@ -550,22 +654,6 @@
       ]
     },
     {
-      "ticker": "AAPL",
-      "name": "Apple",
-      "exchange": "NASDAQ",
-      "sector": "Tecnología",
-      "news": [
-        {
-          "title": "Grupo Sanborns se beneficia de ventas de iPhone, e-commerce y festival del mollete",
-          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/grupo-sanborns-se-beneficia-de-ventas-de-iphone-e-commerce-y-festival-del-mollete/",
-          "summary": "La división comercial de Grupo Carso ve espacio para seguir expandiendo el margen EBITDA.",
-          "published": "2026-10-27T21:07:21+00:00",
-          "source_short": "BB Línea",
-          "source_scope": "México"
-        }
-      ]
-    },
-    {
       "ticker": "AMXB.MX",
       "name": "América Móvil",
       "exchange": "BMV",
@@ -616,84 +704,120 @@
   ],
   "sin_accion": [
     {
-      "title": "¿Por qué cae hoy la acción de HELLA?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-hella-93CH-3966953",
+      "title": "Rand Paul’s new proposal: No Social Security for the children of rich people",
+      "link": "https://www.marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556?mod=mw_rss_topstories",
+      "summary": "The Kentucky senator said some children, such as those from low-income households or who have disabilities, would be exempt.",
+      "published": "2026-12-16T15:32:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Not-so-merry Christmas? U.S. economy appears to stumble at the end of the year.",
+      "link": "https://www.marketwatch.com/story/not-so-merry-christmas-u-s-economy-appears-to-stumble-at-the-end-of-the-year-db55f113?mod=mw_rss_topstories",
+      "summary": "Did the U.S. economy just suffer a big hiccup in the final month of 2026? A pair of new surveys of top business executives found a glum mood at the end of the year.",
+      "published": "2026-12-16T15:28:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "La acción de SEALSQ cae un 25% tras una oferta de acciones por 150 millones de dólares",
+      "link": "https://es.investing.com/news/stock-market-news/la-accion-de-sealsq-cae-un-25-tras-una-oferta-de-acciones-por-150-millones-de-dolares-3967816",
       "summary": "",
-      "published": "2026-12-16T09:16:54+00:00",
+      "published": "2026-12-16T15:21:31+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "¿Por qué cae hoy la acción de Forvia?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-forvia-93CH-3966952",
+      "title": "Goldman sube la recomendación de Cleveland-Cliffs y ve más recorrido en el ciclo del acero",
+      "link": "https://es.investing.com/news/stock-market-news/goldman-sube-la-recomendacion-de-clevelandcliffs-y-ve-mas-recorrido-en-el-ciclo-del-acero-3967811",
       "summary": "",
-      "published": "2026-12-16T09:14:47+00:00",
+      "published": "2026-12-16T15:20:13+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Forvia recorta previsión de margen por costes en Hella y cae en bolsa",
-      "link": "https://es.investing.com/news/stock-market-news/forvia-recorta-prevision-de-margen-por-costes-en-hella-y-cae-en-bolsa-3966944",
+      "title": "Se informa que OpenAI enfrenta resistencia bancaria para ampliar su crédito",
+      "link": "https://es.investing.com/news/stock-market-news/se-informa-que-openai-enfrenta-resistencia-bancaria-para-ampliar-su-credito-3967803",
       "summary": "",
-      "published": "2026-12-16T09:00:03+00:00",
+      "published": "2026-12-16T15:16:04+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "¿Por qué se dispara hoy la acción de Gerresheimer?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-gerresheimer-93CH-3966924",
+      "title": "¿Por qué las acciones de Lam Research se disparan hoy?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-lam-research-se-disparan-hoy-93CH-3967797",
       "summary": "",
-      "published": "2026-12-16T08:48:54+00:00",
+      "published": "2026-12-16T15:13:48+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "+66%, +59%, +53% de potencial alcista: estas gangas seleccionadas por IA son vacas lecheras rentables",
-      "link": "https://es.investing.com/news/stock-market-news/66-59-53-de-potencial-alcista-estas-gangas-seleccionadas-por-ia-son-rentables-maquinas-de-generar-caja-3966940",
+      "title": "¿Por qué se dispara hoy la acción de Western Digital?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-western-digital-93CH-3967796",
       "summary": "",
-      "published": "2026-12-16T08:46:33+00:00",
+      "published": "2026-12-16T15:12:54+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "¿Puede el mundo reducir su dependencia del Estrecho de Ormuz?",
-      "link": "https://es.investing.com/news/stock-market-news/puede-el-mundo-reducir-su-dependencia-del-estrecho-de-ormuz-3966923",
+      "title": "¿Por qué las acciones de Seagate Tecnología suben con fuerza hoy?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-seagate-tecnologia-suben-con-fuerza-hoy-93CH-3967795",
       "summary": "",
-      "published": "2026-12-16T08:46:07+00:00",
+      "published": "2026-12-16T15:10:59+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
+      "title": "Two battered silver miners are joining forces in a $2.6 billion deal. Here’s what it means for the beaten-down metal.",
+      "link": "https://www.marketwatch.com/story/two-battered-silver-miners-are-joining-forces-in-a-2-6-billion-deal-heres-what-it-means-for-the-beaten-down-metal-ab6c102d?mod=mw_rss_topstories",
+      "summary": "One of the world’s largest silver miners set plans to combine with another top-ten producer in a deal worth around $2.6 billion, after a year in which the stock prices of both have tumbled.",
+      "published": "2026-12-16T14:59:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
+      "link": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
+      "summary": "The economy is difficult for many young Americans right now, but they can still move up the net-worth ladder over time.",
+      "published": "2026-12-16T14:38:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
       "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
       "summary": "‘I left the jewelry box at my father’s house for personal reasons’",
-      "published": "2026-12-16T02:30:00+00:00",
+      "published": "2026-12-16T14:18:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
+      "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
       "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
       "summary": "“My career was in finance, so I am savvier than many about money.”",
-      "published": "2026-12-16T02:15:00+00:00",
+      "published": "2026-12-16T14:16:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Warren Buffett left 99% of his estate to charity — but that’s not even the most surprising part of his will",
-      "link": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
-      "summary": "The final tally of his estate reads much like his investment decisions.",
-      "published": "2026-12-16T02:00:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
+      "title": "México y EE.UU. estiran las negociaciones al último minuto del año para llegar a un acuerdo arancelario",
+      "link": "https://www.bloomberglinea.com/latinoamerica/mexico/mexico-y-eeuu-estiran-las-negociaciones-al-ultimo-minuto-del-ano-para-llegar-a-un-acuerdo-arancelario/",
+      "summary": "Trump y su embajador comercial, Jamieson Greer, se mostraron confiados de alcanzar un acuerdo con México en los próximos días.",
+      "published": "2026-12-16T12:17:29+00:00",
+      "source_short": "BB Línea",
+      "source_scope": "México",
       "tickers": []
     },
     {
@@ -702,33 +826,6 @@
       "summary": "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations.",
       "published": "2026-12-16T01:30:39+00:00",
       "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
-      "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-      "summary": "“She makes $40,000 a year, and I make close to $150,000.”",
-      "published": "2026-12-16T00:15:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Warren Buffett’s will: Radical transparency or TMI?",
-      "link": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
-      "summary": "When you’re planning for yourself, you might choose a trust instead to protect your heirs.",
-      "published": "2026-12-15T22:48:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Principal Financial’s 401(k) plans are back online following cybersecurity outage",
-      "link": "https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735?mod=mw_rss_topstories",
-      "summary": "Retirement customers are now able to conduct transactions after a cybersecurity incident locked thousands out of their accounts.",
-      "published": "2026-12-15T22:30:00+00:00",
-      "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -929,20 +1026,11 @@
       "source_short": "BB Línea",
       "source_scope": "México",
       "tickers": []
-    },
-    {
-      "title": "Costa Rica, México y Colombia, entre los países de la OCDE con inflación energética más baja",
-      "link": "https://www.bloomberglinea.com/latinoamerica/mexico/costa-rica-mexico-y-colombia-entre-los-paises-de-la-ocde-con-inflacion-energetica-mas-baja/",
-      "summary": "Los precios de la energía fueron el principal factor de la aceleración inflacionaria entre los países miembro de la OCDE.",
-      "published": "2026-12-01T11:56:53+00:00",
-      "source_short": "BB Línea",
-      "source_scope": "México",
-      "tickers": []
     }
   ],
   "totales": {
     "articulos": 177,
-    "acciones_con_noticias": 23,
+    "acciones_con_noticias": 29,
     "sin_accion": 36
   }
 }
