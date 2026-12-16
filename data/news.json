@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:44:42.785649+00:00",
+  "generated_at": "2026-12-16T09:34:08.118382+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -20,7 +20,7 @@
       "lang": "es",
       "site_url": "https://es.investing.com/news/stock-market-news",
       "article_count": 10,
-      "ventana_horas": 1.8,
+      "ventana_horas": 0.8,
       "ok": true
     },
     {
@@ -64,7 +64,7 @@
       "lang": "en",
       "site_url": "https://www.marketwatch.com/",
       "article_count": 10,
-      "ventana_horas": 5.4,
+      "ventana_horas": 12.0,
       "ok": true
     }
   ],
@@ -75,6 +75,14 @@
       "exchange": "NASDAQ",
       "sector": "Semiconductores",
       "news": [
+        {
+          "title": "Tribunal de la UE falla a favor de Nvidia en caso antimonopolio",
+          "link": "https://es.investing.com/news/stock-market-news/tribunal-de-la-ue-falla-a-favor-de-nvidia-en-caso-antimonopolio-93CH-3966902",
+          "summary": "",
+          "published": "2026-12-16T08:42:25+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        },
         {
           "title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
           "link": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
@@ -94,17 +102,25 @@
       ]
     },
     {
-      "ticker": "PFE",
-      "name": "Pfizer",
+      "ticker": "GS",
+      "name": "Goldman Sachs",
       "exchange": "NYSE",
-      "sector": "Salud",
+      "sector": "Banca",
       "news": [
         {
-          "title": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
-          "link": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories",
-          "summary": "The drug company expects lower-than-expected sales next year. Its stock is sliding.",
-          "published": "2026-12-15T21:08:00+00:00",
+          "title": "Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so.",
+          "link": "https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8?mod=mw_rss_topstories",
+          "summary": "The Goldman Sachs economics team stood nearly alone among its Wall Street rivals in insisting the Federal Reserve would raise interest rates just once more next year, even as the central bank’s own members projected two or possibly three more increases next year.",
+          "published": "2026-12-16T09:23:00+00:00",
           "source_short": "MarketW",
+          "source_scope": "Internacional"
+        },
+        {
+          "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+          "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+          "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
+          "published": "2026-12-09T14:35:28+00:00",
+          "source_short": "CNBC",
           "source_scope": "Internacional"
         }
       ]
@@ -374,22 +390,6 @@
       ]
     },
     {
-      "ticker": "GS",
-      "name": "Goldman Sachs",
-      "exchange": "NYSE",
-      "sector": "Banca",
-      "news": [
-        {
-          "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-          "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
-          "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
-          "published": "2026-12-09T14:35:28+00:00",
-          "source_short": "CNBC",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
       "ticker": "BAC",
       "name": "Bank of America",
       "exchange": "NYSE",
@@ -616,55 +616,55 @@
   ],
   "sin_accion": [
     {
-      "title": "¿Por qué caen hoy las acciones de Japan Tobacco?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-japan-tobacco-93CH-3966734",
+      "title": "¿Por qué cae hoy la acción de HELLA?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-hella-93CH-3966953",
       "summary": "",
-      "published": "2026-12-16T06:41:26+00:00",
+      "published": "2026-12-16T09:16:54+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Esta acción triplica su precio y lleva a su estrategia IA a batir el benchmark",
-      "link": "https://es.investing.com/news/stock-market-news/esta-accion-triplica-su-precio-y-lleva-a-su-estrategia-ia-a-batir-el-benchmark-3966723",
+      "title": "¿Por qué cae hoy la acción de Forvia?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-forvia-93CH-3966952",
       "summary": "",
-      "published": "2026-12-16T06:30:27+00:00",
+      "published": "2026-12-16T09:14:47+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "¿Por qué se desploma hoy la acción de CA Cultural Technology?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploma-hoy-la-accion-de-ca-cultural-technology-93CH-3966721",
+      "title": "Forvia recorta previsión de margen por costes en Hella y cae en bolsa",
+      "link": "https://es.investing.com/news/stock-market-news/forvia-recorta-prevision-de-margen-por-costes-en-hella-y-cae-en-bolsa-3966944",
       "summary": "",
-      "published": "2026-12-16T06:18:30+00:00",
+      "published": "2026-12-16T09:00:03+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "¿Por qué cae hoy la acción de Jiangsu Lettall Electronic?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-jiangsu-lettall-electronic-93CH-3966722",
+      "title": "¿Por qué se dispara hoy la acción de Gerresheimer?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-gerresheimer-93CH-3966924",
       "summary": "",
-      "published": "2026-12-16T06:18:30+00:00",
+      "published": "2026-12-16T08:48:54+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "BCE subirá tipos al 2,75%: qué esperar y dónde invertir",
-      "link": "https://es.investing.com/news/stock-market-news/bce-subira-tipos-al-275-que-esperar-y-donde-invertir-3966716",
+      "title": "+66%, +59%, +53% de potencial alcista: estas gangas seleccionadas por IA son vacas lecheras rentables",
+      "link": "https://es.investing.com/news/stock-market-news/66-59-53-de-potencial-alcista-estas-gangas-seleccionadas-por-ia-son-rentables-maquinas-de-generar-caja-3966940",
       "summary": "",
-      "published": "2026-12-16T06:16:51+00:00",
+      "published": "2026-12-16T08:46:33+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "La bolsa hoy: IBEX 35, Euro Dólar, pendientes del BCE, Bitcoin y VIX",
-      "link": "https://es.investing.com/news/stock-market-news/la-bolsa-hoy-ibex-35-euro-dolar-pendientes-del-bce-bitcoin-y-vix-3966712",
+      "title": "¿Puede el mundo reducir su dependencia del Estrecho de Ormuz?",
+      "link": "https://es.investing.com/news/stock-market-news/puede-el-mundo-reducir-su-dependencia-del-estrecho-de-ormuz-3966923",
       "summary": "",
-      "published": "2026-12-16T06:02:19+00:00",
+      "published": "2026-12-16T08:46:07+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
@@ -942,7 +942,7 @@
   ],
   "totales": {
     "articulos": 177,
-    "acciones_con_noticias": 24,
+    "acciones_con_noticias": 23,
     "sin_accion": 36
   }
 }
