@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:52:15.548815+00:00",
+  "generated_at": "2026-12-17T11:11:44.757538+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -9,7 +9,7 @@
       "lang": "es",
       "site_url": "https://www.bloomberglinea.com/latinoamerica/mexico/",
       "article_count": 100,
-      "ventana_horas": 9430.3,
+      "ventana_horas": 9452.1,
       "ok": true
     },
     {
@@ -20,7 +20,7 @@
       "lang": "es",
       "site_url": "https://es.investing.com/news/stock-market-news",
       "article_count": 10,
-      "ventana_horas": 3.4,
+      "ventana_horas": 0.9,
       "ok": true
     },
     {
@@ -31,7 +31,7 @@
       "lang": "en",
       "site_url": "https://www.cnbc.com/markets/",
       "article_count": 30,
-      "ventana_horas": 344.6,
+      "ventana_horas": 323.5,
       "ok": true
     },
     {
@@ -42,7 +42,7 @@
       "lang": "en",
       "site_url": "https://www.cnbc.com/finance/",
       "article_count": 30,
-      "ventana_horas": 323.8,
+      "ventana_horas": 324.9,
       "ok": true
     },
     {
@@ -64,7 +64,7 @@
       "lang": "en",
       "site_url": "https://www.marketwatch.com/",
       "article_count": 10,
-      "ventana_horas": 4.5,
+      "ventana_horas": 12.6,
       "ok": true
     }
   ],
@@ -75,6 +75,14 @@
       "exchange": "NYSE",
       "sector": "Banca",
       "news": [
+        {
+          "title": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
+          "link": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories",
+          "summary": "JPMorgan strategists led by Nikolaos Panigirtzoglou say the decline in bank and other cyclical stocks have raised questions about how much recession risk markets are currently pricing in.",
+          "published": "2026-12-17T09:51:00+00:00",
+          "source_short": "MarketW",
+          "source_scope": "Internacional"
+        },
         {
           "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
           "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
@@ -110,35 +118,19 @@
       ]
     },
     {
-      "ticker": "AMZN",
-      "name": "Amazon",
-      "exchange": "NASDAQ",
-      "sector": "Retail / Nube",
-      "news": [
-        {
-          "title": "Trump anuncia que Microsoft y Amazon se unen al acuerdo de IA de la Casa Blanca",
-          "link": "https://es.investing.com/news/stock-market-news/trump-anuncia-que-microsoft-y-amazon-se-unen-al-acuerdo-de-ia-de-la-casa-blanca-3968239",
-          "summary": "",
-          "published": "2026-12-17T01:01:37+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        },
-        {
-          "title": "Amazon nombra a la argentina Rocio Jalil como nueva directora en México",
-          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/amazon-nombra-a-la-argentina-rocio-jalil-como-nueva-directora-en-mexico/",
-          "summary": "El gigante del comercio electrónico dijo que su actual country manager en México, Pedro Huerta, asumirá un nuevo rol en EE.UU.",
-          "published": "2026-12-01T01:05:26+00:00",
-          "source_short": "BB Línea",
-          "source_scope": "México"
-        }
-      ]
-    },
-    {
       "ticker": "NVDA",
       "name": "Nvidia",
       "exchange": "NASDAQ",
       "sector": "Semiconductores",
       "news": [
+        {
+          "title": "Bessent: EE.UU. no venderá a China chips de IA más avanzados que el H200 de Nvidia",
+          "link": "https://es.investing.com/news/stock-market-news/bessent-eeuu-no-vendera-a-china-chips-de-ia-mas-avanzados-que-el-h200-de-nvidia-3968535",
+          "summary": "",
+          "published": "2026-12-17T10:27:54+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        },
         {
           "title": "Nvidia’s stock edges higher, but the company’s challenges are mounting",
           "link": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
@@ -158,40 +150,56 @@
       ]
     },
     {
-      "ticker": "AAPL",
-      "name": "Apple",
-      "exchange": "NASDAQ",
-      "sector": "Tecnología",
+      "ticker": "GS",
+      "name": "Goldman Sachs",
+      "exchange": "NYSE",
+      "sector": "Banca",
       "news": [
         {
-          "title": "These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says",
-          "link": "https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
-          "summary": "Apple’s stock could stand out in the event of an extreme AI downturn, according to Bernstein, but Seagate shares could also prove resilient.",
-          "published": "2026-12-16T21:13:00+00:00",
-          "source_short": "MarketW",
+          "title": "Goldman Sachs recorta el precio objetivo de EssilorLuxottica por menor crecimiento",
+          "link": "https://es.investing.com/news/stock-market-news/goldman-sachs-recorta-el-precio-objetivo-de-essilorluxottica-por-menor-crecimiento-93CH-3968494",
+          "summary": "",
+          "published": "2026-12-17T09:54:37+00:00",
+          "source_short": "Investing",
           "source_scope": "Internacional"
         },
         {
-          "title": "Grupo Sanborns se beneficia de ventas de iPhone, e-commerce y festival del mollete",
-          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/grupo-sanborns-se-beneficia-de-ventas-de-iphone-e-commerce-y-festival-del-mollete/",
-          "summary": "La división comercial de Grupo Carso ve espacio para seguir expandiendo el margen EBITDA.",
-          "published": "2026-10-27T21:07:21+00:00",
-          "source_short": "BB Línea",
-          "source_scope": "México"
+          "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+          "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+          "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
+          "published": "2026-12-09T14:35:28+00:00",
+          "source_short": "CNBC",
+          "source_scope": "Internacional"
         }
       ]
     },
     {
-      "ticker": "MSFT",
-      "name": "Microsoft",
-      "exchange": "NASDAQ",
-      "sector": "Tecnología",
+      "ticker": "UBS",
+      "name": "UBS",
+      "exchange": "NYSE",
+      "sector": "Banca",
       "news": [
         {
-          "title": "Trump anuncia que Microsoft y Amazon se unen al acuerdo de IA de la Casa Blanca",
-          "link": "https://es.investing.com/news/stock-market-news/trump-anuncia-que-microsoft-y-amazon-se-unen-al-acuerdo-de-ia-de-la-casa-blanca-3968239",
+          "title": "Por qué UBS prefiere acciones de la eurozona frente a las de EE.UU.",
+          "link": "https://es.investing.com/news/stock-market-news/por-que-ubs-prefiere-acciones-de-la-eurozona-frente-a-las-de-eeuu-3968546",
           "summary": "",
-          "published": "2026-12-17T01:01:37+00:00",
+          "published": "2026-12-17T10:37:53+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "STLA",
+      "name": "Stellantis",
+      "exchange": "NYSE",
+      "sector": "Automotriz",
+      "news": [
+        {
+          "title": "Stellantis retira 87.793 vehículos en EE.UU. por fallos en frenos y airbags",
+          "link": "https://es.investing.com/news/stock-market-news/stellantis-retira-87793-vehiculos-en-eeuu-por-fallos-en-frenos-y-airbags-93CH-3968517",
+          "summary": "",
+          "published": "2026-12-17T10:13:29+00:00",
           "source_short": "Investing",
           "source_scope": "Internacional"
         }
@@ -209,22 +217,6 @@
           "summary": "An analyst worries that IT teams could shift budget dollars away from Salesforce as they look to fund AI investments and meet growing cybersecurity needs.",
           "published": "2026-12-16T22:48:00+00:00",
           "source_short": "MarketW",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "AVGO",
-      "name": "Broadcom",
-      "exchange": "NASDAQ",
-      "sector": "Semiconductores",
-      "news": [
-        {
-          "title": "SpaceX se asocia con Broadcom para desarrollar un chip de IA personalizado",
-          "link": "https://es.investing.com/news/stock-market-news/spacex-se-asocia-con-broadcom-para-desarrollar-un-chip-de-ia-personalizado-3968138",
-          "summary": "",
-          "published": "2026-12-16T22:03:11+00:00",
-          "source_short": "Investing",
           "source_scope": "Internacional"
         }
       ]
@@ -414,30 +406,6 @@
       ]
     },
     {
-      "ticker": "AEROMEX.MX",
-      "name": "Aeroméxico",
-      "exchange": "BMV",
-      "sector": "Aerolíneas",
-      "news": [
-        {
-          "title": "Volaris, Aeroméxico y Viva advierten demoras y cancelaciones en vuelos por falla en EE.UU.",
-          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/volaris-aeromexico-y-viva-advierten-demoras-y-cancelaciones-en-vuelos-por-falla-en-eeuu/",
-          "summary": "Autoridades de EE.UU. pidieron que los aviones en aeropuertos mexicanos con vuelos programados a ese país se mantuvieran en tierra.",
-          "published": "2026-11-14T00:28:34+00:00",
-          "source_short": "BB Línea",
-          "source_scope": "México"
-        },
-        {
-          "title": "Acciones de Aeroméxico caen con fuerza tras sus resultados: qué decepcionó a Wall Street",
-          "link": "https://www.bloomberglinea.com/mercados/acciones-de-aeromexico-caen-con-fuerza-tras-sus-resultados-que-decepciono-a-wall-street/",
-          "summary": "Las perspectivas para el cierre del año decepcionaron, pero las recomendaciones de compra siguen dominando entre los analistas que cubren la aerolínea.",
-          "published": "2026-10-20T20:31:16+00:00",
-          "source_short": "BB Línea",
-          "source_scope": "México"
-        }
-      ]
-    },
-    {
       "ticker": "GCARSOA1.MX",
       "name": "Grupo Carso",
       "exchange": "BMV",
@@ -478,22 +446,6 @@
       ]
     },
     {
-      "ticker": "GS",
-      "name": "Goldman Sachs",
-      "exchange": "NYSE",
-      "sector": "Banca",
-      "news": [
-        {
-          "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-          "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
-          "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
-          "published": "2026-12-09T14:35:28+00:00",
-          "source_short": "CNBC",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
       "ticker": "BAC",
       "name": "Bank of America",
       "exchange": "NYSE",
@@ -522,6 +474,22 @@
           "published": "2026-12-03T16:13:18+00:00",
           "source_short": "CNBC",
           "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon",
+      "exchange": "NASDAQ",
+      "sector": "Retail / Nube",
+      "news": [
+        {
+          "title": "Amazon nombra a la argentina Rocio Jalil como nueva directora en México",
+          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/amazon-nombra-a-la-argentina-rocio-jalil-como-nueva-directora-en-mexico/",
+          "summary": "El gigante del comercio electrónico dijo que su actual country manager en México, Pedro Huerta, asumirá un nuevo rol en EE.UU.",
+          "published": "2026-12-01T01:05:26+00:00",
+          "source_short": "BB Línea",
+          "source_scope": "México"
         }
       ]
     },
@@ -590,6 +558,22 @@
       ]
     },
     {
+      "ticker": "AEROMEX.MX",
+      "name": "Aeroméxico",
+      "exchange": "BMV",
+      "sector": "Aerolíneas",
+      "news": [
+        {
+          "title": "Volaris, Aeroméxico y Viva advierten demoras y cancelaciones en vuelos por falla en EE.UU.",
+          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/volaris-aeromexico-y-viva-advierten-demoras-y-cancelaciones-en-vuelos-por-falla-en-eeuu/",
+          "summary": "Autoridades de EE.UU. pidieron que los aviones en aeropuertos mexicanos con vuelos programados a ese país se mantuvieran en tierra.",
+          "published": "2026-11-14T00:28:34+00:00",
+          "source_short": "BB Línea",
+          "source_scope": "México"
+        }
+      ]
+    },
+    {
       "ticker": "NU",
       "name": "Nubank",
       "exchange": "NYSE",
@@ -632,6 +616,22 @@
           "link": "https://www.bloomberglinea.com/latinoamerica/mexico/pemex-trabaja-con-bp-y-eni-en-exploracion-de-aguas-profundas-de-mexico/",
           "summary": "El objetivo de las alianzas estratégicas con empresas privadas es mantener la meta de producción de 1,8 millones de barriles diarios de crudo.",
           "published": "2026-11-10T15:28:43+00:00",
+          "source_short": "BB Línea",
+          "source_scope": "México"
+        }
+      ]
+    },
+    {
+      "ticker": "AAPL",
+      "name": "Apple",
+      "exchange": "NASDAQ",
+      "sector": "Tecnología",
+      "news": [
+        {
+          "title": "Grupo Sanborns se beneficia de ventas de iPhone, e-commerce y festival del mollete",
+          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/grupo-sanborns-se-beneficia-de-ventas-de-iphone-e-commerce-y-festival-del-mollete/",
+          "summary": "La división comercial de Grupo Carso ve espacio para seguir expandiendo el margen EBITDA.",
+          "published": "2026-10-27T21:07:21+00:00",
           "source_short": "BB Línea",
           "source_scope": "México"
         }
@@ -688,6 +688,105 @@
   ],
   "sin_accion": [
     {
+      "title": "¿Por qué sube hoy la acción de Harley-Davidson?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-harleydavidson-93CH-3968534",
+      "summary": "",
+      "published": "2026-12-17T10:24:27+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "¿Por qué sube hoy la acción de Devon Energy?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-devon-energy-93CH-3968533",
+      "summary": "",
+      "published": "2026-12-17T10:20:54+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "¿Por qué suben hoy las acciones de Arhaus?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-suben-hoy-las-acciones-de-arhaus-93CH-3968531",
+      "summary": "",
+      "published": "2026-12-17T10:19:05+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de SolarEdge Technologies?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-solaredge-technologies-93CH-3968529",
+      "summary": "",
+      "published": "2026-12-17T10:18:47+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "‘I can afford it’: My brother asked me for $2,000 to buy his children Christmas gifts. Do I say yes?",
+      "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+      "summary": "“My wife thinks I would be foolish to give him the money.”",
+      "published": "2026-12-17T10:15:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "La oferta extendida del Cyber Monday termina hoy: 55% de descuento en InvestingPro",
+      "link": "https://es.investing.com/news/stock-market-news/la-oferta-extendida-del-cyber-monday-termina-hoy-55-de-descuento-en-investingpro-3962273",
+      "summary": "",
+      "published": "2026-12-17T10:00:10+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Ramírez de la O sugiere a Sheinbaum control de productos chinos para dar seguridad a EE.UU.",
+      "link": "https://www.bloomberglinea.com/latinoamerica/mexico/ramirez-de-la-o-sugiere-a-sheinbaum-control-de-productos-chinos-para-dar-seguridad-a-eeuu/",
+      "summary": "El exsecretario de Hacienda consideró que México debe adaptarse a los nuevos retos y comprender que las condiciones para pertenecer al T-MEC son más exigentes.",
+      "published": "2026-12-17T10:00:00+00:00",
+      "source_short": "BB Línea",
+      "source_scope": "México",
+      "tickers": []
+    },
+    {
+      "title": "Citi recorta el precio objetivo de las acciones de Kioxia",
+      "link": "https://es.investing.com/news/stock-market-news/citi-recorta-el-precio-objetivo-de-las-acciones-de-kioxia-93CH-3968482",
+      "summary": "",
+      "published": "2026-12-17T09:42:58+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
+      "link": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
+      "summary": "New Delhi has been aggressively working to pivot the Indian economy toward exports, diversifying it from domestic consumption-led growth.",
+      "published": "2026-12-17T08:56:23+00:00",
+      "source_short": "CNBC",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
+      "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+      "summary": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
+      "published": "2026-12-17T05:07:40+00:00",
+      "source_short": "CNBC",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+      "link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+      "summary": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
+      "published": "2026-12-17T03:52:12+00:00",
+      "source_short": "CNBC",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
       "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
       "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
       "summary": "“I cannot get my head around spending.”",
@@ -715,15 +814,6 @@
       "tickers": []
     },
     {
-      "title": "Los futuros de las acciones de EE.UU. suben tras el rebote tecnológico",
-      "link": "https://es.investing.com/news/stock-market-news/los-futuros-de-las-acciones-de-eeuu-suben-tras-el-rebote-tecnologico-3968222",
-      "summary": "",
-      "published": "2026-12-17T00:15:48+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
       "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
       "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
       "summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
@@ -742,56 +832,11 @@
       "tickers": []
     },
     {
-      "title": "SS&C, Miami International y KBR suben por cambios en índices de S&P",
-      "link": "https://es.investing.com/news/stock-market-news/ssc-miami-international-y-kbr-suben-por-cambios-en-indices-de-sp-3968191",
-      "summary": "",
-      "published": "2026-12-16T23:08:46+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
       "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
       "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
       "summary": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
       "published": "2026-12-16T22:44:02+00:00",
       "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Las acciones de HBT Financial suben tras aprobar recompra de 30 millones",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-hbt-financial-suben-tras-aprobar-recompra-de-30-millones-3968165",
-      "summary": "",
-      "published": "2026-12-16T22:33:28+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Las acciones de Zeta Global suben tras programa de recompra de 400 millones de dólares",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-zeta-global-suben-tras-programa-de-recompra-de-400-millones-de-dolares-3968161",
-      "summary": "",
-      "published": "2026-12-16T22:30:26+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Las acciones de Rezolute suben tras éxito de ersodetug en Fase 3",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-rezolute-suben-tras-exito-de-ersodetug-en-fase-3-3968158",
-      "summary": "",
-      "published": "2026-12-16T22:28:56+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Las acciones de Fluor suben tras ganar contrato de refinería en Azerbaiyán",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-fluor-suben-tras-ganar-contrato-de-refineria-en-azerbaiyan-3968157",
-      "summary": "",
-      "published": "2026-12-16T22:27:35+00:00",
-      "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -809,15 +854,6 @@
       "link": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
       "summary": "The S&P 500 is down around 5% so far this month",
       "published": "2026-12-16T21:41:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
-      "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-      "summary": "“She makes $40,000 a year, and I make close to $150,000.”",
-      "published": "2026-12-16T21:00:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
@@ -886,15 +922,6 @@
       "tickers": []
     },
     {
-      "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
-      "link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
-      "summary": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy.",
-      "published": "2026-12-15T03:30:00+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
       "title": "Coalition of 24 states seek to halt federal regulator’s prediction market rule",
       "link": "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html",
       "summary": "It comes after the Commodity Futures Trading Commission finalized a rule related to prediction markets earlier this month.",
@@ -910,24 +937,6 @@
       "published": "2026-12-14T21:00:46+00:00",
       "source_short": "BB Línea",
       "source_scope": "México",
-      "tickers": []
-    },
-    {
-      "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
-      "link": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
-      "summary": "Musalem spoke Monday to CNBC and voiced a hawkish tone on inflation.",
-      "published": "2026-12-14T14:31:33+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
-      "link": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
-      "summary": "The Justice Department is slated to be at Lisa Cook’s hearing Monday. But it isn’t pursuing a case against her.",
-      "published": "2026-12-14T14:21:00+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
       "tickers": []
     },
     {
@@ -998,15 +1007,6 @@
       "link": "https://www.bloomberglinea.com/latinoamerica/mexico/estados-unidos-importa-75-menos-de-petroleo-mexicano-en-la-ultima-semana-de-noviembre/",
       "summary": "Las importaciones semanales de crudo desde México fueron de 73.000 barriles diarios durante la semana del 21 al 27 de noviembre de 2026.",
       "published": "2026-12-02T19:52:00+00:00",
-      "source_short": "BB Línea",
-      "source_scope": "México",
-      "tickers": []
-    },
-    {
-      "title": "México discute aumento del salario mínimo 2027 con pronósticos de empleo a la baja",
-      "link": "https://www.bloomberglinea.com/latinoamerica/mexico/mexico-discute-aumento-del-salario-minimo-2027-con-pronosticos-de-empleo-a-la-baja/",
-      "summary": "Banxico actualizó su pronóstico de creación de empleos para cierre de año y en su nuevo estimado ve menos generación de puestos de trabajo formales.",
-      "published": "2026-12-02T11:52:45+00:00",
       "source_short": "BB Línea",
       "source_scope": "México",
       "tickers": []
