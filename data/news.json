@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:53:11.976563+00:00",
+  "generated_at": "2026-12-17T01:52:15.548815+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -20,7 +20,7 @@
       "lang": "es",
       "site_url": "https://es.investing.com/news/stock-market-news",
       "article_count": 10,
-      "ventana_horas": 2.3,
+      "ventana_horas": 3.4,
       "ok": true
     },
     {
@@ -31,7 +31,7 @@
       "lang": "en",
       "site_url": "https://www.cnbc.com/markets/",
       "article_count": 30,
-      "ventana_horas": 328.2,
+      "ventana_horas": 344.6,
       "ok": true
     },
     {
@@ -42,7 +42,7 @@
       "lang": "en",
       "site_url": "https://www.cnbc.com/finance/",
       "article_count": 30,
-      "ventana_horas": 321.1,
+      "ventana_horas": 323.8,
       "ok": true
     },
     {
@@ -64,7 +64,7 @@
       "lang": "en",
       "site_url": "https://www.marketwatch.com/",
       "article_count": 10,
-      "ventana_horas": 3.2,
+      "ventana_horas": 4.5,
       "ok": true
     }
   ],
@@ -79,7 +79,7 @@
           "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
           "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
           "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
-          "published": "2026-12-16T20:13:36+00:00",
+          "published": "2026-12-16T23:48:39+00:00",
           "source_short": "CNBC",
           "source_scope": "Internacional"
         },
@@ -110,6 +110,54 @@
       ]
     },
     {
+      "ticker": "AMZN",
+      "name": "Amazon",
+      "exchange": "NASDAQ",
+      "sector": "Retail / Nube",
+      "news": [
+        {
+          "title": "Trump anuncia que Microsoft y Amazon se unen al acuerdo de IA de la Casa Blanca",
+          "link": "https://es.investing.com/news/stock-market-news/trump-anuncia-que-microsoft-y-amazon-se-unen-al-acuerdo-de-ia-de-la-casa-blanca-3968239",
+          "summary": "",
+          "published": "2026-12-17T01:01:37+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        },
+        {
+          "title": "Amazon nombra a la argentina Rocio Jalil como nueva directora en México",
+          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/amazon-nombra-a-la-argentina-rocio-jalil-como-nueva-directora-en-mexico/",
+          "summary": "El gigante del comercio electrónico dijo que su actual country manager en México, Pedro Huerta, asumirá un nuevo rol en EE.UU.",
+          "published": "2026-12-01T01:05:26+00:00",
+          "source_short": "BB Línea",
+          "source_scope": "México"
+        }
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "name": "Nvidia",
+      "exchange": "NASDAQ",
+      "sector": "Semiconductores",
+      "news": [
+        {
+          "title": "Nvidia’s stock edges higher, but the company’s challenges are mounting",
+          "link": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
+          "summary": "Reports of a new investigation by the New York attorney general and of additional extramarital relationships involving Jensen Huang add to an “already heavy” backdrop for Nvidia investors.",
+          "published": "2026-12-16T22:46:00+00:00",
+          "source_short": "MarketW",
+          "source_scope": "Internacional"
+        },
+        {
+          "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+          "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+          "summary": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
+          "published": "2026-12-04T22:49:18+00:00",
+          "source_short": "CNBC",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
       "ticker": "AAPL",
       "name": "Apple",
       "exchange": "NASDAQ",
@@ -130,6 +178,70 @@
           "published": "2026-10-27T21:07:21+00:00",
           "source_short": "BB Línea",
           "source_scope": "México"
+        }
+      ]
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft",
+      "exchange": "NASDAQ",
+      "sector": "Tecnología",
+      "news": [
+        {
+          "title": "Trump anuncia que Microsoft y Amazon se unen al acuerdo de IA de la Casa Blanca",
+          "link": "https://es.investing.com/news/stock-market-news/trump-anuncia-que-microsoft-y-amazon-se-unen-al-acuerdo-de-ia-de-la-casa-blanca-3968239",
+          "summary": "",
+          "published": "2026-12-17T01:01:37+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "CRM",
+      "name": "Salesforce",
+      "exchange": "NYSE",
+      "sector": "Tecnología",
+      "news": [
+        {
+          "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
+          "link": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
+          "summary": "An analyst worries that IT teams could shift budget dollars away from Salesforce as they look to fund AI investments and meet growing cybersecurity needs.",
+          "published": "2026-12-16T22:48:00+00:00",
+          "source_short": "MarketW",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom",
+      "exchange": "NASDAQ",
+      "sector": "Semiconductores",
+      "news": [
+        {
+          "title": "SpaceX se asocia con Broadcom para desarrollar un chip de IA personalizado",
+          "link": "https://es.investing.com/news/stock-market-news/spacex-se-asocia-con-broadcom-para-desarrollar-un-chip-de-ia-personalizado-3968138",
+          "summary": "",
+          "published": "2026-12-16T22:03:11+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "MU",
+      "name": "Micron",
+      "exchange": "NASDAQ",
+      "sector": "Semiconductores",
+      "news": [
+        {
+          "title": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery",
+          "link": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
+          "summary": "Micron investors will be looking past this quarter for signs of durability extending beyond the near term.",
+          "published": "2026-12-16T21:54:00+00:00",
+          "source_short": "MarketW",
+          "source_scope": "Internacional"
         }
       ]
     },
@@ -398,22 +510,6 @@
       ]
     },
     {
-      "ticker": "NVDA",
-      "name": "Nvidia",
-      "exchange": "NASDAQ",
-      "sector": "Semiconductores",
-      "news": [
-        {
-          "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-          "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-          "summary": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
-          "published": "2026-12-04T22:49:18+00:00",
-          "source_short": "CNBC",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
       "ticker": "COIN",
       "name": "Coinbase",
       "exchange": "NASDAQ",
@@ -426,22 +522,6 @@
           "published": "2026-12-03T16:13:18+00:00",
           "source_short": "CNBC",
           "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "AMZN",
-      "name": "Amazon",
-      "exchange": "NASDAQ",
-      "sector": "Retail / Nube",
-      "news": [
-        {
-          "title": "Amazon nombra a la argentina Rocio Jalil como nueva directora en México",
-          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/amazon-nombra-a-la-argentina-rocio-jalil-como-nueva-directora-en-mexico/",
-          "summary": "El gigante del comercio electrónico dijo que su actual country manager en México, Pedro Huerta, asumirá un nuevo rol en EE.UU.",
-          "published": "2026-12-01T01:05:26+00:00",
-          "source_short": "BB Línea",
-          "source_scope": "México"
         }
       ]
     },
@@ -608,6 +688,123 @@
   ],
   "sin_accion": [
     {
+      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "summary": "“I cannot get my head around spending.”",
+      "published": "2026-12-17T01:30:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+      "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+      "summary": "“My wife loves it and calls it her happy place.”",
+      "published": "2026-12-17T01:16:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+      "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+      "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
+      "published": "2026-12-17T01:15:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Los futuros de las acciones de EE.UU. suben tras el rebote tecnológico",
+      "link": "https://es.investing.com/news/stock-market-news/los-futuros-de-las-acciones-de-eeuu-suben-tras-el-rebote-tecnologico-3968222",
+      "summary": "",
+      "published": "2026-12-17T00:15:48+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+      "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+      "summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
+      "published": "2026-12-17T00:01:01+00:00",
+      "source_short": "CNBC",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
+      "link": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
+      "summary": "Options traders who favor the platform said the outage made it difficult to manage their positions",
+      "published": "2026-12-16T23:27:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "SS&C, Miami International y KBR suben por cambios en índices de S&P",
+      "link": "https://es.investing.com/news/stock-market-news/ssc-miami-international-y-kbr-suben-por-cambios-en-indices-de-sp-3968191",
+      "summary": "",
+      "published": "2026-12-16T23:08:46+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+      "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+      "summary": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
+      "published": "2026-12-16T22:44:02+00:00",
+      "source_short": "CNBC",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Las acciones de HBT Financial suben tras aprobar recompra de 30 millones",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-hbt-financial-suben-tras-aprobar-recompra-de-30-millones-3968165",
+      "summary": "",
+      "published": "2026-12-16T22:33:28+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Las acciones de Zeta Global suben tras programa de recompra de 400 millones de dólares",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-zeta-global-suben-tras-programa-de-recompra-de-400-millones-de-dolares-3968161",
+      "summary": "",
+      "published": "2026-12-16T22:30:26+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Las acciones de Rezolute suben tras éxito de ersodetug en Fase 3",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-rezolute-suben-tras-exito-de-ersodetug-en-fase-3-3968158",
+      "summary": "",
+      "published": "2026-12-16T22:28:56+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Las acciones de Fluor suben tras ganar contrato de refinería en Azerbaiyán",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-fluor-suben-tras-ganar-contrato-de-refineria-en-azerbaiyan-3968157",
+      "summary": "",
+      "published": "2026-12-16T22:27:35+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Charles Schwab's Thinkorswim trading platform experiencing outage",
+      "link": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
+      "summary": "Users of the online trading platform's desktop version reported issues Wednesday morning. The company confirmed it was aware of the issues in the afternoon.",
+      "published": "2026-12-16T22:11:21+00:00",
+      "source_short": "CNBC",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
       "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
       "link": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
       "summary": "The S&P 500 is down around 5% so far this month",
@@ -617,118 +814,10 @@
       "tickers": []
     },
     {
-      "title": "¿Por qué se desploma hoy la acción de Lennar?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploma-hoy-la-accion-de-lennar-93CH-3968119",
-      "summary": "",
-      "published": "2026-12-16T21:37:50+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "¿Por qué se desploma hoy la acción de MillerKnoll?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploma-hoy-la-accion-de-millerknoll-93CH-3968096",
-      "summary": "",
-      "published": "2026-12-16T21:24:56+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-      "summary": "“I cannot get my head around spending.”",
-      "published": "2026-12-16T21:15:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Charles Schwab's thinkorswim trading platform experiencing outage",
-      "link": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
-      "summary": "Users of the online trading platform's desktop version reported issues on Wednesday morning, which the company confirmed it was aware of in the afternoon.",
-      "published": "2026-12-16T21:06:02+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
       "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
       "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
       "summary": "“She makes $40,000 a year, and I make close to $150,000.”",
       "published": "2026-12-16T21:00:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "‘We want to avoid costly mistakes’: My son will receive a $300,000 settlement. How does he protect it from the IRS?",
-      "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-      "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
-      "published": "2026-12-16T20:46:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Northrop Grumman cae tras el retraso de cinco años del programa Sentinel",
-      "link": "https://es.investing.com/news/stock-market-news/northrop-grumman-cae-tras-el-retraso-de-cinco-anos-del-programa-sentinel-3968018",
-      "summary": "",
-      "published": "2026-12-16T20:36:55+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Los 10 temas del sector internet que BMO seguirá en 2027",
-      "link": "https://es.investing.com/news/stock-market-news/los-10-temas-del-sector-internet-que-bmo-seguira-en-2027-3968015",
-      "summary": "",
-      "published": "2026-12-16T20:27:24+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "I’m an ER doctor. Here’s what to do if your doctor is distracted and your symptoms get brushed off.",
-      "link": "https://www.marketwatch.com/story/your-doctor-is-probably-distracted-how-to-make-them-listen-to-you-anyway-2aa24a24?mod=mw_rss_topstories",
-      "summary": "When I needed care, I felt gaslit in the exam room. Here’s what I’ll do next time.",
-      "published": "2026-12-16T20:23:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "¿Por qué sube hoy la acción de Whirlpool?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-whirlpool-93CH-3967997",
-      "summary": "",
-      "published": "2026-12-16T19:43:43+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
-      "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-      "summary": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
-      "published": "2026-12-16T19:37:50+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Los rendimientos canadienses suben ante las expectativas de alzas de tipos de la Fed",
-      "link": "https://es.investing.com/news/stock-market-news/los-rendimientos-canadienses-suben-ante-las-expectativas-de-alzas-de-tipos-de-la-fed-3967993",
-      "summary": "",
-      "published": "2026-12-16T19:37:03+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Missed retirement withdrawals cost Americans over $1 billion a year. Here’s an easy fix.",
-      "link": "https://www.marketwatch.com/story/missed-rmds-cost-americans-over-1-billion-a-year-heres-an-easy-fix-9b3afca5?mod=mw_rss_topstories",
-      "summary": "A missed RMD costs the average person more than $1,000 in IRS penalties that could be avoided.",
-      "published": "2026-12-16T19:12:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
@@ -842,15 +931,6 @@
       "tickers": []
     },
     {
-      "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
-      "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
-      "summary": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
-      "published": "2026-12-14T13:08:20+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
       "title": "Proceso desinflacionario retornará en 2027, afirma gobernadora de Banxico tras repunte de precios en noviembre",
       "link": "https://www.bloomberglinea.com/latinoamerica/mexico/proceso-desinflacionario-retornara-en-2027-afirma-gobernadora-de-banxico-tras-repunte-de-precios-en-noviembre/",
       "summary": "La gobernadora Victoria Rodríguez Ceja dijo que la postura monetaria actual es adecuada para que el siguiente año continúe el proceso de desinflación.",
@@ -934,7 +1014,7 @@
   ],
   "totales": {
     "articulos": 177,
-    "acciones_con_noticias": 23,
+    "acciones_con_noticias": 27,
     "sin_accion": 36
   }
 }
