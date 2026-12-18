@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T10:44:48.005687+00:00",
+  "generated_at": "2026-12-18T18:18:24.601830+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -20,7 +20,7 @@
       "lang": "es",
       "site_url": "https://es.investing.com/news/stock-market-news",
       "article_count": 10,
-      "ventana_horas": 0.4,
+      "ventana_horas": 1.1,
       "ok": true
     },
     {
@@ -42,7 +42,7 @@
       "lang": "en",
       "site_url": "https://www.cnbc.com/finance/",
       "article_count": 30,
-      "ventana_horas": 329.5,
+      "ventana_horas": 280.3,
       "ok": true
     },
     {
@@ -64,31 +64,31 @@
       "lang": "en",
       "site_url": "https://www.marketwatch.com/",
       "article_count": 10,
-      "ventana_horas": 11.4,
+      "ventana_horas": 2.4,
       "ok": true
     }
   ],
   "tickers": [
     {
-      "ticker": "MU",
-      "name": "Micron",
+      "ticker": "NVDA",
+      "name": "Nvidia",
       "exchange": "NASDAQ",
       "sector": "Semiconductores",
       "news": [
         {
-          "title": "Why Micron’s stock is dropping after earnings — and weighing down the broader AI trade",
-          "link": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
-          "summary": "Micron’s earnings report failed to quell Wall Street’s fears that the memory boom is peaking.",
-          "published": "2026-12-18T09:07:00+00:00",
-          "source_short": "MarketW",
+          "title": "La junta de Nvidia dice que tuvo que traer de vuelta a Jensen Huang",
+          "link": "https://es.investing.com/news/stock-market-news/la-junta-de-nvidia-dice-que-tuvo-que-traer-de-vuelta-a-jensen-huang-3970411",
+          "summary": "",
+          "published": "2026-12-18T17:01:43+00:00",
+          "source_short": "Investing",
           "source_scope": "Internacional"
         },
         {
-          "title": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
-          "link": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
-          "summary": "Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
-          "published": "2026-12-18T01:07:00+00:00",
-          "source_short": "MarketW",
+          "title": "Nvidia podría ganar más alquilando sus chips de IA que vendiéndolos",
+          "link": "https://es.investing.com/news/stock-market-news/nvidia-podria-ganar-mas-alquilando-sus-chips-de-ia-que-vendiendolos-3970380",
+          "summary": "",
+          "published": "2026-12-18T16:17:21+00:00",
+          "source_short": "Investing",
           "source_scope": "Internacional"
         }
       ]
@@ -100,10 +100,58 @@
       "sector": "Consumo",
       "news": [
         {
-          "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
-          "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
-          "summary": "Revenue drops again, with particular weakness in Greater China.",
-          "published": "2026-12-18T10:14:00+00:00",
+          "title": "Nike congela contrataciones y recorta viajes ante caída de ventas",
+          "link": "https://es.investing.com/news/stock-market-news/nike-congela-contrataciones-y-recorta-viajes-ante-caida-de-ventas-3970422",
+          "summary": "",
+          "published": "2026-12-18T17:16:19+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "GM",
+      "name": "General Motors",
+      "exchange": "NYSE",
+      "sector": "Automotriz",
+      "news": [
+        {
+          "title": "General Motors reduce su presión a proveedores para desvincularse de China",
+          "link": "https://es.investing.com/news/stock-market-news/general-motors-reduce-su-presion-a-proveedores-para-desvincularse-de-china-3970394",
+          "summary": "",
+          "published": "2026-12-18T16:44:11+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "COIN",
+      "name": "Coinbase",
+      "exchange": "NASDAQ",
+      "sector": "Cripto",
+      "news": [
+        {
+          "title": "Coinbase revela que una brecha en proveedor externo expuso datos de clientes",
+          "link": "https://es.investing.com/news/stock-market-news/coinbase-revela-que-una-brecha-en-proveedor-externo-expuso-datos-de-clientes-3970390",
+          "summary": "",
+          "published": "2026-12-18T16:35:41+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "MU",
+      "name": "Micron",
+      "exchange": "NASDAQ",
+      "sector": "Semiconductores",
+      "news": [
+        {
+          "title": "Why Micron’s stock is sliding after earnings — and weighing down the broader AI trade",
+          "link": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
+          "summary": "Micron’s earnings report failed to quell Wall Street’s fears that the memory boom is peaking.",
+          "published": "2026-12-18T15:51:00+00:00",
           "source_short": "MarketW",
           "source_scope": "Internacional"
         }
@@ -406,22 +454,6 @@
       ]
     },
     {
-      "ticker": "NVDA",
-      "name": "Nvidia",
-      "exchange": "NASDAQ",
-      "sector": "Semiconductores",
-      "news": [
-        {
-          "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-          "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-          "summary": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
-          "published": "2026-12-04T22:49:18+00:00",
-          "source_short": "CNBC",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
       "ticker": "AMZN",
       "name": "Amazon",
       "exchange": "NASDAQ",
@@ -584,65 +616,128 @@
   ],
   "sin_accion": [
     {
-      "title": "The ‘leading indicator of leading indicators’ is flashing warning signs for profit growth next year",
-      "link": "https://www.marketwatch.com/story/the-leading-indicator-of-leading-indicators-is-flashing-warning-signs-for-profit-growth-next-year-41e945a5?mod=mw_rss_topstories",
-      "summary": "The “leading indicator of leading indicators” is flashing a warning sign over profit growth next year, a team of quantitative analysts say.",
-      "published": "2026-12-18T10:16:00+00:00",
+      "title": "We traveled to Italy on a Social Security budget — and saved hundreds using AI",
+      "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
+      "summary": "Artificial intelligence helped us hammer out accommodations, transportation, activities, tours and restaurants",
+      "published": "2026-12-18T18:14:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "ProPicks IA: qué estrategias ganan más tras la subida de tipos del BCE",
-      "link": "https://es.investing.com/news/stock-market-news/propicks-ia-que-estrategias-ganan-mas-tras-la-subida-de-tipos-del-bce-3969847",
+      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "summary": "“I cannot get my head around spending.”",
+      "published": "2026-12-18T18:00:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Why the classic 60/40 portfolio is still doing its job, even when the market gets messy",
+      "link": "https://www.marketwatch.com/story/why-the-classic-60-40-portfolio-is-still-doing-its-job-even-when-the-market-gets-messy-56fd1517?mod=mw_rss_topstories",
+      "summary": "Bonds have shined since the stock market has tumbled from its early October high",
+      "published": "2026-12-18T17:51:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Here’s the setup for tech stocks to rally through the end of the year",
+      "link": "https://www.marketwatch.com/story/heres-the-setup-for-tech-stocks-to-rally-through-the-end-of-the-year-910e2cf6?mod=mw_rss_topstories",
+      "summary": "Also in Weekend Reads: IRA rules, tumbling bitcoin and gold, and advice from the Moneyist.",
+      "published": "2026-12-18T17:44:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Fiera Capital sube un 30% tras el anuncio de su fundador de ceder el control",
+      "link": "https://es.investing.com/news/stock-market-news/fiera-capital-sube-un-30-tras-el-anuncio-de-su-fundador-de-ceder-el-control-3970426",
       "summary": "",
-      "published": "2026-12-18T09:59:26+00:00",
+      "published": "2026-12-18T17:22:14+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "¿Por qué cae hoy la acción de XPLR Infrastructure?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-xplr-infrastructure-93CH-3969846",
+      "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+      "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+      "summary": "“He’s promised to pay me back in full by the end of March.”",
+      "published": "2026-12-18T17:15:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+      "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+      "summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
+      "published": "2026-12-18T17:11:02+00:00",
+      "source_short": "CNBC",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+      "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+      "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
+      "published": "2026-12-18T17:09:50+00:00",
+      "source_short": "CNBC",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Las mejores selecciones de Suministro de gas natural para 2027 según Mizuho",
+      "link": "https://es.investing.com/news/stock-market-news/las-mejores-selecciones-de-suministro-de-gas-natural-para-2027-segun-mizuho-3970408",
       "summary": "",
-      "published": "2026-12-18T09:58:57+00:00",
+      "published": "2026-12-18T16:56:59+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "¿Por qué sube hoy la acción de FactSet Research?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-factset-research-93CH-3969845",
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "summary": "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”",
+      "published": "2026-12-18T16:56:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Saab asegura un contrato de 2.100 millones de dólares para suministrar 16 cazas Gripen más a Brasil",
+      "link": "https://es.investing.com/news/stock-market-news/saab-asegura-un-contrato-de-2100-millones-de-dolares-para-suministrar-16-cazas-gripen-mas-a-brasil-3970400",
       "summary": "",
-      "published": "2026-12-18T09:58:13+00:00",
+      "published": "2026-12-18T16:52:25+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "¿Por qué cae hoy la acción de Alaska Air?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-alaska-air-93CH-3969844",
+      "title": "Las mejores selecciones de Citi en retail para 2027",
+      "link": "https://es.investing.com/news/stock-market-news/las-mejores-selecciones-de-citi-en-retail-para-2027-3970397",
       "summary": "",
-      "published": "2026-12-18T09:53:00+00:00",
+      "published": "2026-12-18T16:50:10+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "¿Por qué sube hoy la acción de Celsius Holdings?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-celsius-holdings-93CH-3969842",
+      "title": "Blackstone pierde a su director de préstamos en infraestructuras en Europa",
+      "link": "https://es.investing.com/news/stock-market-news/blackstone-pierde-a-su-director-de-prestamos-en-infraestructuras-en-europa-93CH-3970396",
       "summary": "",
-      "published": "2026-12-18T09:50:39+00:00",
+      "published": "2026-12-18T16:48:32+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "¿Por qué sube hoy la acción de Accenture?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-accenture-93CH-3969833",
-      "summary": "",
-      "published": "2026-12-18T09:49:41+00:00",
-      "source_short": "Investing",
+      "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+      "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+      "summary": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
+      "published": "2026-12-18T14:48:16+00:00",
+      "source_short": "CNBC",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -652,51 +747,6 @@
       "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
       "published": "2026-12-18T03:58:03+00:00",
       "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-      "summary": "“I cannot get my head around spending.”",
-      "published": "2026-12-18T01:45:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-      "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-      "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
-      "published": "2026-12-18T00:00:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-      "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-      "summary": "“He’s promised to pay me back in full by the end of March.”",
-      "published": "2026-12-17T23:18:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Chip stocks just entered a new bull market. Here’s what history says could happen next.",
-      "link": "https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories",
-      "summary": "A major semiconductor index has seen muted performance, on average, in the weeks and months after exiting a bear market, while averaging more notable gains within a year.",
-      "published": "2026-12-17T23:11:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Move over, Wegovy. Americans will have a new weight-loss shot to choose from.",
-      "link": "https://www.marketwatch.com/story/move-over-wegovy-americans-will-have-a-new-weight-loss-shot-to-choose-from-c2146931?mod=mw_rss_topstories",
-      "summary": "Glemway, Novo’s newest weight-loss drug, targets GLP-1 as well as another peptide called amylin.",
-      "published": "2026-12-17T23:07:00+00:00",
-      "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -782,24 +832,6 @@
       "tickers": []
     },
     {
-      "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
-      "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-      "summary": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
-      "published": "2026-12-16T22:44:02+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Charles Schwab's Thinkorswim trading platform experiencing outage",
-      "link": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
-      "summary": "Users of the online trading platform's desktop version reported issues Wednesday morning. The company confirmed it was aware of the issues in the afternoon.",
-      "published": "2026-12-16T22:11:21+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
       "title": "México y EE.UU. estiran las negociaciones al último minuto del año para llegar a un acuerdo arancelario",
       "link": "https://www.bloomberglinea.com/latinoamerica/mexico/mexico-y-eeuu-estiran-las-negociaciones-al-ultimo-minuto-del-ano-para-llegar-a-un-acuerdo-arancelario/",
       "summary": "Trump y su embajador comercial, Jamieson Greer, se mostraron confiados de alcanzar un acuerdo con México en los próximos días.",
@@ -813,15 +845,6 @@
       "link": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
       "summary": "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations.",
       "published": "2026-12-16T01:30:39+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-      "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-      "summary": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
-      "published": "2026-12-15T20:34:26+00:00",
       "source_short": "CNBC",
       "source_scope": "Internacional",
       "tickers": []
@@ -910,7 +933,7 @@
   ],
   "totales": {
     "articulos": 177,
-    "acciones_con_noticias": 21,
-    "sin_accion": 36
+    "acciones_con_noticias": 23,
+    "sin_accion": 35
   }
 }
