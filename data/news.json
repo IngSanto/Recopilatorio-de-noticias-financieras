@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T17:48:23.989624+00:00",
+  "generated_at": "2026-12-19T23:57:19.721050+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -20,7 +20,7 @@
       "lang": "es",
       "site_url": "https://es.investing.com/news/stock-market-news",
       "article_count": 10,
-      "ventana_horas": 17.7,
+      "ventana_horas": 20.3,
       "ok": true
     },
     {
@@ -64,11 +64,27 @@
       "lang": "en",
       "site_url": "https://www.marketwatch.com/",
       "article_count": 10,
-      "ventana_horas": 2.5,
+      "ventana_horas": 8.0,
       "ok": true
     }
   ],
   "tickers": [
+    {
+      "ticker": "AIR",
+      "name": "Airbus",
+      "exchange": "Euronext",
+      "sector": "Industria",
+      "news": [
+        {
+          "title": "Por qué 2027 es lo que realmente importa para las acciones de Airbus",
+          "link": "https://es.investing.com/news/stock-market-news/por-que-2027-es-lo-que-realmente-importa-para-las-acciones-de-airbus-3970797",
+          "summary": "",
+          "published": "2026-12-19T22:40:32+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
     {
       "ticker": "XOM",
       "name": "ExxonMobil",
@@ -112,22 +128,6 @@
           "link": "https://es.investing.com/news/stock-market-news/potencial-de-ingresos-y-beneficios-de-tesla-con-fsd-en-la-ue-3970719",
           "summary": "",
           "published": "2026-12-19T07:49:18+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "STLA",
-      "name": "Stellantis",
-      "exchange": "NYSE",
-      "sector": "Automotriz",
-      "news": [
-        {
-          "title": "Stellantis planea subir precios en EE.UU. en enero por el alza en los costes de chips",
-          "link": "https://es.investing.com/news/stock-market-news/stellantis-planea-subir-precios-en-eeuu-en-enero-por-el-alza-en-los-costes-de-chips-3970560",
-          "summary": "",
-          "published": "2026-12-18T22:18:40+00:00",
           "source_short": "Investing",
           "source_scope": "Internacional"
         }
@@ -592,28 +592,37 @@
   ],
   "sin_accion": [
     {
+      "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+      "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+      "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
+      "published": "2026-12-19T23:00:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
       "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
       "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
       "summary": "“He’s promised to pay me back in full by the end of March.”",
-      "published": "2026-12-19T15:30:00+00:00",
+      "published": "2026-12-19T22:00:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Wired headphones and digital cameras are topping wish lists again. Why the retro tech comeback is just beginning.",
-      "link": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
-      "summary": "78% of Gen Z shoppers want nostalgic, screen-free gifts this holiday. Here’s why we’re returning to retro devices and analog everything.",
-      "published": "2026-12-19T15:13:00+00:00",
+      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+      "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+      "published": "2026-12-19T22:00:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
-      "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-      "summary": "“She makes $40,000 a year, and I make close to $150,000.”",
-      "published": "2026-12-19T15:00:00+00:00",
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "summary": "“I’m referring to banks and other institutions being cyber attacked.”",
+      "published": "2026-12-19T21:30:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
@@ -622,17 +631,26 @@
       "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
       "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
       "summary": "“I cannot get my head around spending.”",
-      "published": "2026-12-19T15:00:00+00:00",
+      "published": "2026-12-19T20:15:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Buy-now-pay-later is a ‘slippery slope’ for teens learning to use money",
-      "link": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
-      "summary": "How to prepare your kids for those pervasive consumer installment loans.",
-      "published": "2026-12-19T15:00:00+00:00",
+      "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
+      "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+      "summary": "‘I left the jewelry box at my father’s house for personal reasons’",
+      "published": "2026-12-19T20:00:00+00:00",
       "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Vietjet recibirá 14 nuevos aviones, incluidos sus primeros A330neo",
+      "link": "https://es.investing.com/news/stock-market-news/vietjet-recibira-14-nuevos-aviones-incluidos-sus-primeros-a330neo-93CH-3970781",
+      "summary": "",
+      "published": "2026-12-19T19:47:28+00:00",
+      "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -642,15 +660,6 @@
       "summary": "",
       "published": "2026-12-19T14:54:00+00:00",
       "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "summary": "“I’m referring to banks and other institutions being cyber attacked.”",
-      "published": "2026-12-19T14:30:00+00:00",
-      "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -696,15 +705,6 @@
       "summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
       "published": "2026-12-19T04:28:46+00:00",
       "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "El gasto en ciberseguridad crece: ¿cuánto se beneficia el sector tecnológico indio?",
-      "link": "https://es.investing.com/news/stock-market-news/gasto-en-ciberseguridad-cuanto-se-beneficia-el-sector-tecnologico-de-india-3970659",
-      "summary": "",
-      "published": "2026-12-19T02:24:59+00:00",
-      "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
