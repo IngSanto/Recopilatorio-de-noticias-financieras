@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T23:57:19.721050+00:00",
+  "generated_at": "2026-12-20T10:20:55.168223+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -20,7 +20,7 @@
       "lang": "es",
       "site_url": "https://es.investing.com/news/stock-market-news",
       "article_count": 10,
-      "ventana_horas": 20.3,
+      "ventana_horas": 21.6,
       "ok": true
     },
     {
@@ -70,6 +70,22 @@
   ],
   "tickers": [
     {
+      "ticker": "MSFT",
+      "name": "Microsoft",
+      "exchange": "NASDAQ",
+      "sector": "Tecnología",
+      "news": [
+        {
+          "title": "5 grandes movimientos de analistas en IA: Anthropic como favorita, Microsoft como oportunidad de compra",
+          "link": "https://es.investing.com/news/stock-market-news/5-grandes-movimientos-de-analistas-en-ia-anthropic-como-favorita-microsoft-como-oportunidad-de-compra-3970856",
+          "summary": "",
+          "published": "2026-12-20T09:00:10+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
       "ticker": "AIR",
       "name": "Airbus",
       "exchange": "Euronext",
@@ -112,22 +128,6 @@
           "link": "https://es.investing.com/news/stock-market-news/irak-aprueba-acuerdos-preliminares-de-chevron-y-exxon-vinculados-al-precio-del-petroleo-3970769",
           "summary": "",
           "published": "2026-12-19T16:02:42+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "TSLA",
-      "name": "Tesla",
-      "exchange": "NASDAQ",
-      "sector": "Automotriz",
-      "news": [
-        {
-          "title": "Potencial de ingresos y beneficios de Tesla con FSD en la UE",
-          "link": "https://es.investing.com/news/stock-market-news/potencial-de-ingresos-y-beneficios-de-tesla-con-fsd-en-la-ue-3970719",
-          "summary": "",
-          "published": "2026-12-19T07:49:18+00:00",
           "source_short": "Investing",
           "source_scope": "Internacional"
         }
@@ -592,6 +592,33 @@
   ],
   "sin_accion": [
     {
+      "title": "El auge de las OPV en Hong Kong se frena con más de 600 empresas en espera",
+      "link": "https://es.investing.com/news/stock-market-news/el-boom-de-opv-en-hong-kong-se-frena-con-mas-de-600-empresas-en-espera-3970815",
+      "summary": "",
+      "published": "2026-12-20T02:32:32+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Wall Street apuesta por la recuperación de las bolsas chinas tras el batacazo de 2026",
+      "link": "https://es.investing.com/news/stock-market-news/wall-street-apuesta-por-la-recuperacion-de-las-bolsas-chinas-tras-el-batacazo-de-2026-3970811",
+      "summary": "",
+      "published": "2026-12-20T01:45:52+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Japón impulsa su mercado de opciones mientras el trading de acciones individuales casi se duplica",
+      "link": "https://es.investing.com/news/stock-market-news/japon-impulsa-su-mercado-de-opciones-mientras-el-trading-de-acciones-individuales-casi-se-duplica-3970808",
+      "summary": "",
+      "published": "2026-12-20T00:56:30+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
       "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
       "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
       "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
@@ -668,33 +695,6 @@
       "link": "https://es.investing.com/news/stock-market-news/bouygues-free-de-iliad-y-orange-firman-acuerdo-para-comprar-sfr-por-20350-millones-de-euros-3970753",
       "summary": "",
       "published": "2026-12-19T11:39:33+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Hansa Biopharma obtiene validación de la EMA para aprobación completa de Idefirix",
-      "link": "https://es.investing.com/news/stock-market-news/hansa-biopharma-obtiene-validacion-de-la-ema-para-aprobacion-completa-de-idefirix-93CH-3970752",
-      "summary": "",
-      "published": "2026-12-19T11:21:47+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Globos con cigarrillos golpean un avión de Ryanair en el aeropuerto de Kaunas",
-      "link": "https://es.investing.com/news/stock-market-news/globos-con-cigarrillos-golpean-un-avion-de-ryanair-en-el-aeropuerto-de-kaunas-3970748",
-      "summary": "",
-      "published": "2026-12-19T11:08:08+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "El auge récord de financiación de IA en Taiwán enfrenta riesgos crecientes en 2027",
-      "link": "https://es.investing.com/news/stock-market-news/el-auge-record-de-financiacion-de-ia-en-taiwan-enfrenta-riesgos-en-2027-3970711",
-      "summary": "",
-      "published": "2026-12-19T07:10:56+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
