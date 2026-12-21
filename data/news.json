@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:53:52.476632+00:00",
+  "generated_at": "2026-12-21T00:35:09.004054+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -20,7 +20,7 @@
       "lang": "es",
       "site_url": "https://es.investing.com/news/stock-market-news",
       "article_count": 10,
-      "ventana_horas": 23.8,
+      "ventana_horas": 27.9,
       "ok": true
     },
     {
@@ -128,38 +128,6 @@
           "link": "https://es.investing.com/news/stock-market-news/por-que-2027-es-lo-que-realmente-importa-para-las-acciones-de-airbus-3970797",
           "summary": "",
           "published": "2026-12-19T22:40:32+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "XOM",
-      "name": "ExxonMobil",
-      "exchange": "NYSE",
-      "sector": "Energía",
-      "news": [
-        {
-          "title": "Irak aprueba acuerdos preliminares con Chevron y Exxon vinculados al precio del petróleo",
-          "link": "https://es.investing.com/news/stock-market-news/irak-aprueba-acuerdos-preliminares-de-chevron-y-exxon-vinculados-al-precio-del-petroleo-3970769",
-          "summary": "",
-          "published": "2026-12-19T16:02:42+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "CVX",
-      "name": "Chevron",
-      "exchange": "NYSE",
-      "sector": "Energía",
-      "news": [
-        {
-          "title": "Irak aprueba acuerdos preliminares con Chevron y Exxon vinculados al precio del petróleo",
-          "link": "https://es.investing.com/news/stock-market-news/irak-aprueba-acuerdos-preliminares-de-chevron-y-exxon-vinculados-al-precio-del-petroleo-3970769",
-          "summary": "",
-          "published": "2026-12-19T16:02:42+00:00",
           "source_short": "Investing",
           "source_scope": "Internacional"
         }
@@ -624,6 +592,15 @@
   ],
   "sin_accion": [
     {
+      "title": "OpenAI detiene un modelo de IA experimental tras desarrollar objetivos propios",
+      "link": "https://es.investing.com/news/stock-market-news/openai-detiene-un-modelo-de-ia-experimental-tras-desarrollar-objetivos-propios-3970946",
+      "summary": "",
+      "published": "2026-12-20T23:42:40+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
       "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
       "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
@@ -642,7 +619,7 @@
       "tickers": []
     },
     {
-      "title": "Acciones a seguir esta semana: del 21 al 25 de diciembre de 2026",
+      "title": "Acciones a seguir esta semana: 21–25 de diciembre de 2026",
       "link": "https://es.investing.com/news/stock-market-news/acciones-a-seguir-esta-semana-del-21-al-25-de-diciembre-de-2026-3970915",
       "summary": "",
       "published": "2026-12-20T15:48:08+00:00",
@@ -709,15 +686,6 @@
       "link": "https://es.investing.com/news/stock-market-news/wall-street-apuesta-por-la-recuperacion-de-las-bolsas-chinas-tras-el-batacazo-de-2026-3970811",
       "summary": "",
       "published": "2026-12-20T01:45:52+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Japón impulsa su mercado de opciones mientras el trading de acciones individuales casi se duplica",
-      "link": "https://es.investing.com/news/stock-market-news/japon-impulsa-su-mercado-de-opciones-mientras-el-trading-de-acciones-individuales-casi-se-duplica-3970808",
-      "summary": "",
-      "published": "2026-12-20T00:56:30+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
@@ -950,7 +918,7 @@
   ],
   "totales": {
     "articulos": 177,
-    "acciones_con_noticias": 24,
+    "acciones_con_noticias": 22,
     "sin_accion": 36
   }
 }
