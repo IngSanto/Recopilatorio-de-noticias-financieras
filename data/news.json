@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T12:14:04.276202+00:00",
+  "generated_at": "2026-12-21T21:47:53.161538+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -9,7 +9,7 @@
       "lang": "es",
       "site_url": "https://www.bloomberglinea.com/latinoamerica/mexico/",
       "article_count": 100,
-      "ventana_horas": 9460.1,
+      "ventana_horas": 9556.6,
       "ok": true
     },
     {
@@ -20,7 +20,7 @@
       "lang": "es",
       "site_url": "https://es.investing.com/news/stock-market-news",
       "article_count": 10,
-      "ventana_horas": 1.0,
+      "ventana_horas": 1.2,
       "ok": true
     },
     {
@@ -42,7 +42,7 @@
       "lang": "en",
       "site_url": "https://www.cnbc.com/finance/",
       "article_count": 30,
-      "ventana_horas": 291.6,
+      "ventana_horas": 337.1,
       "ok": true
     },
     {
@@ -64,103 +64,55 @@
       "lang": "en",
       "site_url": "https://www.marketwatch.com/",
       "article_count": 10,
-      "ventana_horas": 3.6,
+      "ventana_horas": 3.3,
       "ok": true
     }
   ],
   "tickers": [
     {
-      "ticker": "AMZN",
-      "name": "Amazon",
+      "ticker": "GOOGL",
+      "name": "Alphabet (Google)",
       "exchange": "NASDAQ",
-      "sector": "Retail / Nube",
+      "sector": "Tecnología",
       "news": [
         {
-          "title": "Las acciones de Vistra y X-Energy suben tras acuerdo nuclear de Amazon",
-          "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-vistra-y-xenergy-suben-tras-acuerdo-nuclear-de-amazon-93CH-3971253",
+          "title": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
+          "link": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
+          "summary": "The launch of Gemini Agent and new AI models is helping Google flip a sluggish 2026 narrative.",
+          "published": "2026-12-21T21:30:00+00:00",
+          "source_short": "MarketW",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "WFC",
+      "name": "Wells Fargo",
+      "exchange": "NYSE",
+      "sector": "Banca",
+      "news": [
+        {
+          "title": "Wells Fargo revela sus mejores opciones en Transporte para 2027",
+          "link": "https://es.investing.com/news/stock-market-news/wells-fargo-revela-sus-mejores-opciones-en-transporte-para-2027-3971918",
           "summary": "",
-          "published": "2026-12-21T11:01:40+00:00",
+          "published": "2026-12-21T20:43:34+00:00",
           "source_short": "Investing",
           "source_scope": "Internacional"
-        },
+        }
+      ]
+    },
+    {
+      "ticker": "BA",
+      "name": "Boeing",
+      "exchange": "NYSE",
+      "sector": "Industria",
+      "news": [
         {
-          "title": "El Ayuntamiento de Nueva York limita el control de Amazon en los repartos",
-          "link": "https://es.investing.com/news/stock-market-news/el-ayuntamiento-de-nueva-york-limita-el-control-de-amazon-en-los-repartos-93CH-3971250",
+          "title": "¿Por qué sube hoy la acción de Boeing?",
+          "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-boeing-93CH-3971904",
           "summary": "",
-          "published": "2026-12-21T11:01:00+00:00",
+          "published": "2026-12-21T20:28:24+00:00",
           "source_short": "Investing",
-          "source_scope": "Internacional"
-        },
-        {
-          "title": "Amazon nombra a la argentina Rocio Jalil como nueva directora en México",
-          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/amazon-nombra-a-la-argentina-rocio-jalil-como-nueva-directora-en-mexico/",
-          "summary": "El gigante del comercio electrónico dijo que su actual country manager en México, Pedro Huerta, asumirá un nuevo rol en EE.UU.",
-          "published": "2026-12-01T01:05:26+00:00",
-          "source_short": "BB Línea",
-          "source_scope": "México"
-        }
-      ]
-    },
-    {
-      "ticker": "BAC",
-      "name": "Bank of America",
-      "exchange": "NYSE",
-      "sector": "Banca",
-      "news": [
-        {
-          "title": "A $1.6 trillion retirement wave is coming for your S&P 500 index fund, Bank of America warns",
-          "link": "https://www.marketwatch.com/story/a-1-6-trillion-retirement-wave-is-coming-for-your-s-p-500-index-fund-bank-of-america-warns-a89f812f?mod=mw_rss_topstories",
-          "summary": "Slowing U.S. population growth, rising retirements and artificial-intelligence layoffs put a durable and simple investing strategy in peril, a new report warns.",
-          "published": "2026-12-21T11:21:00+00:00",
-          "source_short": "MarketW",
-          "source_scope": "Internacional"
-        },
-        {
-          "title": "Relevo en Banxico: BofA espera defensor del mandato; Barclays prevé sesgo dovish",
-          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/relevo-en-banxico-bofa-espera-defensor-del-mandato-barclays-preve-sesgo-dovish/",
-          "summary": "Las filiales de Bank of America y Barclays en México compartieron sus expectativas ante la próxima salida de Jonathan Heath de la Junta de Gobierno del banco central.",
-          "published": "2026-12-07T13:39:06+00:00",
-          "source_short": "BB Línea",
-          "source_scope": "México"
-        }
-      ]
-    },
-    {
-      "ticker": "GS",
-      "name": "Goldman Sachs",
-      "exchange": "NYSE",
-      "sector": "Banca",
-      "news": [
-        {
-          "title": "Is Santa real? Goldman Sachs says these forces could drive a stock-market rally into the end of the year.",
-          "link": "https://www.marketwatch.com/story/is-santa-real-goldman-sachs-says-market-forces-could-drive-a-stock-market-rally-into-the-end-of-the-year-732dfeb5?mod=mw_rss_topstories",
-          "summary": "From lower volatility to cash off the sidelines, a number of factors may assist the markets’ seasonal cheer",
-          "published": "2026-12-21T10:00:00+00:00",
-          "source_short": "MarketW",
-          "source_scope": "Internacional"
-        },
-        {
-          "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-          "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
-          "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
-          "published": "2026-12-09T14:35:28+00:00",
-          "source_short": "CNBC",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "MS",
-      "name": "Morgan Stanley",
-      "exchange": "NYSE",
-      "sector": "Banca",
-      "news": [
-        {
-          "title": "The three hurdles holding back stocks are gone, says Morgan Stanley. Here’s where to put your money next.",
-          "link": "https://www.marketwatch.com/story/the-three-hurdles-holding-back-stocks-are-gone-says-morgan-stanley-heres-where-to-put-your-money-next-c109fccc?mod=mw_rss_topstories",
-          "summary": "The bond market has worked out before the Federal Reserve that it’s probably tightened enough already. The lag between yields topping and stocks bottoming is exactly the same as 2018, Morgan Stanley says.",
-          "published": "2026-12-21T10:21:00+00:00",
-          "source_short": "MarketW",
           "source_scope": "Internacional"
         }
       ]
@@ -246,54 +198,6 @@
       ]
     },
     {
-      "ticker": "JPM",
-      "name": "JPMorgan Chase",
-      "exchange": "NYSE",
-      "sector": "Banca",
-      "news": [
-        {
-          "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
-          "link": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
-          "summary": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
-          "published": "2026-12-17T14:30:01+00:00",
-          "source_short": "CNBC",
-          "source_scope": "Internacional"
-        },
-        {
-          "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-          "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
-          "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
-          "published": "2026-12-16T23:48:39+00:00",
-          "source_short": "CNBC",
-          "source_scope": "Internacional"
-        },
-        {
-          "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
-          "link": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
-          "summary": "JPMorgan global M&A chief Charlie Bouckaert said AI infrastructure spending will likely hit \"maximum velocity\" in 2027 before plateauing as constraints set in.",
-          "published": "2026-12-14T14:35:08+00:00",
-          "source_short": "CNBC",
-          "source_scope": "Internacional"
-        },
-        {
-          "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-          "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
-          "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
-          "published": "2026-12-09T14:35:28+00:00",
-          "source_short": "CNBC",
-          "source_scope": "Internacional"
-        },
-        {
-          "title": "Danesa CIP invertirá US$1.500 millones en dos proyectos de energía solar propuestos por el Gobierno de México",
-          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/danesa-cip-invertira-us1500-millones-en-dos-proyectos-de-energia-solar-propuestos-por-el-gobierno-de-mexico/",
-          "summary": "BNP Paribas, JPMorgan Chase Bank, Natixis CIB, Santander y Scotiabank aportaron financiamiento por US$990 millones para uno de los proyectos solares de CIP.",
-          "published": "2026-11-30T13:08:06+00:00",
-          "source_short": "BB Línea",
-          "source_scope": "México"
-        }
-      ]
-    },
-    {
       "ticker": "CFE",
       "name": "Comisión Federal de Electricidad",
       "exchange": "Estatal (deuda)",
@@ -352,6 +256,54 @@
           "link": "https://www.bloomberglinea.com/latinoamerica/mexico/cfe-presenta-proyectos-de-redes-electricas-y-centrales-a-la-industria-privada/",
           "summary": "La empresa hizo pública la reunión con la industria cuatro días después de presentarlo en un roadshow en Ciudad de México.",
           "published": "2026-10-28T00:47:15+00:00",
+          "source_short": "BB Línea",
+          "source_scope": "México"
+        }
+      ]
+    },
+    {
+      "ticker": "JPM",
+      "name": "JPMorgan Chase",
+      "exchange": "NYSE",
+      "sector": "Banca",
+      "news": [
+        {
+          "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+          "link": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+          "summary": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
+          "published": "2026-12-17T14:30:01+00:00",
+          "source_short": "CNBC",
+          "source_scope": "Internacional"
+        },
+        {
+          "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+          "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+          "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
+          "published": "2026-12-16T23:48:39+00:00",
+          "source_short": "CNBC",
+          "source_scope": "Internacional"
+        },
+        {
+          "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+          "link": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+          "summary": "JPMorgan global M&A chief Charlie Bouckaert said AI infrastructure spending will likely hit \"maximum velocity\" in 2027 before plateauing as constraints set in.",
+          "published": "2026-12-14T14:35:08+00:00",
+          "source_short": "CNBC",
+          "source_scope": "Internacional"
+        },
+        {
+          "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+          "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+          "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
+          "published": "2026-12-09T14:35:28+00:00",
+          "source_short": "CNBC",
+          "source_scope": "Internacional"
+        },
+        {
+          "title": "Danesa CIP invertirá US$1.500 millones en dos proyectos de energía solar propuestos por el Gobierno de México",
+          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/danesa-cip-invertira-us1500-millones-en-dos-proyectos-de-energia-solar-propuestos-por-el-gobierno-de-mexico/",
+          "summary": "BNP Paribas, JPMorgan Chase Bank, Natixis CIB, Santander y Scotiabank aportaron financiamiento por US$990 millones para uno de los proyectos solares de CIP.",
+          "published": "2026-11-30T13:08:06+00:00",
           "source_short": "BB Línea",
           "source_scope": "México"
         }
@@ -426,6 +378,54 @@
           "published": "2026-12-09T14:35:28+00:00",
           "source_short": "CNBC",
           "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "GS",
+      "name": "Goldman Sachs",
+      "exchange": "NYSE",
+      "sector": "Banca",
+      "news": [
+        {
+          "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+          "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+          "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
+          "published": "2026-12-09T14:35:28+00:00",
+          "source_short": "CNBC",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "BAC",
+      "name": "Bank of America",
+      "exchange": "NYSE",
+      "sector": "Banca",
+      "news": [
+        {
+          "title": "Relevo en Banxico: BofA espera defensor del mandato; Barclays prevé sesgo dovish",
+          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/relevo-en-banxico-bofa-espera-defensor-del-mandato-barclays-preve-sesgo-dovish/",
+          "summary": "Las filiales de Bank of America y Barclays en México compartieron sus expectativas ante la próxima salida de Jonathan Heath de la Junta de Gobierno del banco central.",
+          "published": "2026-12-07T13:39:06+00:00",
+          "source_short": "BB Línea",
+          "source_scope": "México"
+        }
+      ]
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon",
+      "exchange": "NASDAQ",
+      "sector": "Retail / Nube",
+      "news": [
+        {
+          "title": "Amazon nombra a la argentina Rocio Jalil como nueva directora en México",
+          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/amazon-nombra-a-la-argentina-rocio-jalil-como-nueva-directora-en-mexico/",
+          "summary": "El gigante del comercio electrónico dijo que su actual country manager en México, Pedro Huerta, asumirá un nuevo rol en EE.UU.",
+          "published": "2026-12-01T01:05:26+00:00",
+          "source_short": "BB Línea",
+          "source_scope": "México"
         }
       ]
     },
@@ -576,65 +576,110 @@
   ],
   "sin_accion": [
     {
-      "title": "¿Quiere apostar por el oro y la plata? Citi dice que esta acción ofrece el mayor apalancamiento",
-      "link": "https://es.investing.com/news/stock-market-news/quiere-apostar-por-el-oro-y-la-plata-citi-dice-que-esta-accion-ofrece-el-mayor-apalancamiento-3971407",
+      "title": "Christmas tree indicator points to cautious consumer spending",
+      "link": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+      "summary": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
+      "published": "2026-12-21T21:47:30+00:00",
+      "source_short": "CNBC",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Las acciones de Powerfleet caen tras el anuncio de la salida de su director ejecutivo",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-powerfleet-caen-tras-el-anuncio-de-la-salida-de-su-director-ejecutivo-3971978",
       "summary": "",
-      "published": "2026-12-21T12:01:43+00:00",
+      "published": "2026-12-21T21:37:54+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "How to take Warren Buffett’s advice — and provide a child with a gift to lower their financial stress, possibly for a lifetime",
-      "link": "https://www.marketwatch.com/story/how-to-take-warren-buffetts-advice-and-provide-a-child-with-a-gift-to-lower-their-financial-stress-possibly-for-a-lifetime-f4ffcc82?mod=mw_rss_topstories",
-      "summary": "Starting an investment account for your child at a young age, and making monthly contributions, can help ease the transition into adult financial responsibilities.",
-      "published": "2026-12-21T12:00:00+00:00",
+      "title": "Las acciones de KLX Energy suben tras aprobar recompra de 10 millones",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-klx-energy-suben-tras-aprobar-recompra-de-10-millones-3971973",
+      "summary": "",
+      "published": "2026-12-21T21:35:24+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
+      "link": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
+      "summary": "A joint venture between AT&T, Verizon and T-Mobile is linking up with AST SpaceMobile, which acts as a chief rival to SpaceX in the satellite-technology market.",
+      "published": "2026-12-21T21:32:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "IA en 2027: ¿sigue siendo buena opción de inversión?",
-      "link": "https://es.investing.com/news/stock-market-news/ia-en-2027-sigue-siendo-buena-opcion-de-inversion-3971377",
+      "title": "Capital One to buy Cars.com for about $993 million",
+      "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+      "summary": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+      "published": "2026-12-21T21:05:55+00:00",
+      "source_short": "CNBC",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "El último lanzamiento de Anthropic golpea las acciones de Autodesk y Synopsys",
+      "link": "https://es.investing.com/news/stock-market-news/el-ultimo-lanzamiento-de-anthropic-golpea-las-acciones-de-autodesk-y-synopsys-3971919",
       "summary": "",
-      "published": "2026-12-21T11:51:31+00:00",
+      "published": "2026-12-21T20:46:16+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "¿Por qué se dispara hoy la acción de X Energy?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-x-energy-93CH-3971364",
+      "title": "Las acciones de SpaceX donadas por Musk llegan a niños de EE.UU. a través de las Cuentas Trump",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-spacex-donadas-por-musk-llegan-a-ninos-de-eeuu-a-traves-de-las-cuentas-trump-3971915",
       "summary": "",
-      "published": "2026-12-21T11:42:29+00:00",
+      "published": "2026-12-21T20:41:07+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "¿Por qué las acciones de Vistra se disparan hoy?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-vistra-se-disparan-hoy-93CH-3971363",
+      "title": "Acciones de AlTi Global suben por negociaciones de compra",
+      "link": "https://es.investing.com/news/stock-market-news/acciones-de-alti-global-suben-por-negociaciones-de-compra-3971913",
       "summary": "",
-      "published": "2026-12-21T11:42:27+00:00",
+      "published": "2026-12-21T20:33:31+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "¿Por qué sube hoy la acción de Logista?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-logista-93CH-3971341",
+      "title": "¿Por qué se desploman hoy las acciones de Viking Therapeutics?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-desploman-hoy-las-acciones-de-viking-therapeutics-93CH-3971910",
       "summary": "",
-      "published": "2026-12-21T11:39:42+00:00",
+      "published": "2026-12-21T20:32:45+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "El estratega de BTIG advierte a los inversores que no persigan el rally bursátil",
-      "link": "https://es.investing.com/news/stock-market-news/el-estratega-de-btig-advierte-a-los-inversores-que-no-persigan-el-rally-bursatil-3971365",
-      "summary": "",
-      "published": "2026-12-21T11:36:41+00:00",
-      "source_short": "Investing",
+      "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+      "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+      "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
+      "published": "2026-12-21T20:15:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
+      "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
+      "summary": "“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”",
+      "published": "2026-12-21T20:00:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "published": "2026-12-21T20:00:00+00:00",
+      "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -642,45 +687,27 @@
       "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
       "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
       "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
-      "published": "2026-12-21T11:15:00+00:00",
+      "published": "2026-12-21T19:30:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Citadel Securities dodged the AI stock slump. Now a sudden shift in how companies use the service has it turning bullish.",
-      "link": "https://www.marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories",
-      "summary": "The market maker attributes stronger underlying fundamentals and more favorable valuations to the bullish outlook.",
-      "published": "2026-12-21T11:08:00+00:00",
+      "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
+      "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+      "summary": "Coverage for first aid and safety supplies dropped the most, followed by eyewear",
+      "published": "2026-12-21T19:08:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "‘I almost blew a gasket’: I put $5,000 in a 529 for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-      "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-      "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
-      "published": "2026-12-21T10:15:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Nicolas Cage’s beachfront Malibu home is boarded up, still threatened by huge sinkhole",
-      "link": "https://www.marketwatch.com/story/nicolas-cages-beachfront-malibu-home-is-boarded-up-still-threatened-by-huge-sinkhole-e69fa937?mod=mw_rss_topstories",
-      "summary": "Actor Nicolas Cage’s Malibu home has suffered yet another setback, with several parts of the property now being boarded up due to storms—months after it was reported that a massive sinkhole had appeared at the home.",
-      "published": "2026-12-21T10:03:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "TV host Andy Cohen buys a $3.1 million condo in a historic West Village building he already lives in",
-      "link": "https://www.marketwatch.com/story/tv-host-andy-cohen-buys-a-3-1-million-condo-in-a-historic-west-village-building-he-already-lives-in-c20efc4a?mod=mw_rss_topstories",
-      "summary": "Andy Cohen just snapped up even more space in the West Village, after buying a $3.1 million condo.",
-      "published": "2026-12-21T09:58:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
+      "title": "Francia amplía préstamo a México por US$160 millones para impulsar transición energética",
+      "link": "https://www.bloomberglinea.com/latinoamerica/mexico/francia-amplia-prestamo-a-mexico-por-us160-millones-para-impulsar-transicion-energetica/",
+      "summary": "El crédito total de Francia a México suma US$267 millones.",
+      "published": "2026-12-21T18:35:14+00:00",
+      "source_short": "BB Línea",
+      "source_scope": "México",
       "tickers": []
     },
     {
@@ -729,15 +756,6 @@
       "tickers": []
     },
     {
-      "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-      "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-      "summary": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
-      "published": "2026-12-17T19:40:59+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
       "title": "Sheinbaum evalúa “candidatas y candidatos” para relevar a Jonathan Heath en Banxico",
       "link": "https://www.bloomberglinea.com/latinoamerica/mexico/sheinbaum-evalua-candidatas-y-candidatos-para-relevar-a-jonathan-heath-en-banxico/",
       "summary": "La presidenta dijo que es posible que envíe el nombramiento al Congreso hasta 2027.",
@@ -751,15 +769,6 @@
       "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
       "summary": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
       "published": "2026-12-17T15:09:51+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
-      "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
-      "summary": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
-      "published": "2026-12-17T13:51:23+00:00",
       "source_short": "CNBC",
       "source_scope": "Internacional",
       "tickers": []
@@ -889,20 +898,11 @@
       "source_short": "BB Línea",
       "source_scope": "México",
       "tickers": []
-    },
-    {
-      "title": "México pretende reducir 8% del consumo de energía al final del sexenio de Sheinbaum",
-      "link": "https://www.bloomberglinea.com/latinoamerica/mexico/mexico-pretende-reducir-8-del-consumo-de-energia-al-final-del-sexenio-de-sheinbaum/",
-      "summary": "La Secretaría de Energía mexicana presentó sus Programas de Eficiencia Energética 2026-2030 que incluyen 41 normas que se aplicarán al consumo de energía",
-      "published": "2026-12-02T21:33:56+00:00",
-      "source_short": "BB Línea",
-      "source_scope": "México",
-      "tickers": []
     }
   ],
   "totales": {
-    "articulos": 177,
-    "acciones_con_noticias": 19,
+    "articulos": 178,
+    "acciones_con_noticias": 21,
     "sin_accion": 36
   }
 }
