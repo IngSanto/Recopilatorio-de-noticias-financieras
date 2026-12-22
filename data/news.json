@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T02:47:54.539948+00:00",
+  "generated_at": "2026-12-22T11:59:10.636922+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -9,7 +9,7 @@
       "lang": "es",
       "site_url": "https://www.bloomberglinea.com/latinoamerica/mexico/",
       "article_count": 100,
-      "ventana_horas": 9556.6,
+      "ventana_horas": 9565.8,
       "ok": true
     },
     {
@@ -20,7 +20,7 @@
       "lang": "es",
       "site_url": "https://es.investing.com/news/stock-market-news",
       "article_count": 10,
-      "ventana_horas": 4.9,
+      "ventana_horas": 1.8,
       "ok": true
     },
     {
@@ -31,7 +31,7 @@
       "lang": "en",
       "site_url": "https://www.cnbc.com/markets/",
       "article_count": 30,
-      "ventana_horas": 333.9,
+      "ventana_horas": 420.9,
       "ok": true
     },
     {
@@ -42,7 +42,7 @@
       "lang": "en",
       "site_url": "https://www.cnbc.com/finance/",
       "article_count": 30,
-      "ventana_horas": 320.4,
+      "ventana_horas": 325.1,
       "ok": true
     },
     {
@@ -64,121 +64,25 @@
       "lang": "en",
       "site_url": "https://www.marketwatch.com/",
       "article_count": 10,
-      "ventana_horas": 5.6,
+      "ventana_horas": 12.2,
       "ok": true
     }
   ],
   "tickers": [
-    {
-      "ticker": "JPM",
-      "name": "JPMorgan Chase",
-      "exchange": "NYSE",
-      "sector": "Banca",
-      "news": [
-        {
-          "title": "La Fed mantiene sin cambios los recargos de capital de JPMorgan y BofA hasta 2027",
-          "link": "https://es.investing.com/news/stock-market-news/la-fed-mantiene-sin-cambios-los-recargos-de-capital-de-jpmorgan-y-bofa-hasta-2027-3972029",
-          "summary": "",
-          "published": "2026-12-21T23:00:22+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        },
-        {
-          "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
-          "link": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
-          "summary": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
-          "published": "2026-12-17T14:30:01+00:00",
-          "source_short": "CNBC",
-          "source_scope": "Internacional"
-        },
-        {
-          "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-          "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
-          "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
-          "published": "2026-12-16T23:48:39+00:00",
-          "source_short": "CNBC",
-          "source_scope": "Internacional"
-        },
-        {
-          "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
-          "link": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
-          "summary": "JPMorgan global M&A chief Charlie Bouckaert said AI infrastructure spending will likely hit \"maximum velocity\" in 2027 before plateauing as constraints set in.",
-          "published": "2026-12-14T14:35:08+00:00",
-          "source_short": "CNBC",
-          "source_scope": "Internacional"
-        },
-        {
-          "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-          "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
-          "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
-          "published": "2026-12-09T14:35:28+00:00",
-          "source_short": "CNBC",
-          "source_scope": "Internacional"
-        },
-        {
-          "title": "Danesa CIP invertirá US$1.500 millones en dos proyectos de energía solar propuestos por el Gobierno de México",
-          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/danesa-cip-invertira-us1500-millones-en-dos-proyectos-de-energia-solar-propuestos-por-el-gobierno-de-mexico/",
-          "summary": "BNP Paribas, JPMorgan Chase Bank, Natixis CIB, Santander y Scotiabank aportaron financiamiento por US$990 millones para uno de los proyectos solares de CIP.",
-          "published": "2026-11-30T13:08:06+00:00",
-          "source_short": "BB Línea",
-          "source_scope": "México"
-        }
-      ]
-    },
-    {
-      "ticker": "SONY",
-      "name": "Sony",
-      "exchange": "NYSE",
-      "sector": "Tecnología",
-      "news": [
-        {
-          "title": "Las acciones de Tamron se desploman un 17% tras retirar Sony su oferta de adquisición",
-          "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-tamron-se-desploman-un-17-tras-retirar-sony-su-oferta-de-adquisicion-3972078",
-          "summary": "",
-          "published": "2026-12-22T02:14:21+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "NVDA",
-      "name": "Nvidia",
-      "exchange": "NASDAQ",
-      "sector": "Semiconductores",
-      "news": [
-        {
-          "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
-          "link": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
-          "summary": "The House approved an export-controls package after the Senate gave its OK over the weekend.",
-          "published": "2026-12-21T22:07:00+00:00",
-          "source_short": "MarketW",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "GOOGL",
-      "name": "Alphabet (Google)",
-      "exchange": "NASDAQ",
-      "sector": "Tecnología",
-      "news": [
-        {
-          "title": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
-          "link": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
-          "summary": "The launch of Gemini Agent and new AI models is helping Google flip a sluggish 2026 narrative.",
-          "published": "2026-12-21T21:30:00+00:00",
-          "source_short": "MarketW",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
     {
       "ticker": "PEMEX",
       "name": "Pemex",
       "exchange": "Estatal (deuda)",
       "sector": "Energía",
       "news": [
+        {
+          "title": "Pemex admite retrasos en distribución de combustibles pero niega desabasto",
+          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/pemex-admite-retrasos-en-distribucion-de-combustibles-pero-niega-desabasto/",
+          "summary": "Mantenimientos programados en refinerías y ductos, además de clima adverso, ocasionaron el cierre temporal de distintos puertos que provocaron retrasos puntuales.",
+          "published": "2026-12-22T03:45:27+00:00",
+          "source_short": "BB Línea",
+          "source_scope": "México"
+        },
         {
           "title": "Sheinbaum niega que Pemex siga recibiendo apoyos hasta 2029 como prevén S&P y HR Ratings",
           "link": "https://www.bloomberglinea.com/latinoamerica/mexico/sheinbaum-niega-que-pemex-siga-recibiendo-apoyos-hasta-2029-como-preven-sp-y-hr-ratings/",
@@ -254,6 +158,86 @@
       ]
     },
     {
+      "ticker": "ASML",
+      "name": "ASML",
+      "exchange": "NASDAQ",
+      "sector": "Semiconductores",
+      "news": [
+        {
+          "title": "Nvidia and ASML stock fall after Congress passes the Match Act. Why Beijing may hold its fire.",
+          "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+          "summary": "Semiconductor stocks are slumping Tuesday in premarket trade in the wake of the House following the Senate in passing export restriction laws, though analysts say China may wait before retaliating.",
+          "published": "2026-12-22T10:57:00+00:00",
+          "source_short": "MarketW",
+          "source_scope": "Internacional"
+        },
+        {
+          "title": "Las bolsas europeas suben con ganancias generalizadas pese a la caída de ASML",
+          "link": "https://es.investing.com/news/stock-market-news/las-bolsas-europeas-suben-con-ganancias-generalizadas-pese-a-la-caida-de-asml-3972359",
+          "summary": "",
+          "published": "2026-12-22T10:25:23+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "GS",
+      "name": "Goldman Sachs",
+      "exchange": "NYSE",
+      "sector": "Banca",
+      "news": [
+        {
+          "title": "Goldman’s economics team got more right than wrong — except the part that mattered most to your wallet",
+          "link": "https://www.marketwatch.com/story/goldmans-economics-team-got-more-right-than-wrong-except-the-part-that-mattered-most-to-your-wallet-026dc1c2?mod=mw_rss_topstories",
+          "summary": "In a year of surprises, Goldman Sachs economists was good at predicting how the economy would evolve — with one notable miss.",
+          "published": "2026-12-22T10:18:00+00:00",
+          "source_short": "MarketW",
+          "source_scope": "Internacional"
+        },
+        {
+          "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+          "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+          "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
+          "published": "2026-12-09T14:35:28+00:00",
+          "source_short": "CNBC",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "name": "Nvidia",
+      "exchange": "NASDAQ",
+      "sector": "Semiconductores",
+      "news": [
+        {
+          "title": "Nvidia and ASML stock fall after Congress passes the Match Act. Why Beijing may hold its fire.",
+          "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+          "summary": "Semiconductor stocks are slumping Tuesday in premarket trade in the wake of the House following the Senate in passing export restriction laws, though analysts say China may wait before retaliating.",
+          "published": "2026-12-22T10:57:00+00:00",
+          "source_short": "MarketW",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "INTC",
+      "name": "Intel",
+      "exchange": "NASDAQ",
+      "sector": "Semiconductores",
+      "news": [
+        {
+          "title": "Intel obtiene compromisos de China por chips de IA por más de 20.000 millones de dólares",
+          "link": "https://es.investing.com/news/stock-market-news/intel-obtiene-compromisos-de-china-por-chips-de-ia-por-mas-de-20000-millones-de-dolares-3972361",
+          "summary": "",
+          "published": "2026-12-22T10:33:05+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
       "ticker": "CFE",
       "name": "Comisión Federal de Electricidad",
       "exchange": "Estatal (deuda)",
@@ -312,6 +296,54 @@
           "link": "https://www.bloomberglinea.com/latinoamerica/mexico/cfe-presenta-proyectos-de-redes-electricas-y-centrales-a-la-industria-privada/",
           "summary": "La empresa hizo pública la reunión con la industria cuatro días después de presentarlo en un roadshow en Ciudad de México.",
           "published": "2026-10-28T00:47:15+00:00",
+          "source_short": "BB Línea",
+          "source_scope": "México"
+        }
+      ]
+    },
+    {
+      "ticker": "JPM",
+      "name": "JPMorgan Chase",
+      "exchange": "NYSE",
+      "sector": "Banca",
+      "news": [
+        {
+          "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+          "link": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+          "summary": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
+          "published": "2026-12-17T14:30:01+00:00",
+          "source_short": "CNBC",
+          "source_scope": "Internacional"
+        },
+        {
+          "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+          "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+          "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
+          "published": "2026-12-16T23:48:39+00:00",
+          "source_short": "CNBC",
+          "source_scope": "Internacional"
+        },
+        {
+          "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+          "link": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+          "summary": "JPMorgan global M&A chief Charlie Bouckaert said AI infrastructure spending will likely hit \"maximum velocity\" in 2027 before plateauing as constraints set in.",
+          "published": "2026-12-14T14:35:08+00:00",
+          "source_short": "CNBC",
+          "source_scope": "Internacional"
+        },
+        {
+          "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+          "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+          "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
+          "published": "2026-12-09T14:35:28+00:00",
+          "source_short": "CNBC",
+          "source_scope": "Internacional"
+        },
+        {
+          "title": "Danesa CIP invertirá US$1.500 millones en dos proyectos de energía solar propuestos por el Gobierno de México",
+          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/danesa-cip-invertira-us1500-millones-en-dos-proyectos-de-energia-solar-propuestos-por-el-gobierno-de-mexico/",
+          "summary": "BNP Paribas, JPMorgan Chase Bank, Natixis CIB, Santander y Scotiabank aportaron financiamiento por US$990 millones para uno de los proyectos solares de CIP.",
+          "published": "2026-11-30T13:08:06+00:00",
           "source_short": "BB Línea",
           "source_scope": "México"
         }
@@ -378,22 +410,6 @@
       "name": "IBM",
       "exchange": "NYSE",
       "sector": "Tecnología",
-      "news": [
-        {
-          "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-          "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
-          "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
-          "published": "2026-12-09T14:35:28+00:00",
-          "source_short": "CNBC",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "GS",
-      "name": "Goldman Sachs",
-      "exchange": "NYSE",
-      "sector": "Banca",
       "news": [
         {
           "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
@@ -584,29 +600,101 @@
   ],
   "sin_accion": [
     {
-      "title": "SpaceX apunta a la recuperación histórica del Starship tras el vuelo 16",
-      "link": "https://es.investing.com/news/stock-market-news/spacex-apunta-a-la-recuperacion-historica-del-starship-tras-el-vuelo-16-3972087",
-      "summary": "",
-      "published": "2026-12-22T02:29:49+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "543% y contando: la mejor selección de nuestra IA para 2026 aún no se ha vendido",
-      "link": "https://es.investing.com/news/stock-market-news/543-y-contando-la-mejor-seleccion-de-nuestra-ia-para-2026-aun-no-se-ha-vendido-3972085",
-      "summary": "",
-      "published": "2026-12-22T02:17:30+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Is it fair to ask a family member for a loan right before Christmas?",
-      "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-      "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
-      "published": "2026-12-22T01:35:00+00:00",
+      "title": "Why history suggests the S&P 500 can reach 8,500 by May, according to Tom Lee",
+      "link": "https://www.marketwatch.com/story/why-history-suggests-the-s-p-500-can-reach-8-500-by-may-according-to-tom-lee-8bc9ed12?mod=mw_rss_topstories",
+      "summary": "A record high may come in 2027, but investors should not try and time the market.",
+      "published": "2026-12-22T11:57:00+00:00",
       "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "El manual de BofA para el rally de Navidad 2026: señales y niveles del S&P 500",
+      "link": "https://es.investing.com/news/stock-market-news/el-manual-de-bofa-para-el-rally-de-navidad-2026-senales-y-niveles-del-sp-500-3972436",
+      "summary": "",
+      "published": "2026-12-22T11:35:44+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de FMC?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-fmc-93CH-3972426",
+      "summary": "",
+      "published": "2026-12-22T11:25:16+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Las acciones de FMC caen tras suspender su dividendo trimestral",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-fmc-caen-tras-suspender-su-dividendo-trimestral-93CH-3972411",
+      "summary": "",
+      "published": "2026-12-22T11:08:01+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "La exposición bajista sigue elevada pese a la cobertura de cortos",
+      "link": "https://es.investing.com/news/stock-market-news/la-exposicion-bajista-sigue-elevada-pese-a-la-cobertura-de-cortos-3972391",
+      "summary": "",
+      "published": "2026-12-22T10:53:32+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "My friend of 35 years is obsessed with other people’s mortgages and house values. Is it time to end the friendship?",
+      "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+      "summary": "“We’re both married, and over the decades we’ve raised children.”",
+      "published": "2026-12-22T10:15:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Why Citi says stocks have room to breathe right now, yet are missing a crucial spark",
+      "link": "https://www.marketwatch.com/story/why-citi-says-stocks-have-room-to-breathe-right-now-yet-are-missing-a-crucial-spark-9c095461?mod=mw_rss_topstories",
+      "summary": "Earnings revisions have slowed markedly in the last quarter of 2026, removing some of the impetus behind stocks. Good fourth-quarter numbers hitting the tape in January could fuel further gains.",
+      "published": "2026-12-22T10:13:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Las bolsas cogen ritmo alcista: ¿viene el rally de Navidad?",
+      "link": "https://es.investing.com/news/stock-market-news/las-bolsas-cogen-ritmo-alcista-viene-el-rally-de-navidad-3972355",
+      "summary": "",
+      "published": "2026-12-22T10:05:01+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "The $537 million personal real-estate portfolio of Mark Zuckerberg and Priscilla Chan",
+      "link": "https://www.marketwatch.com/story/the-537-million-personal-real-estate-portfolio-of-mark-zuckerberg-and-priscilla-chan-490bd6ee?mod=mw_rss_topstories",
+      "summary": "Mark Zuckerberg and his wife, Priscilla Chan, have officially become a family of six—and their newborn son will have no shortage of extraordinary places to call home.",
+      "published": "2026-12-22T10:05:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "‘Million Dollar Listing’ star Josh Flagg’s real estate empire grows with a $17.2 million NYC purchase",
+      "link": "https://www.marketwatch.com/story/million-dollar-listing-star-josh-flaggs-real-estate-empire-grows-with-a-17-2-million-nyc-purchase-82f36c33?mod=mw_rss_topstories",
+      "summary": "Josh Flagg has expanded his impressive real estate portfolio with the $17.2 million purchase of three buildings on New York City’s prestigious Upper East Side.",
+      "published": "2026-12-22T09:58:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Jefferies mejora la calificación de Askul por perspectivas de beneficios",
+      "link": "https://es.investing.com/news/stock-market-news/jefferies-mejora-la-calificacion-de-askul-por-perspectivas-de-beneficios-93CH-3972348",
+      "summary": "",
+      "published": "2026-12-22T09:56:29+00:00",
+      "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -614,7 +702,25 @@
       "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
       "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
       "summary": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
-      "published": "2026-12-22T01:14:14+00:00",
+      "published": "2026-12-22T05:53:00+00:00",
+      "source_short": "CNBC",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+      "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+      "published": "2026-12-22T05:35:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+      "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+      "summary": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.",
+      "published": "2026-12-22T02:48:32+00:00",
       "source_short": "CNBC",
       "source_scope": "Internacional",
       "tickers": []
@@ -629,92 +735,11 @@
       "tickers": []
     },
     {
-      "title": "Los futuros de EE.UU. se estabilizan tras cuatro sesiones al alza en Wall St",
-      "link": "https://es.investing.com/news/stock-market-news/los-futuros-de-eeuu-se-estabilizan-tras-cuatro-sesiones-al-alza-en-wall-st-3972047",
-      "summary": "",
-      "published": "2026-12-22T00:08:56+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-      "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-      "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
-      "published": "2026-12-21T23:45:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-      "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-      "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
-      "published": "2026-12-21T23:35:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
-      "link": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
-      "summary": "More than 70 million children have a Trump account in their name, and more than 30 million accounts have funds waiting to be claimed",
-      "published": "2026-12-21T23:25:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Buy-now-pay-later may push teens to overspend. Here’s how to prepare them.",
-      "link": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
-      "summary": "Those pervasive consumer installment loans are a ‘slippery slope’ for young consumers",
-      "published": "2026-12-21T22:47:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Perella Weinberg pierde su tercer banquero sénior de salud ante Ducera",
-      "link": "https://es.investing.com/news/stock-market-news/perella-weinberg-pierde-su-tercer-banquero-senior-de-salud-ante-ducera-93CH-3972014",
-      "summary": "",
-      "published": "2026-12-21T22:44:41+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "DC Blox estudia su venta mientras busca capital para expandir sus centros de datos",
-      "link": "https://es.investing.com/news/stock-market-news/dc-blox-estudia-su-venta-mientras-busca-capital-para-expandir-sus-centros-de-datos-93CH-3972011",
-      "summary": "",
-      "published": "2026-12-21T22:39:42+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Trump impone un arancel del 100% a las importaciones de carbón antracita citando riesgos de seguridad",
-      "link": "https://es.investing.com/news/stock-market-news/trump-impone-un-arancel-del-100-a-las-importaciones-de-carbon-antracita-citando-riesgos-de-seguridad-3972003",
-      "summary": "",
-      "published": "2026-12-21T22:26:56+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
       "title": "Christmas tree indicator points to cautious consumer spending",
       "link": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
       "summary": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
       "published": "2026-12-21T21:47:30+00:00",
       "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone",
-      "link": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories",
-      "summary": "Anthropic’s stock pares losses but still ends lower on its first day in the Nasdaq-100.",
-      "published": "2026-12-21T21:47:00+00:00",
-      "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -824,15 +849,6 @@
       "published": "2026-12-16T12:17:29+00:00",
       "source_short": "BB Línea",
       "source_scope": "México",
-      "tickers": []
-    },
-    {
-      "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
-      "link": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
-      "summary": "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations.",
-      "published": "2026-12-16T01:30:39+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
       "tickers": []
     },
     {
