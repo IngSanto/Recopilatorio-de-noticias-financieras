@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T01:39:47.437918+00:00",
+  "generated_at": "2026-12-24T11:52:08.490743+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -20,7 +20,7 @@
       "lang": "es",
       "site_url": "https://es.investing.com/news/stock-market-news",
       "article_count": 10,
-      "ventana_horas": 5.8,
+      "ventana_horas": 2.9,
       "ok": true
     },
     {
@@ -31,7 +31,7 @@
       "lang": "en",
       "site_url": "https://www.cnbc.com/markets/",
       "article_count": 30,
-      "ventana_horas": 408.2,
+      "ventana_horas": 413.8,
       "ok": true
     },
     {
@@ -64,126 +64,22 @@
       "lang": "en",
       "site_url": "https://www.marketwatch.com/",
       "article_count": 10,
-      "ventana_horas": 3.8,
+      "ventana_horas": 10.9,
       "ok": true
     }
   ],
   "tickers": [
     {
-      "ticker": "AMZN",
-      "name": "Amazon",
-      "exchange": "NASDAQ",
-      "sector": "Retail / Nube",
-      "news": [
-        {
-          "title": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
-          "link": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories",
-          "summary": "‘One friend is a terrible gift giver, choosing cheap items from Amazon that I would feel bad giving anyone’",
-          "published": "2026-12-23T21:04:00+00:00",
-          "source_short": "MarketW",
-          "source_scope": "Internacional"
-        },
-        {
-          "title": "Amazon nombra a la argentina Rocio Jalil como nueva directora en México",
-          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/amazon-nombra-a-la-argentina-rocio-jalil-como-nueva-directora-en-mexico/",
-          "summary": "El gigante del comercio electrónico dijo que su actual country manager en México, Pedro Huerta, asumirá un nuevo rol en EE.UU.",
-          "published": "2026-12-01T01:05:26+00:00",
-          "source_short": "BB Línea",
-          "source_scope": "México"
-        }
-      ]
-    },
-    {
-      "ticker": "MU",
-      "name": "Micron",
-      "exchange": "NASDAQ",
-      "sector": "Semiconductores",
-      "news": [
-        {
-          "title": "Las acciones de Wolfspeed suben tras formalizar Micron una participación del 9,6%",
-          "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-wolfspeed-suben-tras-formalizar-micron-una-participacion-del-96-3974027",
-          "summary": "",
-          "published": "2026-12-23T22:40:43+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "NVDA",
-      "name": "Nvidia",
-      "exchange": "NASDAQ",
-      "sector": "Semiconductores",
-      "news": [
-        {
-          "title": "¿Por qué sube hoy la acción de NVIDIA?",
-          "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-nvidia-93CH-3973907",
-          "summary": "",
-          "published": "2026-12-23T20:26:16+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "TSLA",
-      "name": "Tesla",
-      "exchange": "NASDAQ",
-      "sector": "Automotriz",
-      "news": [
-        {
-          "title": "Tesla entrega el primer Cybercab a un comprador privado",
-          "link": "https://es.investing.com/news/stock-market-news/tesla-entrega-el-primer-cybercab-a-un-comprador-privado-3973904",
-          "summary": "",
-          "published": "2026-12-23T20:17:14+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "TM",
-      "name": "Toyota",
+      "ticker": "DB",
+      "name": "Deutsche Bank",
       "exchange": "NYSE",
-      "sector": "Automotriz",
+      "sector": "Banca",
       "news": [
         {
-          "title": "Honda o Toyota: ¿Puede Nissan cerrar un acuerdo esta vez y cuál es más probable?",
-          "link": "https://es.investing.com/news/stock-market-news/honda-o-toyota-puede-nissan-cerrar-un-acuerdo-esta-vez-y-cual-es-mas-probable-3973892",
+          "title": "Los 3 mejores valores de equipos semicap de Deutsche Bank para 2027",
+          "link": "https://es.investing.com/news/stock-market-news/los-3-mejores-valores-de-equipos-semicap-de-deutsche-bank-para-2027-3974233",
           "summary": "",
-          "published": "2026-12-23T19:27:36+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "NSANY",
-      "name": "Nissan",
-      "exchange": "OTC",
-      "sector": "Automotriz",
-      "news": [
-        {
-          "title": "Honda o Toyota: ¿Puede Nissan cerrar un acuerdo esta vez y cuál es más probable?",
-          "link": "https://es.investing.com/news/stock-market-news/honda-o-toyota-puede-nissan-cerrar-un-acuerdo-esta-vez-y-cual-es-mas-probable-3973892",
-          "summary": "",
-          "published": "2026-12-23T19:27:36+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "HMC",
-      "name": "Honda",
-      "exchange": "NYSE",
-      "sector": "Automotriz",
-      "news": [
-        {
-          "title": "Honda o Toyota: ¿Puede Nissan cerrar un acuerdo esta vez y cuál es más probable?",
-          "link": "https://es.investing.com/news/stock-market-news/honda-o-toyota-puede-nissan-cerrar-un-acuerdo-esta-vez-y-cual-es-mas-probable-3973892",
-          "summary": "",
-          "published": "2026-12-23T19:27:36+00:00",
+          "published": "2026-12-24T11:02:41+00:00",
           "source_short": "Investing",
           "source_scope": "Internacional"
         }
@@ -494,6 +390,22 @@
       ]
     },
     {
+      "ticker": "AMZN",
+      "name": "Amazon",
+      "exchange": "NASDAQ",
+      "sector": "Retail / Nube",
+      "news": [
+        {
+          "title": "Amazon nombra a la argentina Rocio Jalil como nueva directora en México",
+          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/amazon-nombra-a-la-argentina-rocio-jalil-como-nueva-directora-en-mexico/",
+          "summary": "El gigante del comercio electrónico dijo que su actual country manager en México, Pedro Huerta, asumirá un nuevo rol en EE.UU.",
+          "published": "2026-12-01T01:05:26+00:00",
+          "source_short": "BB Línea",
+          "source_scope": "México"
+        }
+      ]
+    },
+    {
       "ticker": "BNS",
       "name": "Scotiabank",
       "exchange": "NYSE",
@@ -640,20 +552,20 @@
   ],
   "sin_accion": [
     {
-      "title": "Los futuros de las acciones de EE.UU. se estabilizan tras las ganancias en Wall Street",
-      "link": "https://es.investing.com/news/stock-market-news/los-futuros-de-las-acciones-de-eeuu-se-estabilizan-tras-las-ganancias-en-wall-street-3974114",
-      "summary": "",
-      "published": "2026-12-24T01:13:56+00:00",
-      "source_short": "Investing",
+      "title": "Davidoff maker warms to fifth offer from Marlboro owner and partner. Here’s what changed their minds.",
+      "link": "https://www.marketwatch.com/story/davidoff-maker-warms-to-fifth-offer-from-marlboro-owner-and-partner-heres-what-changed-their-minds-4d42a5ed?mod=mw_rss_topstories",
+      "summary": "Davidoff maker Imperial Brands said it would be “minded to recommend” a takeover offer from Altria and Japan Tobacco.",
+      "published": "2026-12-24T11:42:00+00:00",
+      "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-      "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-      "summary": "“Her employer does not offer any retirement plan.”",
-      "published": "2026-12-24T00:45:00+00:00",
-      "source_short": "MarketW",
+      "title": "Los cinco deseos navideños de B. Riley para el fintech en 2027",
+      "link": "https://es.investing.com/news/stock-market-news/los-cinco-deseos-navidenos-de-b-riley-para-el-fintech-en-2027-3974236",
+      "summary": "",
+      "published": "2026-12-24T11:33:47+00:00",
+      "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -661,89 +573,98 @@
       "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
       "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
       "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
-      "published": "2026-12-24T00:45:00+00:00",
+      "published": "2026-12-24T11:30:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "SK Hynix invertirá 10.000 millones de dólares en IA y semiconductores",
-      "link": "https://es.investing.com/news/stock-market-news/sk-hynix-invertira-10000-millones-de-dolares-en-ia-y-semiconductores-3974071",
-      "summary": "",
-      "published": "2026-12-23T23:58:20+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
-      "link": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
-      "summary": "A five-year farm bill signed into law by President Donald Trump looks likely to help grocery chains and other food retailers, as it delays a plan to push more of the Supplemental Nutrition Assistance Program’s costs onto states.",
-      "published": "2026-12-23T22:13:00+00:00",
+      "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+      "published": "2026-12-24T11:15:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "OpenAI busca espacio de oficinas en Toronto para expandirse en Canadá",
-      "link": "https://es.investing.com/news/stock-market-news/openai-busca-espacio-de-oficinas-en-toronto-para-expandirse-en-canada-93CH-3974007",
-      "summary": "",
-      "published": "2026-12-23T22:07:31+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Las acciones de Relmada suben tras presentar solicitud IND para cáncer de vejiga",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-relmada-suben-tras-presentar-solicitud-ind-para-cancer-de-vejiga-3974000",
-      "summary": "",
-      "published": "2026-12-23T22:03:40+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
-      "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
-      "summary": "China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports.",
-      "published": "2026-12-23T22:03:00+00:00",
+      "title": "2 tax moves that millions of retirees still need to make before the Dec. 31 deadline",
+      "link": "https://www.marketwatch.com/story/2-tax-moves-that-millions-of-retirees-still-need-to-make-before-the-dec-31-deadline-c30ed1da?mod=mw_rss_topstories",
+      "summary": "You’re not too late yet, but it’s time to get those RMDs done and make charitable donations",
+      "published": "2026-12-24T11:00:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-      "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-      "summary": "“He’s promised to pay me back in full by the end of March.”",
-      "published": "2026-12-23T22:00:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
-      "link": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories",
-      "summary": "The artificial-intelligence company has returned to a $2 trillion valuation",
-      "published": "2026-12-23T21:44:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Las acciones de Resources Connection se disparan tras venta de Countsy por 74 millones",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-resources-connection-se-disparan-tras-venta-de-countsy-por-74-millones-3973924",
+      "title": "¿Por qué sube hoy la acción de Alstom?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-alstom-93CH-3974226",
       "summary": "",
-      "published": "2026-12-23T21:11:12+00:00",
+      "published": "2026-12-24T10:48:41+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "¿Por qué las acciones de CoreWeave suben hoy?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-coreweave-suben-hoy-93CH-3973906",
+      "title": "This bullish set-up for gold and silver has only occurred twice in 27 years. Here’s what could trigger it.",
+      "link": "https://www.marketwatch.com/story/this-bullish-set-up-for-gold-and-silver-has-only-occurred-twice-in-27-years-heres-what-could-trigger-it-349e1d49?mod=mw_rss_topstories",
+      "summary": "The Federal Reserve will lean dovish sooner than markets think. That’s bullish for precious metals",
+      "published": "2026-12-24T10:37:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Las acciones de Alstom suben tras contrato de 107 millones de euros en Brasil",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-alstom-suben-tras-contrato-de-107-millones-de-euros-en-brasil-93CH-3974219",
       "summary": "",
-      "published": "2026-12-23T20:24:43+00:00",
+      "published": "2026-12-24T10:06:25+00:00",
       "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Hockey star Artemi Panarin sells $6.8 million mansion in Connecticut",
+      "link": "https://www.marketwatch.com/story/hockey-star-artemi-panarin-sells-6-8-million-mansion-in-connecticut-83310604?mod=mw_rss_topstories",
+      "summary": "NHL star Artemi Panarin has scored 13 goals this season, but he’s also making impressive moves off the ice, selling his Greenwich, Conn. home for $6.8 million.",
+      "published": "2026-12-24T10:01:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "¿Por qué suben hoy las acciones de Abivax?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-suben-hoy-las-acciones-de-abivax-93CH-3974207",
+      "summary": "",
+      "published": "2026-12-24T09:18:53+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "¿Por qué se dispara hoy la acción de Andrada Mining?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-andrada-mining-93CH-3974206",
+      "summary": "",
+      "published": "2026-12-24T09:16:35+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Abivax sube tras presentar solicitud a la FDA para su fármaco obefazimod",
+      "link": "https://es.investing.com/news/stock-market-news/abivax-sube-tras-presentar-solicitud-a-la-fda-para-su-farmaco-obefazimod-3974202",
+      "summary": "",
+      "published": "2026-12-24T08:58:02+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+      "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+      "summary": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
+      "published": "2026-12-24T06:41:17+00:00",
+      "source_short": "CNBC",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -874,15 +795,6 @@
       "tickers": []
     },
     {
-      "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
-      "link": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
-      "summary": "New Delhi has been aggressively working to pivot the Indian economy toward exports, diversifying it from domestic consumption-led growth.",
-      "published": "2026-12-17T08:56:23+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
       "title": "México y EE.UU. estiran las negociaciones al último minuto del año para llegar a un acuerdo arancelario",
       "link": "https://www.bloomberglinea.com/latinoamerica/mexico/mexico-y-eeuu-estiran-las-negociaciones-al-ultimo-minuto-del-ano-para-llegar-a-un-acuerdo-arancelario/",
       "summary": "Trump y su embajador comercial, Jamieson Greer, se mostraron confiados de alcanzar un acuerdo con México en los próximos días.",
@@ -966,7 +878,7 @@
   ],
   "totales": {
     "articulos": 178,
-    "acciones_con_noticias": 24,
+    "acciones_con_noticias": 19,
     "sin_accion": 36
   }
 }
