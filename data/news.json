@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T01:28:13.495415+00:00",
+  "generated_at": "2026-12-26T11:13:24.982740+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -20,7 +20,7 @@
       "lang": "es",
       "site_url": "https://es.investing.com/news/stock-market-news",
       "article_count": 10,
-      "ventana_horas": 12.7,
+      "ventana_horas": 38.1,
       "ok": true
     },
     {
@@ -158,38 +158,6 @@
       ]
     },
     {
-      "ticker": "F",
-      "name": "Ford Motor Company",
-      "exchange": "NYSE",
-      "sector": "Automotriz",
-      "news": [
-        {
-          "title": "Ford revierte su advertencia y alerta de fugas de escape al conducir",
-          "link": "https://es.investing.com/news/stock-market-news/ford-revierte-su-advertencia-y-alerta-de-fugas-de-escape-al-conducir-3974450",
-          "summary": "",
-          "published": "2026-12-24T17:39:12+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "ABNB",
-      "name": "Airbnb",
-      "exchange": "NASDAQ",
-      "sector": "Viajes",
-      "news": [
-        {
-          "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-          "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-          "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
-          "published": "2026-12-24T16:34:28+00:00",
-          "source_short": "CNBC",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
       "ticker": "CFE",
       "name": "Comisión Federal de Electricidad",
       "exchange": "Estatal (deuda)",
@@ -258,6 +226,22 @@
           "published": "2026-10-28T00:47:15+00:00",
           "source_short": "BB Línea",
           "source_scope": "México"
+        }
+      ]
+    },
+    {
+      "ticker": "ABNB",
+      "name": "Airbnb",
+      "exchange": "NASDAQ",
+      "sector": "Viajes",
+      "news": [
+        {
+          "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+          "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+          "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
+          "published": "2026-12-24T16:34:28+00:00",
+          "source_short": "CNBC",
+          "source_scope": "Internacional"
         }
       ]
     },
@@ -536,6 +520,15 @@
   ],
   "sin_accion": [
     {
+      "title": "Aerolíneas Japan Airlines y ANA cancelan 117 vuelos por nevada en Japón",
+      "link": "https://es.investing.com/news/stock-market-news/aerolineas-japan-airlines-y-ana-cancelan-117-vuelos-por-nevada-en-japon-3974539",
+      "summary": "",
+      "published": "2026-12-26T08:14:01+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
       "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
       "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
@@ -630,15 +623,6 @@
       "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-tierras-raras-chinas-suben-ante-el-riesgo-de-represalias-por-las-restricciones-de-chips-de-eeuu-3974484",
       "summary": "",
       "published": "2026-12-25T04:24:49+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Softbank paraliza los planes de OPV de su centro de datos de IA",
-      "link": "https://es.investing.com/news/stock-market-news/softbank-paraliza-los-planes-de-opv-de-su-centro-de-datos-de-ia-3974481",
-      "summary": "",
-      "published": "2026-12-25T03:52:05+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
@@ -862,7 +846,7 @@
   ],
   "totales": {
     "articulos": 178,
-    "acciones_con_noticias": 18,
+    "acciones_con_noticias": 17,
     "sin_accion": 36
   }
 }
