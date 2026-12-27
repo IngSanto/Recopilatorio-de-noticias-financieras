@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T00:58:34.856602+00:00",
+  "generated_at": "2026-12-27T11:22:50.796094+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -20,7 +20,7 @@
       "lang": "es",
       "site_url": "https://es.investing.com/news/stock-market-news",
       "article_count": 10,
-      "ventana_horas": 44.6,
+      "ventana_horas": 50.4,
       "ok": true
     },
     {
@@ -64,11 +64,27 @@
       "lang": "en",
       "site_url": "https://www.marketwatch.com/",
       "article_count": 10,
-      "ventana_horas": 2.0,
+      "ventana_horas": 12.4,
       "ok": true
     }
   ],
   "tickers": [
+    {
+      "ticker": "UBS",
+      "name": "UBS",
+      "exchange": "NYSE",
+      "sector": "Banca",
+      "news": [
+        {
+          "title": "UBS selecciona sus 13 mejores valores biotecnológicos de pequeña y mediana capitalización para 2027",
+          "link": "https://es.investing.com/news/stock-market-news/ubs-selecciona-sus-13-mejores-valores-biotecnologicos-de-pequena-y-mediana-capitalizacion-para-2027-3974574",
+          "summary": "",
+          "published": "2026-12-27T08:04:11+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
     {
       "ticker": "PEMEX",
       "name": "Pemex",
@@ -158,6 +174,22 @@
       ]
     },
     {
+      "ticker": "ABNB",
+      "name": "Airbnb",
+      "exchange": "NASDAQ",
+      "sector": "Viajes",
+      "news": [
+        {
+          "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+          "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+          "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
+          "published": "2026-12-24T16:34:28+00:00",
+          "source_short": "CNBC",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
       "ticker": "CFE",
       "name": "Comisión Federal de Electricidad",
       "exchange": "Estatal (deuda)",
@@ -226,22 +258,6 @@
           "published": "2026-10-28T00:47:15+00:00",
           "source_short": "BB Línea",
           "source_scope": "México"
-        }
-      ]
-    },
-    {
-      "ticker": "ABNB",
-      "name": "Airbnb",
-      "exchange": "NASDAQ",
-      "sector": "Viajes",
-      "news": [
-        {
-          "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-          "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-          "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
-          "published": "2026-12-24T16:34:28+00:00",
-          "source_short": "CNBC",
-          "source_scope": "Internacional"
         }
       ]
     },
@@ -520,6 +536,42 @@
   ],
   "sin_accion": [
     {
+      "title": "China pide coordinación para estabilizar su mercado de valores",
+      "link": "https://es.investing.com/news/stock-market-news/china-pide-coordinacion-para-estabilizar-su-mercado-de-valores-3974572",
+      "summary": "",
+      "published": "2026-12-27T06:41:51+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+      "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+      "published": "2026-12-27T06:27:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Israel mata al comandante militar de Hezbolá cerca de Beirut",
+      "link": "https://es.investing.com/news/stock-market-news/israel-mata-al-comandante-militar-de-hezbola-cerca-de-beirut-93CH-3974570",
+      "summary": "",
+      "published": "2026-12-27T05:29:02+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Musk dice que SpaceX dará dos acciones a nuevas cuentas infantiles reclamadas",
+      "link": "https://es.investing.com/news/stock-market-news/musk-dice-que-spacex-dara-dos-acciones-a-nuevas-cuentas-infantiles-reclamadas-3974565",
+      "summary": "",
+      "published": "2026-12-27T03:09:24+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
       "title": "SK Hynix inicia la producción en masa de sus chips HBM4E de próxima generación",
       "link": "https://es.investing.com/news/stock-market-news/sk-hynix-inicia-la-produccion-en-masa-de-sus-chips-hbm4e-de-proxima-generacion-3974563",
       "summary": "",
@@ -583,46 +635,10 @@
       "tickers": []
     },
     {
-      "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
-      "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-      "summary": "“We’re both married, and over the decades we’ve raised children.”",
-      "published": "2026-12-26T18:30:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
       "title": "Renault advierte a propietarios del Alpine A390 de no conducirlo",
       "link": "https://es.investing.com/news/stock-market-news/renault-advierte-a-propietarios-del-alpine-a390-de-no-conducirlo-3974549",
       "summary": "",
       "published": "2026-12-26T15:46:22+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Aerolíneas Japan Airlines y ANA cancelan 117 vuelos por nevada en Japón",
-      "link": "https://es.investing.com/news/stock-market-news/aerolineas-japan-airlines-y-ana-cancelan-117-vuelos-por-nevada-en-japon-3974539",
-      "summary": "",
-      "published": "2026-12-26T08:14:01+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "China planea aumentar el gasto fiscal en 2027 para impulsar el crecimiento",
-      "link": "https://es.investing.com/news/stock-market-news/china-planea-aumentar-el-gasto-fiscal-en-2027-para-impulsar-el-crecimiento-93CH-3974490",
-      "summary": "",
-      "published": "2026-12-25T06:19:15+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Las acciones de Japón Tobacco suben tras el respaldo de Imperial Brands a la oferta conjunta con Altria",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-japon-tobacco-suben-tras-el-respaldo-de-imperial-brands-a-la-oferta-conjunta-con-altria-3974488",
-      "summary": "",
-      "published": "2026-12-25T05:38:58+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
@@ -846,7 +862,7 @@
   ],
   "totales": {
     "articulos": 178,
-    "acciones_con_noticias": 17,
+    "acciones_con_noticias": 18,
     "sin_accion": 36
   }
 }
