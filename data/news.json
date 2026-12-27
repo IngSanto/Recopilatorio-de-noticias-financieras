@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T11:22:50.796094+00:00",
+  "generated_at": "2026-12-27T18:33:54.459883+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -20,7 +20,7 @@
       "lang": "es",
       "site_url": "https://es.investing.com/news/stock-market-news",
       "article_count": 10,
-      "ventana_horas": 50.4,
+      "ventana_horas": 25.8,
       "ok": true
     },
     {
@@ -64,11 +64,35 @@
       "lang": "en",
       "site_url": "https://www.marketwatch.com/",
       "article_count": 10,
-      "ventana_horas": 12.4,
+      "ventana_horas": 5.2,
       "ok": true
     }
   ],
   "tickers": [
+    {
+      "ticker": "BAC",
+      "name": "Bank of America",
+      "exchange": "NYSE",
+      "sector": "Banca",
+      "news": [
+        {
+          "title": "Bank of America elige las mejores acciones de Productos de primera necesidad de EE.UU. para 2027",
+          "link": "https://es.investing.com/news/stock-market-news/bank-of-america-elige-las-mejores-acciones-de-productos-de-primera-necesidad-de-eeuu-para-2027-3974582",
+          "summary": "",
+          "published": "2026-12-27T16:26:26+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        },
+        {
+          "title": "Relevo en Banxico: BofA espera defensor del mandato; Barclays prevé sesgo dovish",
+          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/relevo-en-banxico-bofa-espera-defensor-del-mandato-barclays-preve-sesgo-dovish/",
+          "summary": "Las filiales de Bank of America y Barclays en México compartieron sus expectativas ante la próxima salida de Jonathan Heath de la Junta de Gobierno del banco central.",
+          "published": "2026-12-07T13:39:06+00:00",
+          "source_short": "BB Línea",
+          "source_scope": "México"
+        }
+      ]
+    },
     {
       "ticker": "UBS",
       "name": "UBS",
@@ -390,22 +414,6 @@
       ]
     },
     {
-      "ticker": "BAC",
-      "name": "Bank of America",
-      "exchange": "NYSE",
-      "sector": "Banca",
-      "news": [
-        {
-          "title": "Relevo en Banxico: BofA espera defensor del mandato; Barclays prevé sesgo dovish",
-          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/relevo-en-banxico-bofa-espera-defensor-del-mandato-barclays-preve-sesgo-dovish/",
-          "summary": "Las filiales de Bank of America y Barclays en México compartieron sus expectativas ante la próxima salida de Jonathan Heath de la Junta de Gobierno del banco central.",
-          "published": "2026-12-07T13:39:06+00:00",
-          "source_short": "BB Línea",
-          "source_scope": "México"
-        }
-      ]
-    },
-    {
       "ticker": "AMZN",
       "name": "Amazon",
       "exchange": "NASDAQ",
@@ -536,20 +544,83 @@
   ],
   "sin_accion": [
     {
-      "title": "China pide coordinación para estabilizar su mercado de valores",
-      "link": "https://es.investing.com/news/stock-market-news/china-pide-coordinacion-para-estabilizar-su-mercado-de-valores-3974572",
+      "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
+      "link": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
+      "summary": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead",
+      "published": "2026-12-27T18:29:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "BofA identifica 5 oportunidades de mercado ante cambios demográficos en EE.UU.",
+      "link": "https://es.investing.com/news/stock-market-news/bofa-identifica-5-oportunidades-de-mercado-ante-cambios-demograficos-en-eeuu-3974585",
       "summary": "",
-      "published": "2026-12-27T06:41:51+00:00",
+      "published": "2026-12-27T17:34:52+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-      "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-      "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
-      "published": "2026-12-27T06:27:00+00:00",
+      "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+      "published": "2026-12-27T17:00:00+00:00",
       "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+      "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+      "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
+      "published": "2026-12-27T16:45:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Por qué Piper Sandler cree que podría producirse una sorprendente recuperación inmobiliaria en 2027",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-piper-sandler-cree-que-podria-producirse-una-sorprendente-recuperacion-inmobiliaria-en-2027-3974584",
+      "summary": "",
+      "published": "2026-12-27T16:35:15+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
+      "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+      "summary": "“My career was in finance, so I am savvier than many about money.”",
+      "published": "2026-12-27T16:25:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "published": "2026-12-27T15:30:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
+      "link": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
+      "summary": "Investors are often guilty of the ‘gambler’s fallacy.’ But here’s how the odds actually work.",
+      "published": "2026-12-27T15:25:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "China pide coordinación para estabilizar su mercado de valores",
+      "link": "https://es.investing.com/news/stock-market-news/china-pide-coordinacion-para-estabilizar-su-mercado-de-valores-3974572",
+      "summary": "",
+      "published": "2026-12-27T06:41:51+00:00",
+      "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -576,69 +647,6 @@
       "link": "https://es.investing.com/news/stock-market-news/sk-hynix-inicia-la-produccion-en-masa-de-sus-chips-hbm4e-de-proxima-generacion-3974563",
       "summary": "",
       "published": "2026-12-27T00:25:33+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-      "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-      "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
-      "published": "2026-12-26T19:58:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-      "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-      "summary": "“Her employer does not offer any retirement plan.”",
-      "published": "2026-12-26T19:30:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-      "summary": "“I cannot get my head around spending.”",
-      "published": "2026-12-26T19:15:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Rogers Communications de Canadá sufre un incidente de ciberseguridad que afecta a clientes de internet y televisión",
-      "link": "https://es.investing.com/news/stock-market-news/rogers-communications-de-canada-sufre-un-incidente-de-ciberseguridad-3974555",
-      "summary": "",
-      "published": "2026-12-26T18:53:05+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-      "published": "2026-12-26T18:45:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
-      "link": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
-      "summary": "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here’s how to protect yourself if airfares drop.",
-      "published": "2026-12-26T18:38:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Renault advierte a propietarios del Alpine A390 de no conducirlo",
-      "link": "https://es.investing.com/news/stock-market-news/renault-advierte-a-propietarios-del-alpine-a390-de-no-conducirlo-3974549",
-      "summary": "",
-      "published": "2026-12-26T15:46:22+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
