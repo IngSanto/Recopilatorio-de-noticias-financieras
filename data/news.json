@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T18:33:54.459883+00:00",
+  "generated_at": "2026-12-28T01:28:12.341298+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -20,7 +20,7 @@
       "lang": "es",
       "site_url": "https://es.investing.com/news/stock-market-news",
       "article_count": 10,
-      "ventana_horas": 25.8,
+      "ventana_horas": 18.6,
       "ok": true
     },
     {
@@ -31,7 +31,7 @@
       "lang": "en",
       "site_url": "https://www.cnbc.com/markets/",
       "article_count": 30,
-      "ventana_horas": 413.8,
+      "ventana_horas": 504.5,
       "ok": true
     },
     {
@@ -64,7 +64,7 @@
       "lang": "en",
       "site_url": "https://www.marketwatch.com/",
       "article_count": 10,
-      "ventana_horas": 5.2,
+      "ventana_horas": 9.6,
       "ok": true
     }
   ],
@@ -90,6 +90,22 @@
           "published": "2026-12-07T13:39:06+00:00",
           "source_short": "BB Línea",
           "source_scope": "México"
+        }
+      ]
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet (Google)",
+      "exchange": "NASDAQ",
+      "sector": "Tecnología",
+      "news": [
+        {
+          "title": "Google despliega salvaguardas en Gemini ante el temor al cifrado con IA",
+          "link": "https://es.investing.com/news/stock-market-news/google-despliega-salvaguardas-en-gemini-ante-el-temor-al-cifrado-con-ia-3974591",
+          "summary": "",
+          "published": "2026-12-27T22:30:09+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
         }
       ]
     },
@@ -544,6 +560,96 @@
   ],
   "sin_accion": [
     {
+      "title": "Japan’s megabanks are betting billions on India’s credit boom",
+      "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+      "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
+      "published": "2026-12-28T01:22:23+00:00",
+      "source_short": "CNBC",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Incidente cibernético en Maybank Singapur provoca transferencias no autorizadas",
+      "link": "https://es.investing.com/news/stock-market-news/incidente-cibernetico-en-maybank-singapur-provoca-transferencias-no-autorizadas-3974603",
+      "summary": "",
+      "published": "2026-12-28T01:18:15+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+      "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+      "published": "2026-12-28T01:02:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "published": "2026-12-28T00:30:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "SMFG de Japón adquirirá Yes Bank de India en un acuerdo de 8.100 millones de dólares",
+      "link": "https://es.investing.com/news/stock-market-news/smfg-de-japon-adquirira-yes-bank-de-india-en-un-acuerdo-de-8100-millones-de-dolares-3974597",
+      "summary": "",
+      "published": "2026-12-28T00:18:16+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
+      "link": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+      "summary": "“We have been under a rate lock with a major car-insurance company for a couple of years.”",
+      "published": "2026-12-28T00:15:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Los futuros de las acciones caen mientras Trump deja que la ley de chips de IA con China entre en vigor",
+      "link": "https://es.investing.com/news/stock-market-news/los-futuros-de-las-acciones-caen-mientras-trump-deja-que-la-ley-de-chips-de-ia-con-china-entre-en-vigor-3974594",
+      "summary": "",
+      "published": "2026-12-27T23:42:02+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+      "link": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
+      "summary": "For decades, the paycheck got you out of bed. Now, you need a new reason.",
+      "published": "2026-12-27T22:56:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Trump no firmará el proyecto de ley sobre chips para China, pero lo dejará entrar en vigor",
+      "link": "https://es.investing.com/news/stock-market-news/trump-dice-que-no-firmara-el-proyecto-de-ley-sobre-chips-para-china-pero-lo-dejara-convertirse-en-ley-3974589",
+      "summary": "",
+      "published": "2026-12-27T22:16:04+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+      "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+      "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
+      "published": "2026-12-27T21:54:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
       "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
       "link": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
       "summary": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead",
@@ -562,91 +668,10 @@
       "tickers": []
     },
     {
-      "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-      "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-      "published": "2026-12-27T17:00:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-      "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-      "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
-      "published": "2026-12-27T16:45:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
       "title": "Por qué Piper Sandler cree que podría producirse una sorprendente recuperación inmobiliaria en 2027",
       "link": "https://es.investing.com/news/stock-market-news/por-que-piper-sandler-cree-que-podria-producirse-una-sorprendente-recuperacion-inmobiliaria-en-2027-3974584",
       "summary": "",
       "published": "2026-12-27T16:35:15+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
-      "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
-      "summary": "“My career was in finance, so I am savvier than many about money.”",
-      "published": "2026-12-27T16:25:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-      "published": "2026-12-27T15:30:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
-      "link": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
-      "summary": "Investors are often guilty of the ‘gambler’s fallacy.’ But here’s how the odds actually work.",
-      "published": "2026-12-27T15:25:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "China pide coordinación para estabilizar su mercado de valores",
-      "link": "https://es.investing.com/news/stock-market-news/china-pide-coordinacion-para-estabilizar-su-mercado-de-valores-3974572",
-      "summary": "",
-      "published": "2026-12-27T06:41:51+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Israel mata al comandante militar de Hezbolá cerca de Beirut",
-      "link": "https://es.investing.com/news/stock-market-news/israel-mata-al-comandante-militar-de-hezbola-cerca-de-beirut-93CH-3974570",
-      "summary": "",
-      "published": "2026-12-27T05:29:02+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Musk dice que SpaceX dará dos acciones a nuevas cuentas infantiles reclamadas",
-      "link": "https://es.investing.com/news/stock-market-news/musk-dice-que-spacex-dara-dos-acciones-a-nuevas-cuentas-infantiles-reclamadas-3974565",
-      "summary": "",
-      "published": "2026-12-27T03:09:24+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "SK Hynix inicia la producción en masa de sus chips HBM4E de próxima generación",
-      "link": "https://es.investing.com/news/stock-market-news/sk-hynix-inicia-la-produccion-en-masa-de-sus-chips-hbm4e-de-proxima-generacion-3974563",
-      "summary": "",
-      "published": "2026-12-27T00:25:33+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
@@ -683,15 +708,6 @@
       "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
       "summary": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
       "published": "2026-12-23T15:16:06+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Japan’s megabanks are betting billions on India’s credit boom",
-      "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
-      "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
-      "published": "2026-12-23T05:07:39+00:00",
       "source_short": "CNBC",
       "source_scope": "Internacional",
       "tickers": []
@@ -870,7 +886,7 @@
   ],
   "totales": {
     "articulos": 178,
-    "acciones_con_noticias": 18,
+    "acciones_con_noticias": 19,
     "sin_accion": 36
   }
 }
