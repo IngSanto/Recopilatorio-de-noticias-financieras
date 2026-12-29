@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T23:28:56.006268+00:00",
+  "generated_at": "2026-12-29T03:53:30.038848+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -20,7 +20,7 @@
       "lang": "es",
       "site_url": "https://es.investing.com/news/stock-market-news",
       "article_count": 10,
-      "ventana_horas": 4.1,
+      "ventana_horas": 4.6,
       "ok": true
     },
     {
@@ -64,35 +64,11 @@
       "lang": "en",
       "site_url": "https://www.marketwatch.com/",
       "article_count": 10,
-      "ventana_horas": 5.0,
+      "ventana_horas": 8.9,
       "ok": true
     }
   ],
   "tickers": [
-    {
-      "ticker": "AMZN",
-      "name": "Amazon",
-      "exchange": "NASDAQ",
-      "sector": "Retail / Nube",
-      "news": [
-        {
-          "title": "El arriesgado negocio: el préstamo de 80.000 millones de dólares de Amazon con Nvidia",
-          "link": "https://es.investing.com/news/stock-market-news/el-arriesgado-negocio-el-prestamo-de-80000-millones-de-dolares-de-amazon-con-nvidia-3975108",
-          "summary": "",
-          "published": "2026-12-28T22:12:32+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        },
-        {
-          "title": "Amazon nombra a la argentina Rocio Jalil como nueva directora en México",
-          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/amazon-nombra-a-la-argentina-rocio-jalil-como-nueva-directora-en-mexico/",
-          "summary": "El gigante del comercio electrónico dijo que su actual country manager en México, Pedro Huerta, asumirá un nuevo rol en EE.UU.",
-          "published": "2026-12-01T01:05:26+00:00",
-          "source_short": "BB Línea",
-          "source_scope": "México"
-        }
-      ]
-    },
     {
       "ticker": "NVDA",
       "name": "Nvidia",
@@ -100,10 +76,10 @@
       "sector": "Semiconductores",
       "news": [
         {
-          "title": "El arriesgado negocio: el préstamo de 80.000 millones de dólares de Amazon con Nvidia",
-          "link": "https://es.investing.com/news/stock-market-news/el-arriesgado-negocio-el-prestamo-de-80000-millones-de-dolares-de-amazon-con-nvidia-3975108",
+          "title": "Singapur acusa a Megaspeed por presunto contrabando de chips Nvidia",
+          "link": "https://es.investing.com/news/stock-market-news/singapur-acusa-a-megaspeed-por-presunto-contrabando-de-chips-nvidia-3975201",
           "summary": "",
-          "published": "2026-12-28T22:12:32+00:00",
+          "published": "2026-12-29T02:15:39+00:00",
           "source_short": "Investing",
           "source_scope": "Internacional"
         }
@@ -390,6 +366,22 @@
       ]
     },
     {
+      "ticker": "AMZN",
+      "name": "Amazon",
+      "exchange": "NASDAQ",
+      "sector": "Retail / Nube",
+      "news": [
+        {
+          "title": "Amazon nombra a la argentina Rocio Jalil como nueva directora en México",
+          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/amazon-nombra-a-la-argentina-rocio-jalil-como-nueva-directora-en-mexico/",
+          "summary": "El gigante del comercio electrónico dijo que su actual country manager en México, Pedro Huerta, asumirá un nuevo rol en EE.UU.",
+          "published": "2026-12-01T01:05:26+00:00",
+          "source_short": "BB Línea",
+          "source_scope": "México"
+        }
+      ]
+    },
+    {
       "ticker": "BNS",
       "name": "Scotiabank",
       "exchange": "NYSE",
@@ -504,47 +496,92 @@
   ],
   "sin_accion": [
     {
-      "title": "Under Armour sube tras la compra de acciones por 23,3 millones de dólares por parte de Fairfax Financial",
-      "link": "https://es.investing.com/news/stock-market-news/under-armour-sube-tras-la-compra-de-acciones-por-233-millones-de-dolares-por-parte-de-fairfax-financial-3975131",
+      "title": "Las bolsas asiáticas rebotan mientras los inversores ignoran los ataques a Cuba y las restricciones a los chips",
+      "link": "https://es.investing.com/news/stock-market-news/las-bolsas-asiaticas-rebotan-mientras-los-inversores-ignoran-los-ataques-a-cuba-y-las-restricciones-a-los-chips-3975211",
       "summary": "",
-      "published": "2026-12-28T22:56:37+00:00",
+      "published": "2026-12-29T03:33:39+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "¿Por qué sube hoy la acción de IONQ?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-ionq-93CH-3975125",
+      "title": "La app china de IA Tipsy duplica su valoración a más de 1.000 millones de dólares",
+      "link": "https://es.investing.com/news/stock-market-news/la-app-china-de-ia-tipsy-duplica-su-valoracion-a-mas-de-1000-millones-de-dolares-3975208",
       "summary": "",
-      "published": "2026-12-28T22:40:27+00:00",
+      "published": "2026-12-29T03:24:30+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Axiom Solutions se une al S&P 500 mientras IonQ entra en el MidCap 400",
-      "link": "https://es.investing.com/news/stock-market-news/axiom-solutions-se-une-al-sp-500-mientras-ionq-entra-en-el-midcap-400-3975123",
+      "title": "¿Por qué caen hoy las acciones de China Vanke?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-china-vanke-93CH-3975205",
       "summary": "",
-      "published": "2026-12-28T22:32:32+00:00",
+      "published": "2026-12-29T02:51:01+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "¿Por qué sube hoy la acción de Under Armour?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-under-armour-93CH-3975104",
+      "title": "We fear our 401(k) will run out — so why do we treat our paychecks as infinite?",
+      "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+      "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+      "published": "2026-12-29T02:39:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "China Vanke planea reestructurar bonos domésticos por 1.900 millones de dólares",
+      "link": "https://es.investing.com/news/stock-market-news/china-vanke-planea-reestructurar-bonos-domesticos-por-1900-millones-de-dolares-3975203",
       "summary": "",
-      "published": "2026-12-28T22:06:46+00:00",
+      "published": "2026-12-29T02:37:37+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Block cerca de resolver demanda de Cash App con acuerdo de 150 millones",
-      "link": "https://es.investing.com/news/stock-market-news/block-cerca-de-resolver-demanda-de-cash-app-con-acuerdo-de-150-millones-3975097",
+      "title": "Standard Chartered sufre su segundo apagón bancario en Asia este mes",
+      "link": "https://es.investing.com/news/stock-market-news/standard-chartered-sufre-su-segundo-apagon-digital-en-asia-en-un-mes-3975196",
       "summary": "",
-      "published": "2026-12-28T21:45:59+00:00",
+      "published": "2026-12-29T01:51:47+00:00",
       "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "NEXTDC rechaza el plan de Goodman y Digital Realty por preocupaciones de control",
+      "link": "https://es.investing.com/news/stock-market-news/nextdc-rechaza-el-plan-de-goodman-y-digital-realty-por-preocupaciones-de-control-3975191",
+      "summary": "",
+      "published": "2026-12-29T01:39:19+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+      "published": "2026-12-29T01:30:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
+      "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+      "summary": "“He has given them until March 2027 to move out.”",
+      "published": "2026-12-29T01:15:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
+      "link": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
+      "summary": "Worried about awkward silence? Make small talk with the best of MarketWatch.",
+      "published": "2026-12-29T00:50:00+00:00",
+      "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -562,51 +599,6 @@
       "link": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
       "summary": "Nearly all Gulf Coast energy exports must squeeze past Cuba to reach global markets — any disruption could cause a supply glut",
       "published": "2026-12-28T20:55:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Anthropic retira un escáner oculto de Claude Desktop tras críticas",
-      "link": "https://es.investing.com/news/stock-market-news/anthropic-retira-un-escaner-oculto-de-claude-desktop-tras-criticas-3975051",
-      "summary": "",
-      "published": "2026-12-28T20:48:43+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.",
-      "link": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
-      "summary": "When picking dividend stocks, look beyond simply the yield",
-      "published": "2026-12-28T19:31:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
-      "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
-      "summary": "Coverage for first aid and safety supplies dropped the most, followed by eyewear",
-      "published": "2026-12-28T19:15:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
-      "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-      "summary": "“He has given them until March 2027 to move out.”",
-      "published": "2026-12-28T19:00:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "It’s not just chips — how new controls on exports to China could hit the broader AI trade",
-      "link": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
-      "summary": "Optical stocks are falling and rare earth stocks are rallying as Trump’s comments about the bill to restrict AI chip exports could spark retaliation from China.",
-      "published": "2026-12-28T18:13:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
