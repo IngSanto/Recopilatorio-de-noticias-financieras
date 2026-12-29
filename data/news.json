@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T12:58:13.898512+00:00",
+  "generated_at": "2026-12-29T20:55:31.872287+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -9,7 +9,7 @@
       "lang": "es",
       "site_url": "https://www.bloomberglinea.com/latinoamerica/mexico/",
       "article_count": 100,
-      "ventana_horas": 9633.1,
+      "ventana_horas": 9743.1,
       "ok": true
     },
     {
@@ -20,7 +20,7 @@
       "lang": "es",
       "site_url": "https://es.investing.com/news/stock-market-news",
       "article_count": 10,
-      "ventana_horas": 2.1,
+      "ventana_horas": 1.4,
       "ok": true
     },
     {
@@ -42,7 +42,7 @@
       "lang": "en",
       "site_url": "https://www.cnbc.com/finance/",
       "article_count": 30,
-      "ventana_horas": 451.3,
+      "ventana_horas": 472.7,
       "ok": true
     },
     {
@@ -64,78 +64,54 @@
       "lang": "en",
       "site_url": "https://www.marketwatch.com/",
       "article_count": 10,
-      "ventana_horas": 2.6,
+      "ventana_horas": 3.5,
       "ok": true
     }
   ],
   "tickers": [
     {
-      "ticker": "TSLA",
-      "name": "Tesla",
-      "exchange": "NASDAQ",
-      "sector": "Automotriz",
-      "news": [
-        {
-          "title": "Tesla vs. SpaceX: ¿Cuál es la mejor apuesta de Musk para 2027?",
-          "link": "https://es.investing.com/news/stock-market-news/tesla-vs-spacex-cual-es-la-mejor-apuesta-de-musk-para-2027-3975377",
-          "summary": "",
-          "published": "2026-12-29T12:26:38+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        },
-        {
-          "title": "La NHTSA amplía la investigación sobre manillas de Tesla a 3,7 millones de vehículos",
-          "link": "https://es.investing.com/news/stock-market-news/la-nhtsa-amplia-la-investigacion-sobre-manillas-de-tesla-a-37-millones-de-vehiculos-3975358",
-          "summary": "",
-          "published": "2026-12-29T11:49:28+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "GOOGL",
-      "name": "Alphabet (Google)",
+      "ticker": "CSCO",
+      "name": "Cisco",
       "exchange": "NASDAQ",
       "sector": "Tecnología",
       "news": [
         {
-          "title": "Wall Street took the Cuba strikes in stride. What would it take for a market shock to tip the U.S. into recession?",
-          "link": "https://www.marketwatch.com/story/wall-street-took-the-cuba-strikes-in-stride-what-would-it-take-for-a-market-shock-to-tip-the-u-s-into-recession-1e13546a?mod=mw_rss_topstories",
-          "summary": "With the 10-year Treasury yield above 5%, economist Mark Zandi puts a number on how much more the economy can take. Plus, how Google got Gemini back in the AI race.",
-          "published": "2026-12-29T12:28:00+00:00",
-          "source_short": "MarketW",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "NVDA",
-      "name": "Nvidia",
-      "exchange": "NASDAQ",
-      "sector": "Semiconductores",
-      "news": [
-        {
-          "title": "Nvidia vs Anthropic: ¿quién dominará el sector de la IA en 2027?",
-          "link": "https://es.investing.com/news/stock-market-news/nvidia-vs-anthropic-quien-dominara-la-ia-en-2027-3975360",
+          "title": "¿Por qué las acciones de Cisco Systems suben a máximos históricos hoy?",
+          "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-cisco-systems-suben-a-maximos-historicos-hoy-93CH-3975599",
           "summary": "",
-          "published": "2026-12-29T11:58:28+00:00",
+          "published": "2026-12-29T19:01:28+00:00",
           "source_short": "Investing",
           "source_scope": "Internacional"
         }
       ]
     },
     {
-      "ticker": "WFC",
-      "name": "Wells Fargo",
+      "ticker": "UBER",
+      "name": "Uber",
+      "exchange": "NYSE",
+      "sector": "Transporte y logística",
+      "news": [
+        {
+          "title": "¿Por qué caen hoy las acciones de Uber?",
+          "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-uber-93CH-3975598",
+          "summary": "",
+          "published": "2026-12-29T18:52:59+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "GS",
+      "name": "Goldman Sachs",
       "exchange": "NYSE",
       "sector": "Banca",
       "news": [
         {
-          "title": "Por qué Wells Fargo dice que \"el rally de Santa Claus no es una bola de cristal\"",
-          "link": "https://es.investing.com/news/stock-market-news/por-que-wells-fargo-dice-que-el-rally-de-santa-claus-no-es-una-bola-de-cristal-3975343",
+          "title": "Datos Nielsen de Goldman Sachs muestran resultados mixtos en bebidas carbonatadas en Europa",
+          "link": "https://es.investing.com/news/stock-market-news/datos-nielsen-de-goldman-sachs-muestran-resultados-mixtos-en-bebidas-carbonatadas-en-europa-93CH-3975592",
           "summary": "",
-          "published": "2026-12-29T11:22:24+00:00",
+          "published": "2026-12-29T18:38:29+00:00",
           "source_short": "Investing",
           "source_scope": "Internacional"
         }
@@ -552,111 +528,129 @@
   ],
   "sin_accion": [
     {
-      "title": "How weak U.S. Treasury auctions are leading global bond markets lower",
-      "link": "https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a?mod=mw_rss_topstories",
-      "summary": "It’s been a difficult year for bond markets with surging demand from hyperscalers colliding with record government deficits and mounting inflationary pressures",
-      "published": "2026-12-29T12:36:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "OpenAI may lead the next big wave of IPOs after a historic 2026 on Wall Street",
-      "link": "https://www.marketwatch.com/story/openai-may-lead-the-next-big-wave-of-ipos-after-a-historic-2026-on-wall-street-f078a2d0?mod=mw_rss_topstories",
-      "summary": "Databricks, Lambda AI and Nscale are other potential IPO candidates for 2027.",
-      "published": "2026-12-29T12:30:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-      "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-      "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
-      "published": "2026-12-29T12:30:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "¿Y si el próximo gran dolor del mercado son tipos más altos y bolsas más bajas?",
-      "link": "https://es.investing.com/news/stock-market-news/y-si-el-proximo-gran-dolor-del-mercado-son-tipos-mas-altos-y-bolsas-mas-bajas-3975379",
+      "title": "Acciones canadienses: el petróleo sube mientras mineras de oro y cannabis caen",
+      "link": "https://es.investing.com/news/stock-market-news/acciones-canadienses-el-petroleo-sube-mientras-mineras-de-oro-y-cannabis-caen-3975617",
       "summary": "",
-      "published": "2026-12-29T12:28:25+00:00",
+      "published": "2026-12-29T19:50:09+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Poundstretcher solicita administración concursal y pone en riesgo 3.000 empleos",
-      "link": "https://es.investing.com/news/stock-market-news/poundstretcher-solicita-administracion-concursal-y-pone-en-riesgo-3000-empleos-3975374",
-      "summary": "",
-      "published": "2026-12-29T12:13:06+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "The race to build self-improving AI has an unconventional contender",
-      "link": "https://www.marketwatch.com/story/the-race-to-build-self-improving-ai-has-an-unconventional-contender-85829861?mod=mw_rss_topstories",
-      "summary": "Ben Goertzel, who helped popularize the concept of artificial general intelligence, believes the next major AI breakthrough could come from outside Big Tech.",
-      "published": "2026-12-29T12:00:00+00:00",
+      "title": "Dow and S&P 500 are on track for their first ‘death crosses’ since April 2025",
+      "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+      "summary": "The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say.",
+      "published": "2026-12-29T19:41:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
-      "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-      "summary": "“He has given them until March 2027 to move out.”",
-      "published": "2026-12-29T11:30:00+00:00",
+      "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
+      "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+      "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
+      "published": "2026-12-29T19:33:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Los alumnos de Enrique Moris y Tradeando superan la barrera de los 10 millones de euros en beneficios retirados, según certifica Noctorial.com",
-      "link": "https://es.investing.com/news/stock-market-news/los-alumnos-de-enrique-moris-y-tradeando-superan-la-barrera-de-los-10-millones-de-euros-en-beneficios-retirados-segun-certifica-noctorialcom-3975341",
+      "title": "Italia multa a fabricantes de cables con 218 millones de euros por cartel",
+      "link": "https://es.investing.com/news/stock-market-news/italia-multa-a-fabricantes-de-cables-con-218-millones-de-euros-por-cartel-93CH-3975604",
       "summary": "",
-      "published": "2026-12-29T11:21:02+00:00",
+      "published": "2026-12-29T19:16:54+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "We fear our 401(k)s will run out. So why do we treat our paychecks as infinite?",
+      "title": "¿Por qué sube hoy la acción de Under Armour?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-under-armour-93CH-3975597",
+      "summary": "",
+      "published": "2026-12-29T18:49:08+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
+      "link": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
+      "summary": "After ripping off the fastest pace of growth in three years, the U.S. economy appears due for a big letdown in the waning months of 2026: potentially no growth at all.",
+      "published": "2026-12-29T18:43:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Citi ve riesgo a la baja en los márgenes de combustible en Brasil",
+      "link": "https://es.investing.com/news/stock-market-news/citi-ve-riesgo-a-la-baja-en-los-margenes-de-combustible-en-brasil-93CH-3975590",
+      "summary": "",
+      "published": "2026-12-29T18:35:57+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Las acciones de Evolus suben tras la aprobación del relleno Evolysse Sculpt por la FDA",
+      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-evolus-suben-tras-la-aprobacion-del-relleno-evolysse-sculpt-por-la-fda-93CH-3975588",
+      "summary": "",
+      "published": "2026-12-29T18:29:11+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Jefferies recorta el precio objetivo de ABUS a 4,75 dólares tras fallo judicial",
+      "link": "https://es.investing.com/news/stock-market-news/jefferies-recorta-el-precio-objetivo-de-abus-a-475-dolares-tras-fallo-judicial-93CH-3975587",
+      "summary": "",
+      "published": "2026-12-29T18:26:53+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
+      "link": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
+      "summary": "Stock-market declines between Christmas and New Year’s aren’t the kiss of death",
+      "published": "2026-12-29T18:05:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Want to work less but not ready to retire? Here’s how to make the shift.",
+      "link": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories",
+      "summary": "Author of “The Shift Playbook” and others who have made the switch share their advice on this big move.",
+      "published": "2026-12-29T17:52:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
       "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
       "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
-      "published": "2026-12-29T11:15:00+00:00",
+      "published": "2026-12-29T17:30:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Metlen vende proyectos de almacenamiento de 155 MW en Alemania a Nofar",
-      "link": "https://es.investing.com/news/stock-market-news/metlen-vende-proyectos-de-almacenamiento-de-155-mw-en-alemania-a-nofar-93CH-3975330",
-      "summary": "",
-      "published": "2026-12-29T10:57:40+00:00",
-      "source_short": "Investing",
+      "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
+      "link": "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html",
+      "summary": "Sports helped drive prediction market growth in 2026. Here’s what courts and Congress may do next.",
+      "published": "2026-12-29T14:51:07+00:00",
+      "source_short": "CNBC",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Telsey visita tiendas de artículos deportivos antes de las Navidades",
-      "link": "https://es.investing.com/news/stock-market-news/telsey-visita-tiendas-de-articulos-deportivos-antes-de-las-navidades-93CH-3975321",
-      "summary": "",
-      "published": "2026-12-29T10:25:11+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Jefferies: la retirada de CXMT de la lista militar de EE.UU. es un tecnicismo legal, no un cambio de política monetaria",
-      "link": "https://es.investing.com/news/stock-market-news/jefferies-la-retirada-de-cxmt-de-la-lista-militar-de-eeuu-es-un-tecnicismo-legal-no-un-cambio-de-politica-monetaria-93CH-3975317",
-      "summary": "",
-      "published": "2026-12-29T10:20:18+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
+      "title": "México se aproxima a cerrar el año con déficit petrolero récord",
+      "link": "https://www.bloomberglinea.com/latinoamerica/mexico/mexico-se-aproxima-a-cerrar-el-ano-con-deficit-petrolero-record/",
+      "summary": "El país acumuló un déficit petrolero de US$25.684 millones en la balanza comercial de enero a noviembre de 2026.",
+      "published": "2026-12-29T13:05:17+00:00",
+      "source_short": "BB Línea",
+      "source_scope": "México",
       "tickers": []
     },
     {
@@ -727,15 +721,6 @@
       "link": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
       "summary": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
       "published": "2026-12-22T15:27:35+00:00",
-      "source_short": "CNBC",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
-      "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-      "summary": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
-      "published": "2026-12-22T05:53:00+00:00",
       "source_short": "CNBC",
       "source_scope": "Internacional",
       "tickers": []
@@ -865,20 +850,11 @@
       "source_short": "BB Línea",
       "source_scope": "México",
       "tickers": []
-    },
-    {
-      "title": "Salario mínimo en México castiga la experiencia laboral de profesionistas y técnicos",
-      "link": "https://www.bloomberglinea.com/latinoamerica/mexico/salario-minimo-en-mexico-castiga-la-experiencia-laboral-de-profesionistas-y-tecnicos/",
-      "summary": "El aumento acelerado del salario mínimo ha generado una compactación de tabuladores salariales y reducción de las diferencias entre remuneraciones.",
-      "published": "2026-12-03T13:45:38+00:00",
-      "source_short": "BB Línea",
-      "source_scope": "México",
-      "tickers": []
     }
   ],
   "totales": {
     "articulos": 179,
-    "acciones_con_noticias": 19,
+    "acciones_con_noticias": 18,
     "sin_accion": 36
   }
 }
