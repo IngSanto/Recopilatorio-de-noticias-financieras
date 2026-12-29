@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T03:53:30.038848+00:00",
+  "generated_at": "2026-12-29T12:58:13.898512+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -20,7 +20,7 @@
       "lang": "es",
       "site_url": "https://es.investing.com/news/stock-market-news",
       "article_count": 10,
-      "ventana_horas": 4.6,
+      "ventana_horas": 2.1,
       "ok": true
     },
     {
@@ -64,11 +64,51 @@
       "lang": "en",
       "site_url": "https://www.marketwatch.com/",
       "article_count": 10,
-      "ventana_horas": 8.9,
+      "ventana_horas": 2.6,
       "ok": true
     }
   ],
   "tickers": [
+    {
+      "ticker": "TSLA",
+      "name": "Tesla",
+      "exchange": "NASDAQ",
+      "sector": "Automotriz",
+      "news": [
+        {
+          "title": "Tesla vs. SpaceX: ¿Cuál es la mejor apuesta de Musk para 2027?",
+          "link": "https://es.investing.com/news/stock-market-news/tesla-vs-spacex-cual-es-la-mejor-apuesta-de-musk-para-2027-3975377",
+          "summary": "",
+          "published": "2026-12-29T12:26:38+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        },
+        {
+          "title": "La NHTSA amplía la investigación sobre manillas de Tesla a 3,7 millones de vehículos",
+          "link": "https://es.investing.com/news/stock-market-news/la-nhtsa-amplia-la-investigacion-sobre-manillas-de-tesla-a-37-millones-de-vehiculos-3975358",
+          "summary": "",
+          "published": "2026-12-29T11:49:28+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet (Google)",
+      "exchange": "NASDAQ",
+      "sector": "Tecnología",
+      "news": [
+        {
+          "title": "Wall Street took the Cuba strikes in stride. What would it take for a market shock to tip the U.S. into recession?",
+          "link": "https://www.marketwatch.com/story/wall-street-took-the-cuba-strikes-in-stride-what-would-it-take-for-a-market-shock-to-tip-the-u-s-into-recession-1e13546a?mod=mw_rss_topstories",
+          "summary": "With the 10-year Treasury yield above 5%, economist Mark Zandi puts a number on how much more the economy can take. Plus, how Google got Gemini back in the AI race.",
+          "published": "2026-12-29T12:28:00+00:00",
+          "source_short": "MarketW",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
     {
       "ticker": "NVDA",
       "name": "Nvidia",
@@ -76,10 +116,26 @@
       "sector": "Semiconductores",
       "news": [
         {
-          "title": "Singapur acusa a Megaspeed por presunto contrabando de chips Nvidia",
-          "link": "https://es.investing.com/news/stock-market-news/singapur-acusa-a-megaspeed-por-presunto-contrabando-de-chips-nvidia-3975201",
+          "title": "Nvidia vs Anthropic: ¿quién dominará el sector de la IA en 2027?",
+          "link": "https://es.investing.com/news/stock-market-news/nvidia-vs-anthropic-quien-dominara-la-ia-en-2027-3975360",
           "summary": "",
-          "published": "2026-12-29T02:15:39+00:00",
+          "published": "2026-12-29T11:58:28+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "WFC",
+      "name": "Wells Fargo",
+      "exchange": "NYSE",
+      "sector": "Banca",
+      "news": [
+        {
+          "title": "Por qué Wells Fargo dice que \"el rally de Santa Claus no es una bola de cristal\"",
+          "link": "https://es.investing.com/news/stock-market-news/por-que-wells-fargo-dice-que-el-rally-de-santa-claus-no-es-una-bola-de-cristal-3975343",
+          "summary": "",
+          "published": "2026-12-29T11:22:24+00:00",
           "source_short": "Investing",
           "source_scope": "Internacional"
         }
@@ -496,73 +552,55 @@
   ],
   "sin_accion": [
     {
-      "title": "Las bolsas asiáticas rebotan mientras los inversores ignoran los ataques a Cuba y las restricciones a los chips",
-      "link": "https://es.investing.com/news/stock-market-news/las-bolsas-asiaticas-rebotan-mientras-los-inversores-ignoran-los-ataques-a-cuba-y-las-restricciones-a-los-chips-3975211",
-      "summary": "",
-      "published": "2026-12-29T03:33:39+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "La app china de IA Tipsy duplica su valoración a más de 1.000 millones de dólares",
-      "link": "https://es.investing.com/news/stock-market-news/la-app-china-de-ia-tipsy-duplica-su-valoracion-a-mas-de-1000-millones-de-dolares-3975208",
-      "summary": "",
-      "published": "2026-12-29T03:24:30+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "¿Por qué caen hoy las acciones de China Vanke?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-china-vanke-93CH-3975205",
-      "summary": "",
-      "published": "2026-12-29T02:51:01+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "We fear our 401(k) will run out — so why do we treat our paychecks as infinite?",
-      "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-      "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
-      "published": "2026-12-29T02:39:00+00:00",
+      "title": "How weak U.S. Treasury auctions are leading global bond markets lower",
+      "link": "https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a?mod=mw_rss_topstories",
+      "summary": "It’s been a difficult year for bond markets with surging demand from hyperscalers colliding with record government deficits and mounting inflationary pressures",
+      "published": "2026-12-29T12:36:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "China Vanke planea reestructurar bonos domésticos por 1.900 millones de dólares",
-      "link": "https://es.investing.com/news/stock-market-news/china-vanke-planea-reestructurar-bonos-domesticos-por-1900-millones-de-dolares-3975203",
+      "title": "OpenAI may lead the next big wave of IPOs after a historic 2026 on Wall Street",
+      "link": "https://www.marketwatch.com/story/openai-may-lead-the-next-big-wave-of-ipos-after-a-historic-2026-on-wall-street-f078a2d0?mod=mw_rss_topstories",
+      "summary": "Databricks, Lambda AI and Nscale are other potential IPO candidates for 2027.",
+      "published": "2026-12-29T12:30:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+      "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+      "published": "2026-12-29T12:30:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "¿Y si el próximo gran dolor del mercado son tipos más altos y bolsas más bajas?",
+      "link": "https://es.investing.com/news/stock-market-news/y-si-el-proximo-gran-dolor-del-mercado-son-tipos-mas-altos-y-bolsas-mas-bajas-3975379",
       "summary": "",
-      "published": "2026-12-29T02:37:37+00:00",
+      "published": "2026-12-29T12:28:25+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Standard Chartered sufre su segundo apagón bancario en Asia este mes",
-      "link": "https://es.investing.com/news/stock-market-news/standard-chartered-sufre-su-segundo-apagon-digital-en-asia-en-un-mes-3975196",
+      "title": "Poundstretcher solicita administración concursal y pone en riesgo 3.000 empleos",
+      "link": "https://es.investing.com/news/stock-market-news/poundstretcher-solicita-administracion-concursal-y-pone-en-riesgo-3000-empleos-3975374",
       "summary": "",
-      "published": "2026-12-29T01:51:47+00:00",
+      "published": "2026-12-29T12:13:06+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "NEXTDC rechaza el plan de Goodman y Digital Realty por preocupaciones de control",
-      "link": "https://es.investing.com/news/stock-market-news/nextdc-rechaza-el-plan-de-goodman-y-digital-realty-por-preocupaciones-de-control-3975191",
-      "summary": "",
-      "published": "2026-12-29T01:39:19+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-      "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-      "published": "2026-12-29T01:30:00+00:00",
+      "title": "The race to build self-improving AI has an unconventional contender",
+      "link": "https://www.marketwatch.com/story/the-race-to-build-self-improving-ai-has-an-unconventional-contender-85829861?mod=mw_rss_topstories",
+      "summary": "Ben Goertzel, who helped popularize the concept of artificial general intelligence, believes the next major AI breakthrough could come from outside Big Tech.",
+      "published": "2026-12-29T12:00:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
@@ -571,35 +609,53 @@
       "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
       "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
       "summary": "“He has given them until March 2027 to move out.”",
-      "published": "2026-12-29T01:15:00+00:00",
+      "published": "2026-12-29T11:30:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
-      "link": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
-      "summary": "Worried about awkward silence? Make small talk with the best of MarketWatch.",
-      "published": "2026-12-29T00:50:00+00:00",
+      "title": "Los alumnos de Enrique Moris y Tradeando superan la barrera de los 10 millones de euros en beneficios retirados, según certifica Noctorial.com",
+      "link": "https://es.investing.com/news/stock-market-news/los-alumnos-de-enrique-moris-y-tradeando-superan-la-barrera-de-los-10-millones-de-euros-en-beneficios-retirados-segun-certifica-noctorialcom-3975341",
+      "summary": "",
+      "published": "2026-12-29T11:21:02+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "We fear our 401(k)s will run out. So why do we treat our paychecks as infinite?",
+      "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+      "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+      "published": "2026-12-29T11:15:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
-      "link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
-      "summary": "President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vowing to block any Trump moves to exert influence.",
-      "published": "2026-12-28T20:59:00+00:00",
-      "source_short": "MarketW",
+      "title": "Metlen vende proyectos de almacenamiento de 155 MW en Alemania a Nofar",
+      "link": "https://es.investing.com/news/stock-market-news/metlen-vende-proyectos-de-almacenamiento-de-155-mw-en-alemania-a-nofar-93CH-3975330",
+      "summary": "",
+      "published": "2026-12-29T10:57:40+00:00",
+      "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
-      "link": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
-      "summary": "Nearly all Gulf Coast energy exports must squeeze past Cuba to reach global markets — any disruption could cause a supply glut",
-      "published": "2026-12-28T20:55:00+00:00",
-      "source_short": "MarketW",
+      "title": "Telsey visita tiendas de artículos deportivos antes de las Navidades",
+      "link": "https://es.investing.com/news/stock-market-news/telsey-visita-tiendas-de-articulos-deportivos-antes-de-las-navidades-93CH-3975321",
+      "summary": "",
+      "published": "2026-12-29T10:25:11+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Jefferies: la retirada de CXMT de la lista militar de EE.UU. es un tecnicismo legal, no un cambio de política monetaria",
+      "link": "https://es.investing.com/news/stock-market-news/jefferies-la-retirada-de-cxmt-de-la-lista-militar-de-eeuu-es-un-tecnicismo-legal-no-un-cambio-de-politica-monetaria-93CH-3975317",
+      "summary": "",
+      "published": "2026-12-29T10:20:18+00:00",
+      "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -822,7 +878,7 @@
   ],
   "totales": {
     "articulos": 179,
-    "acciones_con_noticias": 16,
+    "acciones_con_noticias": 19,
     "sin_accion": 36
   }
 }
