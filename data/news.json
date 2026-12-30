@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T20:55:31.872287+00:00",
+  "generated_at": "2026-12-30T02:02:57.035737+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -20,7 +20,7 @@
       "lang": "es",
       "site_url": "https://es.investing.com/news/stock-market-news",
       "article_count": 10,
-      "ventana_horas": 1.4,
+      "ventana_horas": 5.4,
       "ok": true
     },
     {
@@ -64,11 +64,59 @@
       "lang": "en",
       "site_url": "https://www.marketwatch.com/",
       "article_count": 10,
-      "ventana_horas": 3.5,
+      "ventana_horas": 8.3,
       "ok": true
     }
   ],
   "tickers": [
+    {
+      "ticker": "NVDA",
+      "name": "Nvidia",
+      "exchange": "NASDAQ",
+      "sector": "Semiconductores",
+      "news": [
+        {
+          "title": "Nvidia enfrenta mayor competencia en chips mientras clientes evalúan Google y AMD",
+          "link": "https://es.investing.com/news/stock-market-news/nvidia-enfrenta-mayor-competencia-en-chips-mientras-clientes-evaluan-google-y-amd-3975632",
+          "summary": "",
+          "published": "2026-12-29T21:00:03+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet (Google)",
+      "exchange": "NASDAQ",
+      "sector": "Tecnología",
+      "news": [
+        {
+          "title": "Nvidia enfrenta mayor competencia en chips mientras clientes evalúan Google y AMD",
+          "link": "https://es.investing.com/news/stock-market-news/nvidia-enfrenta-mayor-competencia-en-chips-mientras-clientes-evaluan-google-y-amd-3975632",
+          "summary": "",
+          "published": "2026-12-29T21:00:03+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
+    {
+      "ticker": "AMD",
+      "name": "AMD",
+      "exchange": "NASDAQ",
+      "sector": "Semiconductores",
+      "news": [
+        {
+          "title": "Nvidia enfrenta mayor competencia en chips mientras clientes evalúan Google y AMD",
+          "link": "https://es.investing.com/news/stock-market-news/nvidia-enfrenta-mayor-competencia-en-chips-mientras-clientes-evaluan-google-y-amd-3975632",
+          "summary": "",
+          "published": "2026-12-29T21:00:03+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
     {
       "ticker": "CSCO",
       "name": "Cisco",
@@ -528,20 +576,83 @@
   ],
   "sin_accion": [
     {
-      "title": "Acciones canadienses: el petróleo sube mientras mineras de oro y cannabis caen",
-      "link": "https://es.investing.com/news/stock-market-news/acciones-canadienses-el-petroleo-sube-mientras-mineras-de-oro-y-cannabis-caen-3975617",
+      "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+      "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+      "summary": "“Both of my brothers have struggled with mental illness throughout their lives.”",
+      "published": "2026-12-30T01:45:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
+      "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+      "summary": "The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say.",
+      "published": "2026-12-30T01:33:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Los futuros de EE.UU. caen a la espera de las actas de la Fed",
+      "link": "https://es.investing.com/news/stock-market-news/los-futuros-de-eeuu-caen-a-la-espera-de-las-actas-de-la-fed-3975728",
       "summary": "",
-      "published": "2026-12-29T19:50:09+00:00",
+      "published": "2026-12-30T00:05:00+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Dow and S&P 500 are on track for their first ‘death crosses’ since April 2025",
-      "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
-      "summary": "The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say.",
-      "published": "2026-12-29T19:41:00+00:00",
+      "title": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
+      "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+      "summary": "“He has given them until March 2027 to move out.”",
+      "published": "2026-12-30T00:00:00+00:00",
       "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+      "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+      "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+      "published": "2026-12-29T23:45:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
+      "link": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
+      "summary": "Some experts see the coming hearings as just ‘political theater,’ while others say new AI safety regulations could actually help Big Tech by raising costs for their rivals.",
+      "published": "2026-12-29T23:11:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Lula nombra a Rossano Maranhão director ejecutivo de Banco do Brasil",
+      "link": "https://es.investing.com/news/stock-market-news/lula-nombra-a-rossano-maranhao-director-ejecutivo-de-banco-do-brasil-93CH-3975680",
+      "summary": "",
+      "published": "2026-12-29T22:16:29+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "El jefe de IA de Meta dijo que la IA superará a los humanos",
+      "link": "https://es.investing.com/news/stock-market-news/el-jefe-de-ia-de-meta-dijo-que-la-ia-superara-a-los-humanos-3975638",
+      "summary": "",
+      "published": "2026-12-29T21:08:42+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Acciones canadienses: el petróleo sube mientras mineras de oro y cannabis caen",
+      "link": "https://es.investing.com/news/stock-market-news/acciones-canadienses-el-petroleo-sube-mientras-mineras-de-oro-y-cannabis-caen-3975617",
+      "summary": "",
+      "published": "2026-12-29T19:50:09+00:00",
+      "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -569,69 +680,6 @@
       "summary": "",
       "published": "2026-12-29T18:49:08+00:00",
       "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
-      "link": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
-      "summary": "After ripping off the fastest pace of growth in three years, the U.S. economy appears due for a big letdown in the waning months of 2026: potentially no growth at all.",
-      "published": "2026-12-29T18:43:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Citi ve riesgo a la baja en los márgenes de combustible en Brasil",
-      "link": "https://es.investing.com/news/stock-market-news/citi-ve-riesgo-a-la-baja-en-los-margenes-de-combustible-en-brasil-93CH-3975590",
-      "summary": "",
-      "published": "2026-12-29T18:35:57+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Las acciones de Evolus suben tras la aprobación del relleno Evolysse Sculpt por la FDA",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-evolus-suben-tras-la-aprobacion-del-relleno-evolysse-sculpt-por-la-fda-93CH-3975588",
-      "summary": "",
-      "published": "2026-12-29T18:29:11+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Jefferies recorta el precio objetivo de ABUS a 4,75 dólares tras fallo judicial",
-      "link": "https://es.investing.com/news/stock-market-news/jefferies-recorta-el-precio-objetivo-de-abus-a-475-dolares-tras-fallo-judicial-93CH-3975587",
-      "summary": "",
-      "published": "2026-12-29T18:26:53+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
-      "link": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
-      "summary": "Stock-market declines between Christmas and New Year’s aren’t the kiss of death",
-      "published": "2026-12-29T18:05:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Want to work less but not ready to retire? Here’s how to make the shift.",
-      "link": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories",
-      "summary": "Author of “The Shift Playbook” and others who have made the switch share their advice on this big move.",
-      "published": "2026-12-29T17:52:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-      "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-      "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
-      "published": "2026-12-29T17:30:00+00:00",
-      "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -854,7 +902,7 @@
   ],
   "totales": {
     "articulos": 179,
-    "acciones_con_noticias": 18,
+    "acciones_con_noticias": 21,
     "sin_accion": 36
   }
 }
