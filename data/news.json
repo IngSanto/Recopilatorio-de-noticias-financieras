@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T02:02:57.035737+00:00",
+  "generated_at": "2026-12-30T12:10:24.182949+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -20,7 +20,7 @@
       "lang": "es",
       "site_url": "https://es.investing.com/news/stock-market-news",
       "article_count": 10,
-      "ventana_horas": 5.4,
+      "ventana_horas": 2.9,
       "ok": true
     },
     {
@@ -64,102 +64,70 @@
       "lang": "en",
       "site_url": "https://www.marketwatch.com/",
       "article_count": 10,
-      "ventana_horas": 8.3,
+      "ventana_horas": 12.3,
       "ok": true
     }
   ],
   "tickers": [
     {
-      "ticker": "NVDA",
-      "name": "Nvidia",
+      "ticker": "TSLA",
+      "name": "Tesla",
       "exchange": "NASDAQ",
-      "sector": "Semiconductores",
+      "sector": "Automotriz",
       "news": [
         {
-          "title": "Nvidia enfrenta mayor competencia en chips mientras clientes evalúan Google y AMD",
-          "link": "https://es.investing.com/news/stock-market-news/nvidia-enfrenta-mayor-competencia-en-chips-mientras-clientes-evaluan-google-y-amd-3975632",
-          "summary": "",
-          "published": "2026-12-29T21:00:03+00:00",
-          "source_short": "Investing",
+          "title": "The SpaceX ‘safety net’ is gone. Now Tesla has to turn hype into reality.",
+          "link": "https://www.marketwatch.com/story/the-spacex-safety-net-is-gone-now-tesla-has-to-turn-hype-into-reality-e88ab099?mod=mw_rss_topstories",
+          "summary": "In 2027, investors will be looking for Tesla to achieve milestones and not just bank on a nice “narrative.”",
+          "published": "2026-12-30T12:00:00+00:00",
+          "source_short": "MarketW",
           "source_scope": "Internacional"
         }
       ]
     },
     {
-      "ticker": "GOOGL",
-      "name": "Alphabet (Google)",
-      "exchange": "NASDAQ",
-      "sector": "Tecnología",
-      "news": [
-        {
-          "title": "Nvidia enfrenta mayor competencia en chips mientras clientes evalúan Google y AMD",
-          "link": "https://es.investing.com/news/stock-market-news/nvidia-enfrenta-mayor-competencia-en-chips-mientras-clientes-evaluan-google-y-amd-3975632",
-          "summary": "",
-          "published": "2026-12-29T21:00:03+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "AMD",
-      "name": "AMD",
-      "exchange": "NASDAQ",
-      "sector": "Semiconductores",
-      "news": [
-        {
-          "title": "Nvidia enfrenta mayor competencia en chips mientras clientes evalúan Google y AMD",
-          "link": "https://es.investing.com/news/stock-market-news/nvidia-enfrenta-mayor-competencia-en-chips-mientras-clientes-evaluan-google-y-amd-3975632",
-          "summary": "",
-          "published": "2026-12-29T21:00:03+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "CSCO",
-      "name": "Cisco",
+      "ticker": "AAPL",
+      "name": "Apple",
       "exchange": "NASDAQ",
       "sector": "Tecnología",
       "news": [
         {
-          "title": "¿Por qué las acciones de Cisco Systems suben a máximos históricos hoy?",
-          "link": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-cisco-systems-suben-a-maximos-historicos-hoy-93CH-3975599",
+          "title": "Apple pagará a Samsung un 30% más por DRAM móvil ante escasez de oferta",
+          "link": "https://es.investing.com/news/stock-market-news/apple-pagara-a-samsung-un-30-mas-por-dram-movil-ante-escasez-de-oferta-3975849",
           "summary": "",
-          "published": "2026-12-29T19:01:28+00:00",
+          "published": "2026-12-30T08:54:32+00:00",
           "source_short": "Investing",
           "source_scope": "Internacional"
         }
       ]
     },
     {
-      "ticker": "UBER",
-      "name": "Uber",
-      "exchange": "NYSE",
-      "sector": "Transporte y logística",
+      "ticker": "005930",
+      "name": "Samsung Electronics",
+      "exchange": "KRX",
+      "sector": "Tecnología",
       "news": [
         {
-          "title": "¿Por qué caen hoy las acciones de Uber?",
-          "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-uber-93CH-3975598",
+          "title": "Apple pagará a Samsung un 30% más por DRAM móvil ante escasez de oferta",
+          "link": "https://es.investing.com/news/stock-market-news/apple-pagara-a-samsung-un-30-mas-por-dram-movil-ante-escasez-de-oferta-3975849",
           "summary": "",
-          "published": "2026-12-29T18:52:59+00:00",
+          "published": "2026-12-30T08:54:32+00:00",
           "source_short": "Investing",
           "source_scope": "Internacional"
         }
       ]
     },
     {
-      "ticker": "GS",
-      "name": "Goldman Sachs",
-      "exchange": "NYSE",
-      "sector": "Banca",
+      "ticker": "ASML",
+      "name": "ASML",
+      "exchange": "NASDAQ",
+      "sector": "Semiconductores",
       "news": [
         {
-          "title": "Datos Nielsen de Goldman Sachs muestran resultados mixtos en bebidas carbonatadas en Europa",
-          "link": "https://es.investing.com/news/stock-market-news/datos-nielsen-de-goldman-sachs-muestran-resultados-mixtos-en-bebidas-carbonatadas-en-europa-93CH-3975592",
+          "title": "SK Hynix comprará escáneres DUV de ASML por 6.900 millones de dólares hasta 2028",
+          "link": "https://es.investing.com/news/stock-market-news/sk-hynix-comprara-escaneres-duv-de-asml-por-6900-millones-de-dolares-hasta-2028-3975845",
           "summary": "",
-          "published": "2026-12-29T18:38:29+00:00",
+          "published": "2026-12-30T08:41:07+00:00",
           "source_short": "Investing",
           "source_scope": "Internacional"
         }
@@ -576,47 +544,38 @@
   ],
   "sin_accion": [
     {
-      "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
-      "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-      "summary": "“Both of my brothers have struggled with mental illness throughout their lives.”",
-      "published": "2026-12-30T01:45:00+00:00",
+      "title": "Wall Street faces two ‘death crosses.’ Can Santa Claus still deliver a rally?",
+      "link": "https://www.marketwatch.com/story/wall-street-faces-two-death-crosses-can-santa-claus-still-deliver-a-rally-9c23e60d?mod=mw_rss_topstories",
+      "summary": "The S&P 500 and Dow saw their first ‘death crosses’ since April 2025 — but is an end-of-year rally out of reach? Plus, why Wall Street isn’t giving up on Aptiv.",
+      "published": "2026-12-30T12:01:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
-      "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
-      "summary": "The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say.",
-      "published": "2026-12-30T01:33:00+00:00",
+      "title": "The Fed may be finished hiking sooner than markets think. Why this strategist sees a dovish pivot coming.",
+      "link": "https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3?mod=mw_rss_topstories",
+      "summary": "Tom Lee forecast the Federal Reserve becoming neutral in 2027 before starting to loosen monetary policy.",
+      "published": "2026-12-30T11:47:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Los futuros de EE.UU. caen a la espera de las actas de la Fed",
-      "link": "https://es.investing.com/news/stock-market-news/los-futuros-de-eeuu-caen-a-la-espera-de-las-actas-de-la-fed-3975728",
+      "title": "Susquehanna destaca oportunidades en puts de IWM y calls de SMH hasta 2027",
+      "link": "https://es.investing.com/news/stock-market-news/susquehanna-destaca-oportunidades-en-puts-de-iwm-y-calls-de-smh-hasta-2027-93CH-3975909",
       "summary": "",
-      "published": "2026-12-30T00:05:00+00:00",
+      "published": "2026-12-30T11:36:09+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
-      "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-      "summary": "“He has given them until March 2027 to move out.”",
-      "published": "2026-12-30T00:00:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-      "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-      "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
-      "published": "2026-12-29T23:45:00+00:00",
-      "source_short": "MarketW",
+      "title": "¿Qué les espera a los mercados? Un analista comparte su perspectiva",
+      "link": "https://es.investing.com/news/stock-market-news/que-les-espera-a-los-mercados-un-analista-comparte-su-perspectiva-3975907",
+      "summary": "",
+      "published": "2026-12-30T11:31:09+00:00",
+      "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -624,61 +583,70 @@
       "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
       "link": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
       "summary": "Some experts see the coming hearings as just ‘political theater,’ while others say new AI safety regulations could actually help Big Tech by raising costs for their rivals.",
-      "published": "2026-12-29T23:11:00+00:00",
+      "published": "2026-12-30T11:27:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Lula nombra a Rossano Maranhão director ejecutivo de Banco do Brasil",
-      "link": "https://es.investing.com/news/stock-market-news/lula-nombra-a-rossano-maranhao-director-ejecutivo-de-banco-do-brasil-93CH-3975680",
-      "summary": "",
-      "published": "2026-12-29T22:16:29+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "El jefe de IA de Meta dijo que la IA superará a los humanos",
-      "link": "https://es.investing.com/news/stock-market-news/el-jefe-de-ia-de-meta-dijo-que-la-ia-superara-a-los-humanos-3975638",
-      "summary": "",
-      "published": "2026-12-29T21:08:42+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Acciones canadienses: el petróleo sube mientras mineras de oro y cannabis caen",
-      "link": "https://es.investing.com/news/stock-market-news/acciones-canadienses-el-petroleo-sube-mientras-mineras-de-oro-y-cannabis-caen-3975617",
-      "summary": "",
-      "published": "2026-12-29T19:50:09+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
-      "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-      "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
-      "published": "2026-12-29T19:33:00+00:00",
+      "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+      "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+      "summary": "“Both of my brothers have struggled with mental illness throughout their lives.”",
+      "published": "2026-12-30T11:15:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Italia multa a fabricantes de cables con 218 millones de euros por cartel",
-      "link": "https://es.investing.com/news/stock-market-news/italia-multa-a-fabricantes-de-cables-con-218-millones-de-euros-por-cartel-93CH-3975604",
+      "title": "‘I found him researching a trip to Japan’: My husband, 62, wants to retire. Is it selfish to ask him to wait?",
+      "link": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+      "summary": "“I don’t like the idea of him being retired while I’m still working.”",
+      "published": "2026-12-30T10:15:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Tras un rendimiento del 140%: nueva lista de selecciones IA para enero llega el viernes",
+      "link": "https://es.investing.com/news/stock-market-news/tras-un-rendimiento-del-140-nueva-lista-de-selecciones-ia-para-enero-llega-el-viernes-3975881",
       "summary": "",
-      "published": "2026-12-29T19:16:54+00:00",
+      "published": "2026-12-30T10:03:17+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "¿Por qué sube hoy la acción de Under Armour?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-under-armour-93CH-3975597",
+      "title": "How NFL star Rob Gronkowski built this $13 million real estate portfolio after frugal lifestyle in his rookie years",
+      "link": "https://www.marketwatch.com/story/how-nfl-star-rob-gronkowski-built-this-13-million-real-estate-portfolio-after-frugal-lifestyle-in-his-rookie-years-8c405eff?mod=mw_rss_topstories",
+      "summary": "Rob Gronkowski may be known for his larger-than-life personality, Super Bowl rings, and party-boy reputation, but the NFL legend has revealed that when it comes to money, he has been surprisingly conservative.",
+      "published": "2026-12-30T10:03:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "¿Llegará el rally de Papá Noel a Wall Street este año?",
+      "link": "https://es.investing.com/news/stock-market-news/llegara-el-rally-de-papa-noel-a-wall-street-este-ano-3975886",
       "summary": "",
-      "published": "2026-12-29T18:49:08+00:00",
+      "published": "2026-12-30T09:44:23+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Citi rebaja Mitsui Chemicals por incertidumbre en la compra de JSR",
+      "link": "https://es.investing.com/news/stock-market-news/citi-rebaja-mitsui-chemicals-por-incertidumbre-en-la-compra-de-jsr-93CH-3975856",
+      "summary": "",
+      "published": "2026-12-30T09:32:02+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "¿Por qué sube hoy la acción de Reckitt Benckiser?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-reckitt-benckiser-93CH-3975851",
+      "summary": "",
+      "published": "2026-12-30T08:58:37+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
@@ -902,7 +870,7 @@
   ],
   "totales": {
     "articulos": 179,
-    "acciones_con_noticias": 21,
+    "acciones_con_noticias": 19,
     "sin_accion": 36
   }
 }
