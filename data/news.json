@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T12:38:41.115732+00:00",
+  "generated_at": "2026-12-31T20:39:21.045117+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -9,7 +9,7 @@
       "lang": "es",
       "site_url": "https://www.bloomberglinea.com/latinoamerica/mexico/",
       "article_count": 100,
-      "ventana_horas": 9788.1,
+      "ventana_horas": 9793.1,
       "ok": true
     },
     {
@@ -20,7 +20,7 @@
       "lang": "es",
       "site_url": "https://es.investing.com/news/stock-market-news",
       "article_count": 10,
-      "ventana_horas": 2.4,
+      "ventana_horas": 1.0,
       "ok": true
     },
     {
@@ -64,40 +64,56 @@
       "lang": "en",
       "site_url": "https://www.marketwatch.com/",
       "article_count": 10,
-      "ventana_horas": 2.5,
+      "ventana_horas": 2.8,
       "ok": true
     }
   ],
   "tickers": [
     {
-      "ticker": "MU",
-      "name": "Micron",
+      "ticker": "NVDA",
+      "name": "Nvidia",
       "exchange": "NASDAQ",
       "sector": "Semiconductores",
       "news": [
         {
-          "title": "After a brutal year-end selloff, Wall Street sees Micron’s stock regaining its mojo in 2027",
-          "link": "https://www.marketwatch.com/story/after-a-brutal-year-end-selloff-wall-street-sees-microns-stock-regaining-its-mojo-in-2027-fee9dcd3?mod=mw_rss_topstories",
-          "summary": "Even after a brutal second half of 2026, Micron’s stock has still more than doubled this year as AI-driven demand for memory has outstripped supply. But can that supply shortage last?",
-          "published": "2026-12-31T12:30:00+00:00",
+          "title": "Nvidia’s stock is having its worst year since 2022 — why analysts are betting on a big 2027 comeback",
+          "link": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
+          "summary": "The chip maker has been weighed down by concerns over competition and a national security scandal, but Nvidia’s recent moves have given investors reason to be optimistic.",
+          "published": "2026-12-31T20:35:00+00:00",
           "source_short": "MarketW",
+          "source_scope": "Internacional"
+        },
+        {
+          "title": "Más allá de Nvidia y Anthropic: 6 acciones para vigilar en 2027",
+          "link": "https://es.investing.com/news/stock-market-news/mas-alla-de-nvidia-y-anthropic-6-acciones-a-seguir-en-2027-3976764",
+          "summary": "",
+          "published": "2026-12-31T19:42:28+00:00",
+          "source_short": "Investing",
           "source_scope": "Internacional"
         }
       ]
     },
     {
-      "ticker": "NFLX",
-      "name": "Netflix",
+      "ticker": "AMZN",
+      "name": "Amazon",
       "exchange": "NASDAQ",
-      "sector": "Medios",
+      "sector": "Retail / Nube",
       "news": [
         {
-          "title": "¿Por qué cae hoy la acción de Netflix?",
-          "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-netflix-93CH-3976579",
+          "title": "El rival de Starlink de Amazon llega tarde y usará un cohete de SpaceX",
+          "link": "https://es.investing.com/news/stock-market-news/el-rival-de-starlink-de-amazon-llega-tarde-y-usara-un-cohete-de-spacex-3976755",
           "summary": "",
-          "published": "2026-12-31T12:17:18+00:00",
+          "published": "2026-12-31T19:16:17+00:00",
           "source_short": "Investing",
           "source_scope": "Internacional"
+        },
+        {
+          "title": "Amazon nombra a la argentina Rocio Jalil como nueva directora en México",
+          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/amazon-nombra-a-la-argentina-rocio-jalil-como-nueva-directora-en-mexico/",
+          "summary": "El gigante del comercio electrónico dijo que su actual country manager en México, Pedro Huerta, asumirá un nuevo rol en EE.UU.",
+          "published": "2026-12-01T01:05:26+00:00",
+          "source_short": "BB Línea",
+          "source_scope": "México"
         }
       ]
     },
@@ -250,14 +266,6 @@
           "published": "2026-10-29T04:06:12+00:00",
           "source_short": "BB Línea",
           "source_scope": "México"
-        },
-        {
-          "title": "CFE presenta proyectos de redes eléctricas y centrales a la industria privada",
-          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/cfe-presenta-proyectos-de-redes-electricas-y-centrales-a-la-industria-privada/",
-          "summary": "La empresa hizo pública la reunión con la industria cuatro días después de presentarlo en un roadshow en Ciudad de México.",
-          "published": "2026-10-28T00:47:15+00:00",
-          "source_short": "BB Línea",
-          "source_scope": "México"
         }
       ]
     },
@@ -382,22 +390,6 @@
       ]
     },
     {
-      "ticker": "AMZN",
-      "name": "Amazon",
-      "exchange": "NASDAQ",
-      "sector": "Retail / Nube",
-      "news": [
-        {
-          "title": "Amazon nombra a la argentina Rocio Jalil como nueva directora en México",
-          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/amazon-nombra-a-la-argentina-rocio-jalil-como-nueva-directora-en-mexico/",
-          "summary": "El gigante del comercio electrónico dijo que su actual country manager en México, Pedro Huerta, asumirá un nuevo rol en EE.UU.",
-          "published": "2026-12-01T01:05:26+00:00",
-          "source_short": "BB Línea",
-          "source_scope": "México"
-        }
-      ]
-    },
-    {
       "ticker": "BNS",
       "name": "Scotiabank",
       "exchange": "NYSE",
@@ -512,111 +504,120 @@
   ],
   "sin_accion": [
     {
-      "title": "Forget the ‘death cross.’ The stock market just flashed a buy signal.",
-      "link": "https://www.marketwatch.com/story/forget-the-death-cross-the-stock-market-just-flashed-a-buy-signal-dc52bb7e?mod=mw_rss_topstories",
-      "summary": "Why I’m buying overlooked companies that benefit from AI-powered trading",
-      "published": "2026-12-31T12:31:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Wall Street’s 21 ‘favorite’ stocks for 2027 include one down 47% this year. Plus, a Warren Buffett moment we’ll cherish.",
-      "link": "https://www.marketwatch.com/story/wall-streets-21-favorite-stocks-for-2027-include-one-down-47-this-year-plus-a-warren-buffett-moment-well-cherish-bbbaaa14?mod=mw_rss_topstories",
-      "summary": "Two questions to take into the new year: How did stocks get cheaper without falling? And what do you make of a 10-year Treasury yielding 5% at the end of year?",
-      "published": "2026-12-31T12:31:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
-      "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-      "summary": "“Both of my brothers have struggled with mental illness throughout their lives.”",
-      "published": "2026-12-31T12:15:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de MiMedx?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-mimedx-93CH-3976578",
+      "title": "La FAA firma un nuevo acuerdo tecnológico con Air Space Intelligence",
+      "link": "https://es.investing.com/news/stock-market-news/la-faa-firma-un-nuevo-acuerdo-tecnologico-con-air-space-intelligence-3976768",
       "summary": "",
-      "published": "2026-12-31T12:11:43+00:00",
+      "published": "2026-12-31T20:07:26+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "¿Por qué sube hoy la acción de Caris Life Sciences?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-caris-life-sciences-93CH-3976577",
-      "summary": "",
-      "published": "2026-12-31T12:11:27+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Why Elon Musk’s $1 trillion target for SpaceX revenue in 2027 isn’t as ‘outlandish’ as it sounds",
-      "link": "https://www.marketwatch.com/story/why-elon-musks-1-trillion-target-for-spacex-revenue-in-2027-isnt-as-outlandish-as-it-sounds-5f48c2e1?mod=mw_rss_topstories",
-      "summary": "Wall Street sees SpaceX as more an AI infrastructure company than a rocket-launch company — and that’s a good thing for the stock.",
-      "published": "2026-12-31T12:00:00+00:00",
+      "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+      "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+      "summary": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
+      "published": "2026-12-31T20:00:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Mineros del cobre y valores de ciberseguridad lideran la última sesión de 2026",
-      "link": "https://es.investing.com/news/stock-market-news/mineros-del-cobre-y-valores-de-ciberseguridad-lideran-ganancias-en-la-ultima-sesion-de-2026-3976570",
+      "title": "Cómo los 7 Magníficos se convirtieron en los 7 rezagados en 2026",
+      "link": "https://es.investing.com/news/stock-market-news/como-los-7-magnificos-se-convirtieron-en-los-7-rezagados-en-2026-3976762",
       "summary": "",
-      "published": "2026-12-31T11:57:49+00:00",
+      "published": "2026-12-31T19:30:52+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "BMO Capital analiza los aranceles de la Administración Trump al cobre y el alza de precios",
-      "link": "https://es.investing.com/news/stock-market-news/bmo-capital-analiza-los-aranceles-de-la-administracion-trump-al-cobre-y-el-alza-de-precios-93CH-3976566",
-      "summary": "",
-      "published": "2026-12-31T11:52:44+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Gucci parent CEO’s remarks about ‘crazy’ consumers show the luxury industry is losing its way",
-      "link": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
-      "summary": "Comments made by Luca de Meo, CEO of Gucci parent Kering, show the luxury-goods industry doesn’t care so much about its wealthiest customers.",
-      "published": "2026-12-31T11:49:00+00:00",
+      "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
+      "link": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
+      "summary": "2026 was supposed to be a reset for the housing market. It wasn’t.",
+      "published": "2026-12-31T19:21:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Las acciones de Caris Life Sciences suben tras su inclusión en el S&P SmallCap 600",
-      "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-caris-life-sciences-suben-tras-su-inclusion-en-el-sp-smallcap-600-93CH-3976558",
+      "title": "¿Por qué caen hoy las acciones de Datadog?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-datadog-93CH-3976759",
       "summary": "",
-      "published": "2026-12-31T11:43:45+00:00",
+      "published": "2026-12-31T19:20:23+00:00",
       "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
-      "link": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
-      "summary": "Stocks of Palo Alto and CrowdStrike have seen triple-digit percentage gains in 2026, and Okta shares have nearly tripled, as cyber threats accelerate much faster than expected",
-      "published": "2026-12-31T11:40:00+00:00",
+      "title": "¿Por qué caen hoy las acciones de Norwegian Cruise Line?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-norwegian-cruise-line-93CH-3976757",
+      "summary": "",
+      "published": "2026-12-31T19:19:04+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "¿Por qué cae hoy la acción de Royal Caribbean?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-royal-caribbean-93CH-3976753",
+      "summary": "",
+      "published": "2026-12-31T19:16:46+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "¿Por qué caen hoy las acciones de Carnival?",
+      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-carnival-93CH-3976752",
+      "summary": "",
+      "published": "2026-12-31T19:13:33+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
+      "link": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
+      "summary": "“At some point, something is going to crack,” says one economist — and that’s when the bond market is going to rally.",
+      "published": "2026-12-31T18:43:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "Perspectivas de Citi para acciones de EE.UU. en 2027",
-      "link": "https://es.investing.com/news/stock-market-news/perspectivas-de-citi-para-acciones-de-eeuu-en-2027-3976538",
-      "summary": "",
-      "published": "2026-12-31T10:56:30+00:00",
-      "source_short": "Investing",
+      "title": "How the stock market has been transformed heading into 2027",
+      "link": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories",
+      "summary": "Also in Weekend Reads: Areas with vibrant job markets and less expensive housing, and the Moneyist’s advice on how to worry less when you are retired.",
+      "published": "2026-12-31T18:16:00+00:00",
+      "source_short": "MarketW",
       "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+      "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+      "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+      "published": "2026-12-31T18:15:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
+      "link": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
+      "summary": "One in three older adults lack internet access as affordability becomes the biggest obstacle to getting connected — at a time when more services, from Social Security to banking to medical care, are carried out online.",
+      "published": "2026-12-31T18:01:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Dólar en México: ¿Qué esperan los bancos y analistas para 2027?",
+      "link": "https://www.bloomberglinea.com/latinoamerica/mexico/dolar-en-mexico-que-esperan-los-bancos-y-analistas-para-2027/",
+      "summary": "El peso mexicano se ha depreciado 11% frente al dólar estadounidense durante 2026.",
+      "published": "2026-12-31T15:00:00+00:00",
+      "source_short": "BB Línea",
+      "source_scope": "México",
       "tickers": []
     },
     {
@@ -825,20 +826,11 @@
       "source_short": "BB Línea",
       "source_scope": "México",
       "tickers": []
-    },
-    {
-      "title": "Sheinbaum está abierta a trabajar en una reforma fiscal “integral” para 2028: CCE",
-      "link": "https://www.bloomberglinea.com/latinoamerica/mexico/sheinbaum-esta-abierta-a-trabajar-en-una-reforma-fiscal-integral-para-2028-cce/",
-      "summary": "La presidenta de México dijo que hay una mesa de trabajo con el sector empresarial sobre lo que será la Ley de Ingresos del 2028.",
-      "published": "2026-12-07T21:44:05+00:00",
-      "source_short": "BB Línea",
-      "source_scope": "México",
-      "tickers": []
     }
   ],
   "totales": {
     "articulos": 179,
-    "acciones_con_noticias": 17,
+    "acciones_con_noticias": 16,
     "sin_accion": 36
   }
 }
