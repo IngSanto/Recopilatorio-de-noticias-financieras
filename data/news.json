@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T20:39:21.045117+00:00",
+  "generated_at": "2027-01-01T01:58:55.342462+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -20,7 +20,7 @@
       "lang": "es",
       "site_url": "https://es.investing.com/news/stock-market-news",
       "article_count": 10,
-      "ventana_horas": 1.0,
+      "ventana_horas": 3.2,
       "ok": true
     },
     {
@@ -64,7 +64,7 @@
       "lang": "en",
       "site_url": "https://www.marketwatch.com/",
       "article_count": 10,
-      "ventana_horas": 2.8,
+      "ventana_horas": 5.7,
       "ok": true
     }
   ],
@@ -76,9 +76,17 @@
       "sector": "Semiconductores",
       "news": [
         {
-          "title": "Nvidia’s stock is having its worst year since 2022 — why analysts are betting on a big 2027 comeback",
+          "title": "Nvidia cierra 2026 con una caída del 28% y pierde 1,3 billones en valor",
+          "link": "https://es.investing.com/news/stock-market-news/nvidia-cierra-2026-con-una-caida-del-28-y-pierde-13-billones-en-valor-3976785",
+          "summary": "",
+          "published": "2026-12-31T21:08:14+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        },
+        {
+          "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
           "link": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
-          "summary": "The chip maker has been weighed down by concerns over competition and a national security scandal, but Nvidia’s recent moves have given investors reason to be optimistic.",
+          "summary": "The chip maker has been weighed down by concerns over competition and a national-security scandal — but Nvidia’s recent moves could be enough to turn the tide.",
           "published": "2026-12-31T20:35:00+00:00",
           "source_short": "MarketW",
           "source_scope": "Internacional"
@@ -114,6 +122,22 @@
           "published": "2026-12-01T01:05:26+00:00",
           "source_short": "BB Línea",
           "source_scope": "México"
+        }
+      ]
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla",
+      "exchange": "NASDAQ",
+      "sector": "Automotriz",
+      "news": [
+        {
+          "title": "El nuevo robot Optimus Gen 3 de Tesla juega al fútbol, ¿pero puede trabajar un turno completo?",
+          "link": "https://es.investing.com/news/stock-market-news/el-nuevo-robot-optimus-gen-3-de-tesla-juega-al-futbol-pero-puede-trabajar-una-jornada-completa-3976795",
+          "summary": "",
+          "published": "2026-12-31T21:16:08+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
         }
       ]
     },
@@ -504,11 +528,20 @@
   ],
   "sin_accion": [
     {
-      "title": "La FAA firma un nuevo acuerdo tecnológico con Air Space Intelligence",
-      "link": "https://es.investing.com/news/stock-market-news/la-faa-firma-un-nuevo-acuerdo-tecnologico-con-air-space-intelligence-3976768",
-      "summary": "",
-      "published": "2026-12-31T20:07:26+00:00",
-      "source_short": "Investing",
+      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+      "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+      "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+      "published": "2026-12-31T23:45:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+      "published": "2026-12-31T23:31:00+00:00",
+      "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -516,8 +549,44 @@
       "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
       "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
       "summary": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
-      "published": "2026-12-31T20:00:00+00:00",
+      "published": "2026-12-31T23:15:00+00:00",
       "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+      "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+      "summary": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how their wealth stacks up.",
+      "published": "2026-12-31T23:07:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Rendimientos canadienses se disparan en medio de venta masiva de bonos; el de 2 años sube más de 70 pb en 2026",
+      "link": "https://es.investing.com/news/stock-market-news/rendimientos-canadienses-se-disparan-en-medio-de-venta-masiva-de-bonos-el-de-2-anos-sube-mas-de-70-pb-en-2026-3976850",
+      "summary": "",
+      "published": "2026-12-31T22:29:33+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
+      "link": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
+      "summary": "Readers wanted to know about filing taxes and the issues bubbling with Medicare Advantage and Social Security",
+      "published": "2026-12-31T20:59:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "La FAA firma un nuevo acuerdo tecnológico con Air Space Intelligence",
+      "link": "https://es.investing.com/news/stock-market-news/la-faa-firma-un-nuevo-acuerdo-tecnologico-con-air-space-intelligence-3976768",
+      "summary": "",
+      "published": "2026-12-31T20:07:26+00:00",
+      "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -563,51 +632,6 @@
       "summary": "",
       "published": "2026-12-31T19:16:46+00:00",
       "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "¿Por qué caen hoy las acciones de Carnival?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-carnival-93CH-3976752",
-      "summary": "",
-      "published": "2026-12-31T19:13:33+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
-      "link": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
-      "summary": "“At some point, something is going to crack,” says one economist — and that’s when the bond market is going to rally.",
-      "published": "2026-12-31T18:43:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "How the stock market has been transformed heading into 2027",
-      "link": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories",
-      "summary": "Also in Weekend Reads: Areas with vibrant job markets and less expensive housing, and the Moneyist’s advice on how to worry less when you are retired.",
-      "published": "2026-12-31T18:16:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-      "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-      "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
-      "published": "2026-12-31T18:15:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
-      "link": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
-      "summary": "One in three older adults lack internet access as affordability becomes the biggest obstacle to getting connected — at a time when more services, from Social Security to banking to medical care, are carried out online.",
-      "published": "2026-12-31T18:01:00+00:00",
-      "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -830,7 +854,7 @@
   ],
   "totales": {
     "articulos": 179,
-    "acciones_con_noticias": 16,
+    "acciones_con_noticias": 17,
     "sin_accion": 36
   }
 }
