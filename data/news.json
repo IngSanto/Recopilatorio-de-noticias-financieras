@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T01:58:55.342462+00:00",
+  "generated_at": "2027-01-01T13:05:51.403412+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -20,7 +20,7 @@
       "lang": "es",
       "site_url": "https://es.investing.com/news/stock-market-news",
       "article_count": 10,
-      "ventana_horas": 3.2,
+      "ventana_horas": 14.9,
       "ok": true
     },
     {
@@ -64,11 +64,27 @@
       "lang": "en",
       "site_url": "https://www.marketwatch.com/",
       "article_count": 10,
-      "ventana_horas": 5.7,
+      "ventana_horas": 18.2,
       "ok": true
     }
   ],
   "tickers": [
+    {
+      "ticker": "TTE",
+      "name": "TotalEnergies",
+      "exchange": "NYSE",
+      "sector": "Energía",
+      "news": [
+        {
+          "title": "TotalEnergies invertirá 165,82 millones de dólares más en su JV con Adani Green",
+          "link": "https://es.investing.com/news/stock-market-news/totalenergies-invertira-16582-millones-de-dolares-mas-en-su-jv-con-adani-green-93CH-3976919",
+          "summary": "",
+          "published": "2027-01-01T09:04:34+00:00",
+          "source_short": "Investing",
+          "source_scope": "Internacional"
+        }
+      ]
+    },
     {
       "ticker": "NVDA",
       "name": "Nvidia",
@@ -90,38 +106,6 @@
           "published": "2026-12-31T20:35:00+00:00",
           "source_short": "MarketW",
           "source_scope": "Internacional"
-        },
-        {
-          "title": "Más allá de Nvidia y Anthropic: 6 acciones para vigilar en 2027",
-          "link": "https://es.investing.com/news/stock-market-news/mas-alla-de-nvidia-y-anthropic-6-acciones-a-seguir-en-2027-3976764",
-          "summary": "",
-          "published": "2026-12-31T19:42:28+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        }
-      ]
-    },
-    {
-      "ticker": "AMZN",
-      "name": "Amazon",
-      "exchange": "NASDAQ",
-      "sector": "Retail / Nube",
-      "news": [
-        {
-          "title": "El rival de Starlink de Amazon llega tarde y usará un cohete de SpaceX",
-          "link": "https://es.investing.com/news/stock-market-news/el-rival-de-starlink-de-amazon-llega-tarde-y-usara-un-cohete-de-spacex-3976755",
-          "summary": "",
-          "published": "2026-12-31T19:16:17+00:00",
-          "source_short": "Investing",
-          "source_scope": "Internacional"
-        },
-        {
-          "title": "Amazon nombra a la argentina Rocio Jalil como nueva directora en México",
-          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/amazon-nombra-a-la-argentina-rocio-jalil-como-nueva-directora-en-mexico/",
-          "summary": "El gigante del comercio electrónico dijo que su actual country manager en México, Pedro Huerta, asumirá un nuevo rol en EE.UU.",
-          "published": "2026-12-01T01:05:26+00:00",
-          "source_short": "BB Línea",
-          "source_scope": "México"
         }
       ]
     },
@@ -414,6 +398,22 @@
       ]
     },
     {
+      "ticker": "AMZN",
+      "name": "Amazon",
+      "exchange": "NASDAQ",
+      "sector": "Retail / Nube",
+      "news": [
+        {
+          "title": "Amazon nombra a la argentina Rocio Jalil como nueva directora en México",
+          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/amazon-nombra-a-la-argentina-rocio-jalil-como-nueva-directora-en-mexico/",
+          "summary": "El gigante del comercio electrónico dijo que su actual country manager en México, Pedro Huerta, asumirá un nuevo rol en EE.UU.",
+          "published": "2026-12-01T01:05:26+00:00",
+          "source_short": "BB Línea",
+          "source_scope": "México"
+        }
+      ]
+    },
+    {
       "ticker": "BNS",
       "name": "Scotiabank",
       "exchange": "NYSE",
@@ -528,10 +528,10 @@
   ],
   "sin_accion": [
     {
-      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-      "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-      "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
-      "published": "2026-12-31T23:45:00+00:00",
+      "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+      "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+      "summary": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
+      "published": "2027-01-01T12:16:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
@@ -540,17 +540,62 @@
       "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
       "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
       "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-      "published": "2026-12-31T23:31:00+00:00",
+      "published": "2027-01-01T12:15:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
     },
     {
-      "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
-      "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
-      "summary": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
-      "published": "2026-12-31T23:15:00+00:00",
+      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+      "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+      "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+      "published": "2027-01-01T11:30:00+00:00",
       "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "REBAJAS DE AÑO NUEVO: Las selecciones de acciones con IA de enero ya están disponibles. Accede a ellas con un 55% de descuento",
+      "link": "https://es.investing.com/news/stock-market-news/rebajas-de-ano-nuevo-las-acciones-ia-de-enero-ya-estan-disponibles-con-un-55-de-descuento-3976945",
+      "summary": "",
+      "published": "2027-01-01T11:00:16+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "NIO registra una caída del 26% en las entregas de vehículos eléctricos en diciembre",
+      "link": "https://es.investing.com/news/stock-market-news/nio-registra-una-caida-del-26-en-las-entregas-de-vehiculos-electricos-en-diciembre-93CH-3976912",
+      "summary": "",
+      "published": "2027-01-01T04:46:49+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "XPENG anuncia un aumento del 61% en entregas de diciembre",
+      "link": "https://es.investing.com/news/stock-market-news/xpeng-anuncia-un-aumento-del-61-en-entregas-de-diciembre-93CH-3976911",
+      "summary": "",
+      "published": "2027-01-01T04:46:13+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Las entregas de Li Auto en diciembre caen un 6%",
+      "link": "https://es.investing.com/news/stock-market-news/las-entregas-de-li-auto-en-diciembre-caen-un-6-93CH-3976910",
+      "summary": "",
+      "published": "2027-01-01T04:46:11+00:00",
+      "source_short": "Investing",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
+    {
+      "title": "Anthropic admite que Claude envió datos de usuarios a terceros \"sin querer\"",
+      "link": "https://es.investing.com/news/stock-market-news/anthropic-admite-que-claude-envio-datos-de-usuarios-a-terceros-sin-querer-3976909",
+      "summary": "",
+      "published": "2027-01-01T04:11:34+00:00",
+      "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -582,56 +627,11 @@
       "tickers": []
     },
     {
-      "title": "La FAA firma un nuevo acuerdo tecnológico con Air Space Intelligence",
-      "link": "https://es.investing.com/news/stock-market-news/la-faa-firma-un-nuevo-acuerdo-tecnologico-con-air-space-intelligence-3976768",
-      "summary": "",
-      "published": "2026-12-31T20:07:26+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "Cómo los 7 Magníficos se convirtieron en los 7 rezagados en 2026",
-      "link": "https://es.investing.com/news/stock-market-news/como-los-7-magnificos-se-convirtieron-en-los-7-rezagados-en-2026-3976762",
-      "summary": "",
-      "published": "2026-12-31T19:30:52+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
       "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
       "link": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
       "summary": "2026 was supposed to be a reset for the housing market. It wasn’t.",
       "published": "2026-12-31T19:21:00+00:00",
       "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "¿Por qué caen hoy las acciones de Datadog?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-datadog-93CH-3976759",
-      "summary": "",
-      "published": "2026-12-31T19:20:23+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "¿Por qué caen hoy las acciones de Norwegian Cruise Line?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-norwegian-cruise-line-93CH-3976757",
-      "summary": "",
-      "published": "2026-12-31T19:19:04+00:00",
-      "source_short": "Investing",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "¿Por qué cae hoy la acción de Royal Caribbean?",
-      "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-royal-caribbean-93CH-3976753",
-      "summary": "",
-      "published": "2026-12-31T19:16:46+00:00",
-      "source_short": "Investing",
       "source_scope": "Internacional",
       "tickers": []
     },
@@ -854,7 +854,7 @@
   ],
   "totales": {
     "articulos": 179,
-    "acciones_con_noticias": 17,
+    "acciones_con_noticias": 18,
     "sin_accion": 36
   }
 }
