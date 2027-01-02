@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:58:29.365342+00:00",
+  "generated_at": "2027-01-02T02:07:20.228966+00:00",
   "sources": [
     {
       "id": "bloomberglinea-mexico",
@@ -64,7 +64,7 @@
       "lang": "en",
       "site_url": "https://www.marketwatch.com/",
       "article_count": 10,
-      "ventana_horas": 4.8,
+      "ventana_horas": 9.3,
       "ok": true
     }
   ],
@@ -564,9 +564,34 @@
           "source_scope": "México"
         }
       ]
+    },
+    {
+      "ticker": "NSANY",
+      "name": "Nissan",
+      "exchange": "OTC",
+      "sector": "Automotriz",
+      "news": [
+        {
+          "title": "Nissan confía en su posicionamiento en México frente a nuevos competidores: CEO",
+          "link": "https://www.bloomberglinea.com/latinoamerica/mexico/nissan-confia-en-su-posicionamiento-en-mexico-frente-a-nuevos-competidores-ceo/",
+          "summary": "La automotriz japonesa puede defenderse ante nuevos jugadores en México, dijo Iván Espinosa, líder global de la automotriz.",
+          "published": "2026-08-20T20:32:12+00:00",
+          "source_short": "BB Línea",
+          "source_scope": "México"
+        }
+      ]
     }
   ],
   "sin_accion": [
+    {
+      "title": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+      "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+      "summary": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
+      "published": "2027-01-02T01:16:00+00:00",
+      "source_short": "MarketW",
+      "source_scope": "Internacional",
+      "tickers": []
+    },
     {
       "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
       "link": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
@@ -608,15 +633,6 @@
       "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
       "summary": "“This is a luxury problem, I know.”",
       "published": "2027-01-01T17:22:00+00:00",
-      "source_short": "MarketW",
-      "source_scope": "Internacional",
-      "tickers": []
-    },
-    {
-      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-      "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-      "published": "2027-01-01T17:00:00+00:00",
       "source_short": "MarketW",
       "source_scope": "Internacional",
       "tickers": []
@@ -894,7 +910,7 @@
   ],
   "totales": {
     "articulos": 179,
-    "acciones_con_noticias": 21,
+    "acciones_con_noticias": 22,
     "sin_accion": 36
   }
 }
